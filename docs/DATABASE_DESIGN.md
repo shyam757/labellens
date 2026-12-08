@@ -127,13 +127,17 @@ erDiagram
 - `limitations`: Explicit limits (e.g., `"Does not establish safety for aerosol/spray inhalation exposure"`, `"Concentration in user's product is unknown"`)
 - `review_status`: `"draft" | "reviewed"`
 
-### 2.4 `RegulatoryRecord` (Optional in MVP; Full Build in Phase 8)
-- `id`, `ingredient_id`, `source_id`
-- `jurisdiction`: `"EU" | "US" | "IN"` (expandable)
-- `status`: `"permitted" | "restricted" | "prohibited" | "unverified"`
-- `applicable_product_type`: e.g., `"UV filter in sunscreen (excluding spray/inhalation)"`
-- `max_concentration`: e.g., `"25% (w/w)"` or `null` if not applicable/unverified
-- `effective_date`, `last_checked_date`
+### 2.4 `RegulatoryRecord` (Phase 8)
+
+The versioned catalog in `data/curated/regulatory.json` serves both the JSON and PostgreSQL ingredient repositories. Each record contains:
+
+- A stable `rule_id` within a `jurisdiction` (`"EU" | "US" | "IN"`) and one `ingredient_id` or exact printed regulatory name.
+- Structured scope via `categories`, optional `forms` and optional `leave_on`, plus published use conditions.
+- An official HTTPS source URL, document title and reference to the cited provision.
+- `effective_date` for the rule or its cited version, `last_checked_date` and an optional exclusive `expires_on`.
+- Optional `max_concentration_pct` and its `concentration_basis`. The percentage describes the stated regulatory use.
+
+`POST /api/regulatory` accepts a jurisdiction and the original `AnalyzeRequest`, with an optional knowledge-base version to detect changed ingredient references. It returns the catalog version, lookup date, market framework when current, and each label entry with applicable reviewed rules or a reason the entry is unverified. It selects the latest effective revision and withholds its values if the revision has expired, was last checked over 180 days ago, has a future review date, or falls outside the selected scope. Add a new revision for a legal change. Update the review date only after checking the primary source, bump the catalog version, and restart the API to reload the catalog.
 
 ### 2.5 Future User & Analysis Tables (Phase 7)
 - `users`: Managed by Supabase Auth (opt-in only; core analysis works anonymously)

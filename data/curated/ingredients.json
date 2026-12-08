@@ -1,0 +1,887 @@
+[
+  {
+    "id": "ing_linalool",
+    "canonical_inci": "Linalool",
+    "identifiers": {"cas_number": "78-70-6"},
+    "functions": ["fragrance"],
+    "plain_summary": "A fragrance ingredient that can form contact allergens when it reacts with air.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "ing_hexyl_cinnamal",
+    "canonical_inci": "Hexyl Cinnamal",
+    "synonyms": ["Hexyl Cinnamaldehyde"],
+    "identifiers": {"cas_number": "101-86-0", "ec_number": "202-983-3"},
+    "functions": ["fragrance"],
+    "plain_summary": "A fragrance ingredient that can trigger skin allergy in susceptible people.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "ing_benzyl_alcohol",
+    "canonical_inci": "Benzyl Alcohol",
+    "synonyms": ["Phenylmethanol"],
+    "identifiers": {"cas_number": "100-51-6", "ec_number": "202-859-9"},
+    "functions": ["fragrance"],
+    "plain_summary": "An ingredient listed in fragrance reviews. Some people with contact allergy can react to it.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "ing_aqua",
+    "canonical_inci": "Aqua",
+    "synonyms": [
+      "Water",
+      "Eau",
+      "Purified Water",
+      "Aqua (Water)",
+      "Water (Aqua)"
+    ],
+    "identifiers": {
+      "cas_number": "7732-18-5",
+      "ec_number": "231-791-2",
+      "pubchem_cid": "962",
+      "cosing_note": "Standard INCI solvent base in aqueous and emulsion formulations"
+    },
+    "functions": [
+      "solvent"
+    ],
+    "plain_summary": "Purified water used as the primary solvent and continuous vehicle in most water-based skincare, cleansers, and sunscreen emulsions.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_glycerin",
+    "canonical_inci": "Glycerin",
+    "synonyms": [
+      "Glycerol",
+      "Glycerine",
+      "1,2,3-Propanetriol"
+    ],
+    "identifiers": {
+      "cas_number": "56-81-5",
+      "ec_number": "200-289-5",
+      "pubchem_cid": "753",
+      "cosing_note": "CosIng humectant, solvent, and skin-conditioning agent"
+    },
+    "functions": [
+      "humectant",
+      "skin_conditioning",
+      "skin_protectant",
+      "solvent"
+    ],
+    "plain_summary": "A trihydric alcohol humectant naturally present in skin lipids that attracts and retains water in the stratum corneum to support hydration and barrier comfort.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_niacinamide",
+    "canonical_inci": "Niacinamide",
+    "synonyms": [
+      "Nicotinamide",
+      "Vitamin B3",
+      "3-Pyridinecarboxamide"
+    ],
+    "identifiers": {
+      "cas_number": "98-92-0",
+      "ec_number": "202-713-4",
+      "pubchem_cid": "936",
+      "cosing_note": "CosIng smoothing and skin-conditioning ingredient"
+    },
+    "functions": [
+      "skin_conditioning"
+    ],
+    "plain_summary": "The water-soluble amide form of vitamin B3 used in leave-on serums, moisturizers, and sunscreens to support epidermal barrier function, regulate sebum, and improve uneven tone.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_polysorbate_80",
+    "canonical_inci": "Polysorbate 80",
+    "synonyms": [
+      "Polysorbate Eighty",
+      "Polysorbate-80",
+      "PEG-20 Sorbitan Monooleate",
+      "Polyoxyethylene (20) Sorbitan Monooleate"
+    ],
+    "identifiers": {
+      "cas_number": "9005-65-6",
+      "ec_number": "500-019-9",
+      "pubchem_cid": null,
+      "cosing_note": "Ethoxylated sorbitan ester mixture; CosIng emulsifying and surfactant agent"
+    },
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "plain_summary": "A non-ionic surfactant and oil-in-water emulsifier used to disperse oils, UV filters, and fragrance components evenly within water-based lotions, creams, and cleansers.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_phenoxyethanol",
+    "canonical_inci": "Phenoxyethanol",
+    "synonyms": [
+      "2-Phenoxyethanol",
+      "Ethylene Glycol Monophenyl Ether"
+    ],
+    "identifiers": {
+      "cas_number": "122-99-6",
+      "ec_number": "204-589-7",
+      "pubchem_cid": "31236",
+      "cosing_note": "EU Cosmetics Regulation (EC) No 1223/2009 Annex V Entry 29 preservative (max 1.0%)"
+    },
+    "functions": [
+      "preservative"
+    ],
+    "plain_summary": "A broad-spectrum antimicrobial preservative used at low concentrations (typically up to 1.0%) to prevent bacterial and fungal contamination in water-containing cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_tocopherol",
+    "canonical_inci": "Tocopherol",
+    "synonyms": [
+      "Alpha-Tocopherol",
+      "D-Alpha-Tocopherol",
+      "DL-Alpha-Tocopherol"
+    ],
+    "identifiers": {
+      "cas_number": "59-02-9",
+      "ec_number": "200-412-2",
+      "pubchem_cid": "14985",
+      "cosing_note": "CosIng antioxidant and skin-conditioning agent"
+    },
+    "functions": [
+      "antioxidant",
+      "skin_conditioning"
+    ],
+    "plain_summary": "A lipid-soluble form of vitamin E used both to protect cosmetic oils from rancidity/oxidation and to condition the skin surface.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_zinc_oxide",
+    "canonical_inci": "Zinc Oxide",
+    "synonyms": [
+      "CI 77947"
+    ],
+    "identifiers": {
+      "cas_number": "1314-13-2",
+      "ec_number": "215-222-5",
+      "pubchem_cid": "14806",
+      "cosing_note": "EU Annex VI UV filter (up to 25%, non-inhalation conditions for nano) and Annex IV colorant"
+    },
+    "functions": [
+      "uv_filter",
+      "skin_protectant",
+      "colorant"
+    ],
+    "plain_summary": "An inorganic mineral compound widely used as a broad-spectrum UVA/UVB sunscreen filter and soothing skin protectant in topical lotions and creams, with distinct restrictions against spray/inhalation exposure.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_titanium_dioxide",
+    "canonical_inci": "Titanium Dioxide",
+    "synonyms": [
+      "CI 77891"
+    ],
+    "identifiers": {
+      "cas_number": "13463-67-7",
+      "ec_number": "236-675-5",
+      "pubchem_cid": "26042",
+      "cosing_note": "EU Annex VI UV filter (up to 25%) and Annex IV white pigment (CI 77891) with inhalation restrictions"
+    },
+    "functions": [
+      "uv_filter",
+      "colorant"
+    ],
+    "plain_summary": "An inorganic mineral UV filter (primarily UVB and short-wave UVA) and white opacifying pigment whose safety profile differs sharply between topical dermal lotions and inhalable sprays/aerosols.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_sodium_hyaluronate",
+    "canonical_inci": "Sodium Hyaluronate",
+    "synonyms": [
+      "Hyaluronan Sodium Salt"
+    ],
+    "identifiers": {
+      "cas_number": "9067-32-7",
+      "ec_number": "618-620-0",
+      "pubchem_cid": "3084049",
+      "cosing_note": "CosIng humectant and skin-conditioning glycosaminoglycan salt"
+    },
+    "functions": [
+      "humectant",
+      "skin_conditioning"
+    ],
+    "plain_summary": "The water-soluble sodium salt of hyaluronic acid that binds water at the skin surface to improve hydration and suppleness, with behavior influenced by polymer molecular weight.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_dimethicone",
+    "canonical_inci": "Dimethicone",
+    "synonyms": [
+      "Polydimethylsiloxane",
+      "PDMS"
+    ],
+    "identifiers": {
+      "cas_number": "9006-65-9",
+      "ec_number": "618-433-4",
+      "pubchem_cid": null,
+      "cosing_note": "Linear siloxane polymer mixture; CosIng emollient, antifoaming, and skin-protectant agent"
+    },
+    "functions": [
+      "emollient",
+      "skin_protectant",
+      "skin_conditioning"
+    ],
+    "plain_summary": "A linear silicone polymer used to impart smooth slip, reduce transepidermal water loss via a breathable surface film, and improve the spreadability of moisturizers and sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_shea_butter",
+    "canonical_inci": "Butyrospermum Parkii Butter",
+    "synonyms": [
+      "Shea Butter",
+      "Butyrospermum Parkii (Shea) Butter"
+    ],
+    "functions": [
+      "skin_conditioning",
+      "viscosity_controlling"
+    ],
+    "plain_summary": "Shea butter is the fat obtained from the fruit of the shea tree. In cosmetics it is used for skin conditioning and to thicken the oil phase.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_stearic_acid",
+    "canonical_inci": "Stearic Acid",
+    "synonyms": [
+      "Octadecanoic Acid"
+    ],
+    "functions": [
+      "emulsifier"
+    ],
+    "plain_summary": "Stearic acid is a long-chain fatty acid. Its salts are used to help mix oil and water in products such as creams and soaps.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_cetearyl_alcohol",
+    "canonical_inci": "Cetearyl Alcohol",
+    "synonyms": [
+      "Cetostearyl Alcohol"
+    ],
+    "functions": [
+      "emulsifier",
+      "emollient",
+      "viscosity_controlling"
+    ],
+    "plain_summary": "Cetearyl alcohol is a mixture mainly of cetyl and stearyl alcohols. It is used to stabilize emulsions, modify texture, and soften the skin.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_parfum",
+    "canonical_inci": "Parfum",
+    "synonyms": [
+      "Fragrance"
+    ],
+    "functions": [
+      "fragrance"
+    ],
+    "plain_summary": "Parfum is a label term for a fragrance composition. The term alone does not identify the individual materials that make up the fragrance.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_grape_fruit_extract",
+    "canonical_inci": "Vitis Vinifera (Grape) Fruit Extract",
+    "synonyms": [
+      "Vitis Vinifera Fruit Extract",
+      "Grape Fruit Extract"
+    ],
+    "functions": [
+      "skin_conditioning",
+      "antioxidant"
+    ],
+    "plain_summary": "An extract made from grape fruit. Cosmetic references list it as a skin conditioner and antioxidant.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_grape_seed_extract",
+    "canonical_inci": "Vitis Vinifera (Grape) Seed Extract",
+    "synonyms": [
+      "Vitis Vinifera Seed Extract",
+      "Grape Seed Extract",
+      "Grapeseed Extract"
+    ],
+    "functions": [
+      "antioxidant"
+    ],
+    "plain_summary": "An extract made from grape seeds. Cosmetic references list antioxidant use, distinct from the use of grape fruit extract or grape seed oil.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_apple_fruit_extract",
+    "canonical_inci": "Pyrus Malus (Apple) Fruit Extract",
+    "synonyms": [
+      "Pyrus Malus Fruit Extract",
+      "Apple Fruit Extract"
+    ],
+    "functions": [
+      "skin_conditioning"
+    ],
+    "plain_summary": "An extract made from apple fruit and used as a skin-conditioning ingredient in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_pineapple_fruit_extract",
+    "canonical_inci": "Ananas Sativus (Pineapple) Fruit Extract",
+    "synonyms": [
+      "Ananas Sativus Fruit Extract",
+      "Pineapple Fruit Extract"
+    ],
+    "functions": [
+      "skin_conditioning"
+    ],
+    "plain_summary": "An extract made from pineapple fruit. Health Canada's ingredient database lists skin conditioning as a topical use.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_strawberry_fruit_extract",
+    "canonical_inci": "Fragaria Ananassa (Strawberry) Fruit Extract",
+    "synonyms": [
+      "Fragaria Ananassa Fruit Extract"
+    ],
+    "functions": [
+      "skin_conditioning"
+    ],
+    "plain_summary": "An extract made from cultivated strawberry fruit. Health Canada's ingredient database lists skin conditioning as a topical use.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_polysorbate_20",
+    "canonical_inci": "Polysorbate 20",
+    "synonyms": [
+      "Polysorbate Twenty",
+      "Polysorbate-20",
+      "Polyoxyethylene (20) Sorbitan Monolaurate"
+    ],
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "plain_summary": "A laurate-based polysorbate used to emulsify or disperse ingredients in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_polysorbate_60",
+    "canonical_inci": "Polysorbate 60",
+    "synonyms": [
+      "Polysorbate Sixty",
+      "Polysorbate-60",
+      "Polyoxyethylene (20) Sorbitan Monostearate"
+    ],
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "plain_summary": "A stearate-based polysorbate used to emulsify or disperse ingredients in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_butylene_glycol",
+    "canonical_inci": "Butylene Glycol",
+    "synonyms": [
+      "1,3-Butanediol",
+      "Butane-1,3-diol",
+      "1,3-Butylene Glycol"
+    ],
+    "identifiers": {
+      "cas_number": "107-88-0"
+    },
+    "functions": [
+      "humectant"
+    ],
+    "plain_summary": "A four-carbon diol used as a humectant in cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_propanediol",
+    "canonical_inci": "Propanediol",
+    "synonyms": [
+      "1,3-Propanediol",
+      "Propane-1,3-diol"
+    ],
+    "identifiers": {
+      "cas_number": "504-63-2"
+    },
+    "functions": [
+      "solvent",
+      "viscosity_controlling"
+    ],
+    "plain_summary": "The cosmetic ingredient name for 1,3-propanediol, which is used as a solvent and to make formulations less viscous.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_propylene_glycol",
+    "canonical_inci": "Propylene Glycol",
+    "synonyms": [
+      "1,2-Propanediol",
+      "Propane-1,2-diol",
+      "1,2-Dihydroxypropane"
+    ],
+    "identifiers": {
+      "cas_number": "57-55-6"
+    },
+    "functions": [
+      "solvent",
+      "humectant"
+    ],
+    "plain_summary": "A three-carbon diol used as a solvent and humectant in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_pentylene_glycol",
+    "canonical_inci": "Pentylene Glycol",
+    "synonyms": [
+      "1,2-Pentanediol",
+      "Pentane-1,2-diol",
+      "1,2-Dihydroxypentane"
+    ],
+    "identifiers": {
+      "cas_number": "5343-92-0"
+    },
+    "functions": [
+      "solvent",
+      "skin_conditioning"
+    ],
+    "plain_summary": "A five-carbon diol used as a solvent and skin-conditioning ingredient in cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_12_hexanediol",
+    "canonical_inci": "1,2-Hexanediol",
+    "synonyms": [
+      "Hexane-1,2-diol",
+      "1,2-Dihydroxyhexane"
+    ],
+    "identifiers": {
+      "cas_number": "6920-22-5"
+    },
+    "functions": [
+      "solvent"
+    ],
+    "plain_summary": "A six-carbon diol with hydroxyl groups at carbons 1 and 2. It is used as a solvent in cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_caprylic_capric_triglyceride",
+    "canonical_inci": "Caprylic/Capric Triglyceride",
+    "synonyms": [
+      "Caprylic / Capric Triglyceride"
+    ],
+    "identifiers": {},
+    "functions": [
+      "skin_conditioning",
+      "solvent"
+    ],
+    "plain_summary": "A mixture of glycerin triesters with caprylic and capric acids, used as an occlusive skin-conditioning ingredient and solvent.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_squalane",
+    "canonical_inci": "Squalane",
+    "synonyms": [
+      "2,6,10,15,19,23-Hexamethyltetracosane"
+    ],
+    "identifiers": {},
+    "functions": [
+      "emollient"
+    ],
+    "plain_summary": "A saturated, branched hydrocarbon oil used as an emollient in topical cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_cetyl_alcohol",
+    "canonical_inci": "Cetyl Alcohol",
+    "synonyms": [
+      "1-Hexadecanol",
+      "Hexadecan-1-ol",
+      "n-Hexadecyl Alcohol"
+    ],
+    "identifiers": {
+      "cas_number": "36653-82-4"
+    },
+    "functions": [
+      "emollient"
+    ],
+    "plain_summary": "A waxy, 16-carbon fatty alcohol used as an emollient in cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_avobenzone",
+    "canonical_inci": "Butyl Methoxydibenzoylmethane",
+    "synonyms": [
+      "Avobenzone"
+    ],
+    "identifiers": {
+      "cas_number": "70356-09-1",
+      "ec_number": "274-581-6"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Butyl Methoxydibenzoylmethane, also called Avobenzone, is a UV filter used in topical sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_homosalate",
+    "canonical_inci": "Homosalate",
+    "synonyms": [],
+    "identifiers": {
+      "cas_number": "118-56-9",
+      "ec_number": "204-260-8"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Homosalate is a UV filter used in topical sunscreen formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_octocrylene",
+    "canonical_inci": "Octocrylene",
+    "synonyms": [],
+    "identifiers": {
+      "cas_number": "6197-30-4",
+      "ec_number": "228-250-8"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Octocrylene is a UV filter used in topical sunscreen formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_octinoxate",
+    "canonical_inci": "Ethylhexyl Methoxycinnamate",
+    "synonyms": [
+      "Octinoxate",
+      "Octyl Methoxycinnamate"
+    ],
+    "identifiers": {
+      "cas_number": "5466-77-3",
+      "ec_number": "226-775-7"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Ethylhexyl Methoxycinnamate, also called Octinoxate, is a UV filter used in topical sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_octisalate",
+    "canonical_inci": "Ethylhexyl Salicylate",
+    "synonyms": [
+      "Octisalate",
+      "Octyl Salicylate"
+    ],
+    "identifiers": {
+      "cas_number": "118-60-5",
+      "ec_number": "204-263-4"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Ethylhexyl Salicylate, also called Octisalate, is a UV filter used in topical sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_bemotrizinol",
+    "canonical_inci": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+    "synonyms": [
+      "Bemotrizinol"
+    ],
+    "identifiers": {
+      "cas_number": "187393-00-6"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, also called Bemotrizinol, filters both UVA and UVB radiation in topical sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_bisoctrizole",
+    "canonical_inci": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol",
+    "synonyms": [
+      "Bisoctrizole",
+      "MBBT"
+    ],
+    "identifiers": {
+      "cas_number": "103597-45-1",
+      "ec_number": "403-800-1"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, also called Bisoctrizole, is a UV filter used in topical sunscreens. Assessments for nano forms distinguish use on skin from applications that can expose the lungs.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_ensulizole",
+    "canonical_inci": "Phenylbenzimidazole Sulfonic Acid",
+    "synonyms": [
+      "Ensulizole"
+    ],
+    "identifiers": {
+      "cas_number": "27503-81-7",
+      "ec_number": "248-502-0"
+    },
+    "functions": [
+      "uv_filter"
+    ],
+    "plain_summary": "Phenylbenzimidazole Sulfonic Acid, also called Ensulizole, is a UV filter used in topical sunscreens.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_glyceryl_stearate",
+    "canonical_inci": "Glyceryl Stearate",
+    "synonyms": [],
+    "functions": [
+      "emulsifier"
+    ],
+    "plain_summary": "An ester of glycerol and stearic acid used to help keep the oil and water phases of a cosmetic mixed.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_peg_100_stearate",
+    "canonical_inci": "PEG-100 Stearate",
+    "synonyms": [
+      "PEG 100 Stearate"
+    ],
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "plain_summary": "A polyethylene glycol ester of stearic acid used as an emulsifier in formulations. The number 100 describes an average chain length.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_cocamidopropyl_betaine",
+    "canonical_inci": "Cocamidopropyl Betaine",
+    "synonyms": [
+      "CAPB"
+    ],
+    "functions": [
+      "surfactant"
+    ],
+    "plain_summary": "A surfactant made with coconut-derived fatty acids. It is used in shampoos and other cleansing products.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_sodium_laureth_sulfate",
+    "canonical_inci": "Sodium Laureth Sulfate",
+    "synonyms": [
+      "SLES"
+    ],
+    "functions": [
+      "surfactant"
+    ],
+    "plain_summary": "A cleansing surfactant made from ethoxylated lauryl alcohol. It appears in cosmetic products such as shampoos.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_disodium_edta",
+    "canonical_inci": "Disodium EDTA",
+    "synonyms": [
+      "Disodium Edetate",
+      "Disodium Ethylenediaminetetraacetate"
+    ],
+    "identifiers": {
+      "cas_number": "139-33-3"
+    },
+    "functions": [
+      "chelating"
+    ],
+    "plain_summary": "The disodium salt of EDTA, used to bind metal ions in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_xanthan_gum",
+    "canonical_inci": "Xanthan Gum",
+    "synonyms": [],
+    "functions": [
+      "viscosity_controlling"
+    ],
+    "plain_summary": "A fermentation-derived gum used to thicken water-based cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_sodium_benzoate",
+    "canonical_inci": "Sodium Benzoate",
+    "synonyms": [],
+    "identifiers": {
+      "cas_number": "532-32-1"
+    },
+    "functions": [
+      "preservative"
+    ],
+    "plain_summary": "The sodium salt of benzoic acid, used as a preservative in cosmetics.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_glycolic_acid",
+    "canonical_inci": "Glycolic Acid",
+    "functions": [
+      "exfoliant"
+    ],
+    "plain_summary": "An alpha hydroxy acid used in topical cosmetics, including exfoliating formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_lactic_acid",
+    "canonical_inci": "Lactic Acid",
+    "functions": [
+      "exfoliant"
+    ],
+    "plain_summary": "An alpha hydroxy acid used in some exfoliating cosmetic products.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_citric_acid",
+    "canonical_inci": "Citric Acid",
+    "functions": [
+      "buffering",
+      "chelating"
+    ],
+    "plain_summary": "An acid used to adjust pH or bind metal ions in cosmetic formulas.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_salicylic_acid",
+    "canonical_inci": "Salicylic Acid",
+    "functions": [
+      "exfoliant"
+    ],
+    "plain_summary": "An acid with keratolytic action on skin described in the ingredient assessment.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_panthenol",
+    "canonical_inci": "Panthenol",
+    "functions": [
+      "humectant",
+      "skin_conditioning",
+      "solvent"
+    ],
+    "plain_summary": "A cosmetic humectant that can also serve as a solvent or skin-conditioning ingredient.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  },
+  {
+    "id": "ing_allantoin",
+    "canonical_inci": "Allantoin",
+    "functions": [
+      "skin_conditioning"
+    ],
+    "plain_summary": "An ingredient used for skin conditioning in cosmetic formulations.",
+    "record_status": "reviewed",
+    "version": "1.0.0",
+    "last_reviewed_at": "2026-12-05"
+  }
+]

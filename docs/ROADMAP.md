@@ -4,14 +4,14 @@
 
 ---
 
-## Phase 0 — Initialization & Architecture *(Completed — Pending Review)*
+## Phase 0 — Initialization & Architecture *(Completed — Commit `23fa5dc`)*
 - **Goal:** Audit workspace, environment, and master brief; establish persistent specs, scientific integrity policy, security requirements, ADRs, roadmap, and handover docs without writing premature application code.
 - **Deliverables:** `README.md`, `AGENTS.md`, `HANDOVER.md`, `.gitignore`, and `docs/*` (`PROJECT_BRIEF`, `PRODUCT_REQUIREMENTS`, `ARCHITECTURE`, `DATABASE_DESIGN`, `DATA_SOURCE_STRATEGY`, `SCIENTIFIC_INTEGRITY`, `SECURITY_REQUIREMENTS`, `ROADMAP`, `DEFINITION_OF_DONE`, `DEVELOPMENT_STATUS`, `DECISIONS`, `BUILD_PROMPTS`).
 - **Exit Gate:** Coherent architecture & differentiation plan, honest observed environment report, original briefs untouched, clean Git checkpoint plan ready.
 
 ---
 
-## Phase 1 — Application Foundation
+## Phase 1 — Application Foundation *(Completed)*
 - **Goal:** Scaffold clean, typed, security-hardened React (Vite + TypeScript + Tailwind CSS) frontend and Python (FastAPI + Pydantic v2) backend with live connectivity and baseline tests.
 - **Deliverables:**
   - `backend/`: FastAPI app, `pydantic-settings` config, strict CORS, security headers middleware, typed `GET /health`, `.env.example`, Pytest setup, `uv`/venv reproducible dependencies.
@@ -21,7 +21,7 @@
 
 ---
 
-## Phase 2 — Curated Ingredient Knowledge Base
+## Phase 2 — Curated Ingredient Knowledge Base *(Stage 2A Completed; Stage 2B Scheduled After Phase 3)*
 - **Goal:** Implement versioned Pydantic domain schemas, repository interface (`IngredientRepository`), local JSON storage, and automated scientific-integrity validation tests.
 - **Stage 2A (Vertical Slice — 10 Verified Ingredients):** Verify real primary sources (PubChem, EU CosIng, CIR, SCCS, US FDA) for `Aqua`, `Glycerin`, `Niacinamide`, `Polysorbate 80`, `Phenoxyethanol`, `Tocopherol`, `Zinc Oxide`, `Titanium Dioxide`, `Sodium Hyaluronate`, `Dimethicone`.
 - **Stage 2B (MVP Expansion — ~50 Verified Ingredients):** Expand to ~50 common sunscreen/skincare ingredients after Phase 3's end-to-end pipeline is proven on the first 10.
@@ -29,7 +29,7 @@
 
 ---
 
-## Phase 3 — Ingredient Identification & Analysis (Core MVP Release)
+## Phase 3 — Ingredient Identification & Analysis (Core MVP Release) *(Completed + Multi-Modal Photo/Camera OCR & Voice Input Integrated)*
 - **Goal:** Complete the deterministic end-to-end pasted-list analysis workflow — proving LabelLens's differentiators **before** adding AI.
 - **Deliverables:**
   - INCI-aware parser & normalizer (handles commas, semicolons, newlines, parentheticals like `Water (Aqua)` / `CI 77891 (Titanium Dioxide)`, chemical names like `1,2-Hexanediol`, slashes like `Caprylic/Capric Triglyceride`, duplicates, oversized/empty inputs).
@@ -62,7 +62,7 @@
 
 ---
 
-## Phase 6 — OCR & Packaging Image Scanning
+## Phase 6 — OCR & Packaging Image Scanning *(Completed Early Per User Request — Integrated in Multi-Modal MVP)*
 - **Goal:** Let users photograph or upload an ingredient label with a mandatory editable confirmation step before analysis.
 - **Deliverables:**
   - Image upload validation (magic-byte type check, max size/dimension caps, ephemeral memory/temp handling, immediate cleanup).

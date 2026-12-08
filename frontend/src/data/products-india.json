@@ -1,0 +1,785 @@
+[
+  {
+    "id": "foxtale-glow-in",
+    "name": "Foxtale Glow Sunscreen SPF 50 PA++++",
+    "brand": "Foxtale",
+    "terms": [
+      "foxtale",
+      "glow sunscreen"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl benzoate, Propylene glycol, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Xanthan Gum, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Cetearyl Olivate, Sorbitan Olivate, Ethylhexyl Triazone, Dimethicone, Niacinamide, Glyceryl monostearate, Phenoxyethanol, Ethylhexylglycerin, Octenidine HCl, Ethyl ascorbic acid, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Tocopherol, Aminomethyl propanol, Disodium EDTA, Simethicone, Allergen free fragrance",
+    "source": {
+      "label": "Foxtale India ingredient listing",
+      "url": "https://foxtale.in/products/glow-sunscreen"
+    }
+  },
+  {
+    "id": "foxtale-ice-burst-in",
+    "name": "Foxtale Ice-Burst Cooling Matte Gel Sunscreen SPF 50 PA++++",
+    "brand": "Foxtale",
+    "terms": [
+      "foxtale",
+      "ice burst"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Ethylhexyl Triazone, Diethylamino Hydroxybenzoyl Hexyl Benzoate, C12-15 Alkyl Benzoate, Diisopropyl Adipate, Propylene Glycol Dicaprylate/Dicaprate, Diisopropyl Sebacate, Cetearyl Olivate, Sorbitan Olivate, Propylene Glycol, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Acrylates/C12-22 Alkyl Methacrylate Copolymer, Niacinamide, Centella Asiatica Extract, Dimethicone, Silica, Phenoxyethanol, Polysilicone-15, Tocopheryl Acetate, Allantoin, Bisabolol, Sodium Polyacrylate Starch, Glyceryl Monostearate, Ammonium Acryloyldimethyltaurate/Beheneth-25 Methacrylate Crosspolymer, Ethylhexylglycerin, Octenidine HCl, Disodium EDTA, Allergen Free Fragrance, CI 45430",
+    "source": {
+      "label": "Foxtale India ingredient listing",
+      "url": "https://foxtale.in/products/50-oil-control-water-gel-sunscreen"
+    }
+  },
+  {
+    "id": "foxtale-ultra-matte-in",
+    "name": "Foxtale Ultra Matte Sunscreen SPF 50 PA++++",
+    "brand": "Foxtale",
+    "terms": [
+      "foxtale",
+      "ultra matte"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl benzoate, Propylene glycol, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Xanthan Gum, Dimethicone, Silica, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Cetearyl Olivate, Sorbitan Olivate, Ethylhexyl Triazone, Glyceryl monostearate, Niacinamide, Phenoxyethanol, Ethylhexylglycerin, Octenidine HCl, Rosmarinus Officinalis Leaf Extract, Palmitoyl Tetrapeptide-7, Chrysin, Glycerin, Pentylene Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, D-Panthenol, Tocopherol, Triethanolamine, Disodium EDTA, Simethicone, Allergen free fragrance",
+    "source": {
+      "label": "Foxtale India ingredient listing",
+      "url": "https://foxtale.in/products/matte-finish-sunscreen"
+    }
+  },
+  {
+    "id": "foxtale-dewy-in",
+    "name": "Foxtale Dewy Finish Sunscreen SPF 50 PA++++",
+    "brand": "Foxtale",
+    "terms": [
+      "foxtale",
+      "dewy finish"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Aqua, C12-15 alkyl benzoate, Propylene glycol, Cyclopentasiloxane, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Xanthan Gum, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl triazone, Dimethicone, Ceteareth-20, Sodium Acrylate/Acryloyldimethyltaurate/Dimethylacrylamide Crosspolymer, Isohexadecane, Polysorbate 60, Niacinamide, Phenoxyethanol, Ethylhexylglycerin, Octenidine HCl, Glyceryl monostearate, Glycerin, Polymethylsilsesquioxane, Rosmarinus Officinalis Leaf Extract, Palmitoyl Tetrapeptide-7, Pentylene Glycol, Chrysin, D-Panthenol, Tocopherol, Carbomer, Triethanolamine, Disodium EDTA, Allergen free fragrance",
+    "source": {
+      "label": "Foxtale India ingredient listing",
+      "url": "https://foxtale.in/products/spf-50-dewy-finish-sunscreen"
+    }
+  },
+  {
+    "id": "hula-hoop-glow-body-in",
+    "name": "Hula Hoop Glow Sunscreen Body Lotion SPF 50 PA+++",
+    "brand": "Hula Hoop by Foxtale",
+    "terms": [
+      "hula hoop",
+      "sunscreen body lotion"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "+++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl Benzoate, Ethylhexyl Methoxycinnamate, Isopropyl myristate, Cyclopentasiloxane, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Glycerin, Glyceryl Stearate, PEG-100 Stearate, Cetyl alcohol, Ethylhexyl Triazone, Propanediol, Niacinamide, Phenoxyethanol, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, 3-O-Ethyl Ascorbic Acid, Tocopheryl acetate, Laminaria Digitata Extract, Cetyl-PG Hydroxyethyl Palmitamide, Ceramide EOP, Ceramide NG, Ceramide NP, Ceramide AS, Ceramide AP, Cholesterol, 1,2-Hexanediol, Hydrogenated Lecithin, Passiflora edulis fruit extract, Butyrospermum Parkii (Shea) Butter, Titanium dioxide, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Silica, Ethylhexylglycerin, Carbomer, Butylated Hydroxytoluene, Disodium EDTA, Triethanolamine, Fragrance",
+    "source": {
+      "label": "Hula Hoop by Foxtale India ingredient listing",
+      "url": "https://foxtale.in/products/sunscreen-body-lotion"
+    }
+  },
+  {
+    "id": "deconstruct-oily-skin-gel-in",
+    "name": "Deconstruct Gel Sunscreen for Oily Skin SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "gel sunscreen",
+      "oily skin"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, C12-C15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis Ethylhexyloxyphenol Methoxyphenyl Triazine, phospholipids, Polysorbate 80, 1,3-Butylene Glycol, Glycerin, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Octyl Salicylate, Cetearyl Olivate, Sorbitan Olivate, Coco-Caprylate/Caprate, Polyglyceryl-2 Isostearate/Dimer Dilinoleate Copolymer, Squalane, Butyloctyl Salicylate, Sodium Carbomer, Glyceryl DiBehenate, Phenoxyethanol, Ethylhexylglycerin, Hydrated Silica, Sodium Gluconate, Dehydroxanthan Gum, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Triethanolamine",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/gel-sunscreen-for-oily-skin-30gm"
+    }
+  },
+  {
+    "id": "deconstruct-invisible-water-in",
+    "name": "Deconstruct Invisible Water Sunscreen SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "invisible water"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Polymethyl Methacrylate, Butyl Methoxy Dibenzoylmethane, Ethyl Hexyl Triazone, Butylene Glycol, Ethylhexyl Methoxycinnamate, Ethylhexyl Salicylate, Propanediol, Octocrylene, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, DMDM Hydantoin, Dibutyl Lauroyl Glutamide, Menthyl Lactate, PPG-26-Buteth-26, PEG-40 Hydrogenated Castor Oil, Dibutyl Ethylhexanoyl Glutamide, Acrylates/ C10-30 Alkyl Acrylate Crosspolymer, Sodium Stearoyl Glutamate, Triethanolamine, C.I 26100, Sclerotium gum, Xanthan gum",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/invisible-water-sunscreen-spf-50-with-encapsulated-uv-filter-technology"
+    }
+  },
+  {
+    "id": "deconstruct-salicylic-gel-in",
+    "name": "Deconstruct Salicylic Acid Gel Sunscreen SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "salicylic acid"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, C12-C15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis Ethylhexyloxyphenol Methoxyphenyl Triazine, Phospholipids, Polysorbate 80, 1,3-Butylene Glycol, Glycerin, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Glyceryl Stearate, PEG-100 Stearate, Octyl Salicylate, Cetearyl Olivate, Sorbitan Olivate, Salicylic Acid, Triethanolamine, Undecane, Tridecane, Sodium Carbomer, Diheptyl Succinate, Capryloyl Glycerin/Sebacic Acid Copolymer, Coco-Caprylate/Caprate, Polyglyceryl-2 Isostearate/Dimer Dilinoleate Copolymer, Squalane, Phenoxyethanol, Ethylhexylglycerin, Glyceryl Dibehenate, Hydrated Silica, Glycine Soja (Soybean) Oil, Daucus Carota Sativa (Carrot) Root Extract, Beta-Carotene, Tocopherol, Sodium Gluconate, Ectoin, Dehydroxanthan Gum, Carbomer, Chlorophyllin-Copper Complex",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/salicylic-acid-gel-sunscreen"
+    }
+  },
+  {
+    "id": "deconstruct-oats-ceramide-in",
+    "name": "Deconstruct Oats & Ceramide Gel Sunscreen SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "oats",
+      "ceramide gel"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, C12-C15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis Ethylhexyloxyphenol Methoxyphenyl Triazine, phospholipids, Polysorbate 80, 1,3-Butylene Glycol, Glycerin, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Octyl Salicylate, Cetearyl Olivate, Sorbitan Olivate, Tanacetum Annuum Flower Extract, PEG-7 Glyceryl Cocoate, Ceramide NP, Hydrolyzed Oat Protein, Coco-Caprylate/Caprate, Polyglyceryl-2 Isostearate/Dimer Dilinoleate Copolymer, Squalane, Butyloctyl Salicylate, Sodium Carbomer, Glyceryl DiBehenate, Phenoxyethanol, Ethylhexylglycerin, Hydrated Silica, Sodium Gluconate, Dehydroxanthan Gum, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Triethanolamine, Ectoin",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/oat-ceramide-gel-sunscreen"
+    }
+  },
+  {
+    "id": "deconstruct-vitamin-c-gel-in",
+    "name": "Deconstruct 5% Vitamin C Gel Sunscreen SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "vitamin c gel"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, C12-C15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis Ethylhexyloxyphenol Methoxyphenyl Triazine, phospholipids, Polysorbate 80, 1,3-Butylene Glycol, 3 O Ethyl Ascorbic Acid, Glycerin, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Octyl Salicylate, Cetearyl Olivate, Sorbitan Olivate, Coco-Caprylate/Caprate, Polyglyceryl-2 Isostearate/Dimer Dilinoleate Copolymer, Squalane, Butyloctyl Salicylate, Sodium Carbomer, Glyceryl DiBehenate, Phenoxyethanol, Ethylhexylglycerin, Hydrated Silica, Sodium Gluconate, Glycine Soja (Soybean) Oil, Daucus Carota Sativa (Carrot) Root Extract, Beta-Carotene, Tocopherol, Dehydroxanthan Gum, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Triethanolamine",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/vitamin-c-sunscreen-30gm"
+    }
+  },
+  {
+    "id": "deconstruct-sunscreen-spray-in",
+    "name": "Deconstruct Sunscreen Spray SPF 50 PA++++",
+    "brand": "Deconstruct",
+    "terms": [
+      "deconstruct",
+      "sunscreen spray"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "spray"
+    },
+    "ingredients": "Aqua, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Benzophenone-3, Phospholipids, 1,3-Butylene Glycol, Methoxycinnamidopropyl Hydroxysultaine, Terephthalylidene Dicamphor Sulfonic Acid, Butylene Glycol, Polyglyceryl 10 Stearate, Niacinamide, Octylmethoxy Cinnamate, Centella Asiatica Extract, Phenoxyethanol, Ethylhexylglycerin, Citrus Sinensis Peel Extract, Tocopherol Acetate, Sodium Gluconate, Sodium Hydroxide, Menthol",
+    "source": {
+      "label": "Deconstruct India ingredient listing",
+      "url": "https://thedeconstruct.in/products/sunscreen-spray-spf-50"
+    }
+  },
+  {
+    "id": "minimalist-silymarin-in",
+    "name": "Minimalist SPF 60 Sunscreen with Silymarin PA++++",
+    "brand": "Minimalist",
+    "terms": [
+      "minimalist",
+      "silymarin"
+    ],
+    "market": "India",
+    "spf": "60",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Water/Aqua, Isododecane, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Arachidyl Alcohol, Propylene Glycol Dicaprylate/Dicaprate, Diisopropyl Sebacate, Titanium Dioxide (nano), Caprylic/Capric Triglyceride, Nylon-12, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Butylene Glycol, Diisopropyl Adipate, C12-15 Alkyl Benzoate, PEG 100-Stearate, Glyceryl Stearate, Behenyl Alcohol, Silybum Marianum Extract, Sodium Hyaluronate, Tocopheryl Acetate, Arachidyl Glucoside, Xanthan Gum, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyacrylate Crosspolymer-6, Acacia Senegal Gum, Allantoin, Phenoxyethanol, Ethylhexylglycerin, Trisodium Ethylenediamine Disuccinate",
+    "source": {
+      "label": "Minimalist India ingredient listing",
+      "url": "https://beminimalist.co/products/spf-60-silymarin"
+    }
+  },
+  {
+    "id": "minimalist-multivitamin-in",
+    "name": "Minimalist Multi-Vitamin SPF 50 Sunscreen PA++++",
+    "brand": "Minimalist",
+    "terms": [
+      "minimalist",
+      "multi vitamin"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Water/Aqua, Octocrylene, Butyl Methoxydibenzoylmethane, Isododecane, Niacinamide, Caprylic/Capric Triglyceride, Arachidyl Alcohol, Titanium Dioxide, Propylene Glycol Dicaprylate/Dicaprate, Diisopropyl Sebacate, Ethylhexyl Triazone, Diisopropyl Adipate, C12-15 Alkyl Benzoate, Butylene Glycol, Allantoin, Panthenol, Sodium Hyaluronate, Linoleic Acid, Linolenic Acid, Behenyl Alcohol, Arachidyl Glucoside, Phenoxyethanol, Glyceryl Stearate, PEG-100 Stearate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Tocopheryl acetate, Acacia Senegal Gum, Xanthan Gum, Ethylhexylglycerin, Silica, Trisodium Ethylenediamine Disuccinate",
+    "source": {
+      "label": "Minimalist India ingredient listing",
+      "url": "https://beminimalist.co/products/multi-vitamin-spf-50"
+    }
+  },
+  {
+    "id": "minimalist-light-fluid-in",
+    "name": "Minimalist Light Fluid SPF 50 Sunscreen PA++++",
+    "brand": "Minimalist",
+    "terms": [
+      "minimalist",
+      "light fluid"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Water/Aqua, Ethylhexyl Methoxycinnamate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Dimethicone, Ethoxydiglycol, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Propylene Glycol Dicaprylate/Dicaprate, Diisopropyl Sebacate, Diisopropyl Adipate, C12-15 Alkyl Benzoate, Butylene Glycol, Phenoxyethanol, VP/Eicosene Copolymer, Isododecane, Pentylene Glycol, Potassium Cetyl Phosphate, Acrylates/Polytrimethylsiloxymethacrylate Copolymer, Decyl Glucoside, Triethanolamine, Carbomer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Polyacrylate Crosspolymer-6, Ethylhexylglycerin, Trisodium Ethylenediamine Disuccinate, Propylene Glycol, Cyclopentasiloxane, Dimethicone Crosspolymer, Caprylyl Methicone, PEG-12 Dimethicone/PPG-20 Crosspolymer, Polymethylsilsesquioxane, Xanthan Gum",
+    "source": {
+      "label": "Minimalist India ingredient listing",
+      "url": "https://beminimalist.co/products/light-fluid-spf-50-sunscreen"
+    }
+  },
+  {
+    "id": "reequil-ultra-matte-in",
+    "name": "Re’equil Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
+    "brand": "Re’equil",
+    "terms": [
+      "reequil",
+      "ultra matte",
+      "dry touch"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Cyclopentasiloxane, Dimethicone/Vinyl Dimethicone Crosspolymer, Ethylhexyl Methoxycinnamate, Caprylyl Methicone, Neopentyl Glycol Diheptanoate, Diethylhexyl Butamido Triazone, Zinc Oxide, Diethylamino Hydroxybenzoyl Hexyl Benzoate, PEG-12 Dimethicone/PPG-20 Crosspolymer, Tapioca Starch, Titanium Dioxide, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Caprylic/Capric Triglyceride, Dicaprylyl Carbonate, Physalis Angulata Extract, Alumina, Triethoxycaprylylsilane, Polymethylsilsesquioxane, Simethicone, Dimethylmethoxy Chromanol, Tocopherol, Fragrance",
+    "source": {
+      "label": "Re’equil India ingredient listing",
+      "url": "https://www.reequil.com/products/ultra-matte-dry-touch-sunscreen-gel-spf-50-pa"
+    }
+  },
+  {
+    "id": "reequil-oxybenzone-omc-free-in",
+    "name": "Re’equil Oxybenzone & OMC Free Sunscreen",
+    "brand": "Re’equil",
+    "terms": [
+      "reequil",
+      "oxybenzone",
+      "omc free"
+    ],
+    "market": "India",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Octocrylene, Ethylhexyl Salicylate, Diethylhexyl Carbonate, Glycerin, Neopentyl Glycol Diheptanoate, Potassium Cetyl Phosphate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Cetyl Alcohol, Butylene Glycol, Tris-Biphenyl Triazine, Dimethicone, Stearyl Alcohol, Sodium Polyacrylate, Olea Europaea Leaf Extract, Phenoxyethanol, Hydrogenated Polydecene, Decyl Glucoside, Tocopheryl Acetate, Xanthan Gum, Triethanolamine, Caprylyl Methicone, Microcrystalline Wax, Disodium EDTA, Ethylhexylglycerin, Arachidyl Alcohol, Propylene Glycol, Silica Silylate, Disodium Phosphate, Trideceth-6",
+    "source": {
+      "label": "Re’equil India ingredient listing",
+      "url": "https://www.reequil.com/products/oxybenzone-free-sunscreen-spf-50-for-oily-acne-prone-skin"
+    }
+  },
+  {
+    "id": "reequil-sheer-zinc-in",
+    "name": "Re’equil Sheer Zinc Tinted Sunscreen SPF 50 PA+++",
+    "brand": "Re’equil",
+    "terms": [
+      "reequil",
+      "sheer zinc"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "+++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Cyclopentasiloxane, Zinc Oxide, Dimethicone/Vinyl Dimethicone Crosspolymer, Coco-Caprylate/Caprate, Caprylyl Methicone, Diisostearyl Malate, Hydrogenated Soy Polyglycerides, PEG-12 Dimethicone/PPG-20 Crosspolymer, C15-19 Alkane, Isododecane, C15-23 Alkane, Polyhydroxystearic Acid, Triethoxycaprylylsilane, Dimethicone/Bis-Isobutyl PPG-20 Crosspolymer, Octadecane, Dimethylmethoxy Chromanol, Isopropyl Titanium Triisostearate, Bis-PEG-15 Dimethicone/Ipdi Copolymer, PEG-2 Soyamine, Stearyl Dimethicone, Octadecene, CI 77492, CI 77491, Fragrance",
+    "source": {
+      "label": "Re’equil India ingredient listing",
+      "url": "https://www.reequil.com/products/zinc-mineral-tinted-sunscreen"
+    }
+  },
+  {
+    "id": "reequil-ultra-uv-hydrating-in",
+    "name": "Re’equil Ultra UV Hydrating Sunscreen SPF 50 PA++++",
+    "brand": "Re’equil",
+    "terms": [
+      "reequil",
+      "ultra uv",
+      "hydrating sunscreen"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "AQUA, TRIHEPTANOIN, BUTYLENE GLYCOL, DICAPRYLYL CARBONATE, PROPYLHEPTYL CAPRYLATE, GLYCERIN, COCO CAPRYLATE/CAPRATE, XYLITOL, DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, POLYSILICONE-15, C12-15 ALKYL BENZOATE, DIBUTYL ADIPATE, ETHYLHEXYL TRIAZONE, PROPYLENE GLYCOL DICAPRYLATE/DICAPRATE, STEARYL DIMETHICONE, PROPANEDIOL, GLYCERYL STEARATE CITRATE, METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL, POLYGLYCERYL-3 METHYLGLUCOSE DISTEARATE, BIS- ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE, TRIMETHYLPENTANEDIOL/ADIPIC ACID/GLYCERIN CROSSPOLYMER, CETYL LACTATE, SACCHARIDE ISOMERATE, LECITHIN, SODIUM STEAROYL GLUTAMATE, CERAMIDE AP, PHYTOSPHINGOSINE, PHYTOSTEROLS, TOCOPHEROL, ASCORBYL PALMITATE, CERAMIDE EOP, AMMONIUM ACRYLOYLDIMETHYLTAURATE/BEHENETH-25 METHACRYLATE CROSSPOLYMER, OCTADECENE, OCTYLDODECANOL, POLYGLYCERYL-3 POLYRICINOLEATE, DECYL GLUCOSIDE, SODIUM HYALURONATE, CERAMIDE NP, PHOSPHATIDYLCHOLINE, CETEARYL OLIVATE, GLYCERYL GLUCOSIDE, SORBITAN OLIVATE, DISODIUM EDTA, PHENOXYETHANOL, CAPRYLHYDROXAMIC ACID, GLYCERYL CAPRYLATE, PROPYLENE GLYCOL, XANTHAN GUM, ETHYLHEXYLGLYCERIN, 1,2-HEXANEDIOL, TRISODIUM ETHYLENEDIAMINE DISUCCINATE, CITRIC ACID, SODIUM CITRATE, FRAGRANCE",
+    "source": {
+      "label": "Re’equil India ingredient listing",
+      "url": "https://www.reequil.com/products/reequil-ultra-uv-hydrating-sunscreen"
+    }
+  },
+  {
+    "id": "reequil-oil-free-aquagel-in",
+    "name": "Re’equil Oil-Free Aquagel Sunscreen",
+    "brand": "Re’equil",
+    "terms": [
+      "reequil",
+      "oil free",
+      "aquagel"
+    ],
+    "market": "India",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Butylene Glycol, Dibutyl Adipate, Caprylyl Methicone, Polyglyceryl-3 Methylglucose Distearate, Glycerin, Coco-Caprylate/Caprate, Polysilicone-15, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Propanediol, C12-15 Alkyl Benzoate, Ethylhexyl Triazone, Propylene Glycol Dicaprylate/Dicaprate, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Stearyl Alcohol, Behenyl Alcohol, Decyl Glucoside, Arachidyl Alcohol, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Carbomer, Sodium Stearoyl Glutamate, Trimethylpentanediol/Adipic Acid/Glycerin Crosspolymer, Lecithin, Sodium Hyaluronate, Sodium Polyacryloyldimethyl Taurate, Phenoxyethanol, Caprylhydroxamic Acid, Glyceryl Caprylate, Caesalpinia Spinosa Gum, Glyceryl Polyacrylate, Pentylene Glycol, Propylene Glycol, Xanthan Gum, Lignoceryl Alcohol, Disodium EDTA, Carnosine, Trisodium Ethylenediamine Disuccinate, Sodium Hydroxide, Fragrance",
+    "source": {
+      "label": "Re’equil India ingredient listing",
+      "url": "https://www.reequil.com/products/oil-free-aqua-gel-sunscreen"
+    }
+  },
+  {
+    "id": "dot-key-barrier-repair-in",
+    "name": "Dot & Key Barrier Repair Sunscreen SPF 50 PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "barrier repair"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Aqua, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Butylene Glycol, Ethylhexyl Triazone, C12-15 Alkyl Benzoate, Dibutyl Adipate, Propylene Glycol Dicaprylate/Dicaprate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Lecithin, Polyglyceryl-3 Polyricinoleate, Phenoxyethanol, Ethylhexylglycerin, Trisodium Ethylenediamine Disuccinate, Methylpropanediol, C12-15 Alkyl Benzoate, Dimethicone, Sodium Acrylates Copolymer, Lecithin, Glycerin, Caprylic/Capric Triglyceride, Titanium Dioxide, Silica, Dimethicone, Terephthalylidene Dicamphor Sulfonic Acid, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Aqua, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Sodium Hyaluronate, Xylitylglucoside, Anhydroxylitol, Xylitol, Ectoin, Biosaccharide Gum-4, Glycerin, Aqua, Vaccinium Angustifolium (Blueberry) Fruit Extract, Tocopheryl Acetate, Laminaria Digitata Extract, Hydrogenated Lecithin, Cetyl-PG Hydroxyethyl Palmitamide, Ceramide (1, 2, 3, 4, 6II), Cholesterol, 1,2-hexanediol, Aqua, Oryza Sativa (Rice) Extract, Saccharomyces Ferment Lysate Filtrate, Citric acid, Sodium Benzoate, Potassium Sorbate, Lactococcus Ferment Lysate, Glycerin, Aqua, Butylene Glycol, Carbomer, Polysorbate 20, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Butyloctyl Salicylate, Cetearyl Alcohol, Zea Mays (Corn) Starch, Glyceryl Stearate, Polyacrylate-13, Polyisobutene, Polysorbate 20, Allantoin, Sodium Hydroxide, Disodium EDTA, Sodium Gluconate, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/barrier-repair-sunscreen"
+    }
+  },
+  {
+    "id": "dot-key-vitamin-c-e-in",
+    "name": "Dot & Key Vitamin C + E Sunscreen SPF 50+ PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "vitamin c e"
+    ],
+    "market": "India",
+    "spf": "50+",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Butylene Glycol, Ethylhexyl Triazone, C12-15 Alkyl Benzoate, Dibutyl Adipate, Propylene Glycol Dicaprylate/Dicaprate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Lecithin, Polyglyceryl-3 Polyricinoleate, Phenoxyethanol, Ethylhexylglycerin, Trisodium Ethylenediamine Disuccinate, Isododecane, Caprylic/Capric Triglyceride, Dicaprylyl Carbonate, Glycerin, Titanium Dioxide, Silica, Dimethicone, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Aqua, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Glyceryl Citrate/Lactate/Linoleate/Oleate, Propanediol, Ascorbyl Glucoside, Citrus Sinensis (Blood Orange) Fruit Extract, Glycerin, Water, Terminalia Ferdinandiana Fruit Extract, Niacinamide, Zea Mays (Corn) Starch, Polyacrylate-13, Polyisobutene, Polysorbate 20, Polyacrylate Crosspolymer-6, Sodium Gluconate, Xanthan Gum, Disodium EDTA, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/dot-key-vitamin-c-e-spf-50-pa-face-sunscreen-for-glowing-skin-uv-protection-for-dull-skin"
+    }
+  },
+  {
+    "id": "dot-key-vitamin-c-e-mineral-in",
+    "name": "Dot & Key Vitamin C + E 100% Mineral Sunscreen SPF 50+ PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "vitamin c e",
+      "mineral sunscreen"
+    ],
+    "market": "India",
+    "spf": "50+",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Aqua, Zinc Oxide, C12-15 Alkyl Benzoate, Isostearic Acid, Polyhydroxystearic Acid, Dimethicone, Isododecane, C12-15 Alkyl Benzoate, Cyclopentasiloxane, Cyclopentasiloxane, PEG/PPG-18/18 Dimethicone, Titanium Dioxide, Silica, Dimethicone, Cyclopentasiloxane, Dimethicone Crosspolymer, Cyclopentasiloxane, Cetearyl Dimethicone/Vinyl Dimethicone Crosspolymer, Glycerin, Propylene Glycol, C13-15 Alkane, Disteardimonium Hectorite, Polyglyceryl-3 Polyricinoleate, Sodium Chloride, Lauryl PEG-10 Tris(trimethylsiloxy)silylethyl Dimethicone, Peg -9 Dimethicone, Polyglyceryl-3 Polyricinoleate, Sorbitan Isostearate, Ascorbyl Glucoside, Glycerin, Water, Terminalia Ferdinandiana Fruit Extract, Citrus Sinensis (Blood Orange) Fruit Extract, Disodium EDTA, Fructooligosaccharides, Beta Vulgaris (Beet) Root Extract, Water, Niacinamide, Sodium Gluconate, Xanthan Gum, Tocopheryl Acetate, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/vitamin-c-e-mineral-sunscreen"
+    }
+  },
+  {
+    "id": "dot-key-dragon-fruit-in",
+    "name": "Dot & Key Dragon Fruit Bounce Gel Sunscreen SPF 50+ PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "dragon fruit",
+      "bounce"
+    ],
+    "market": "India",
+    "spf": "50+",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Propanediol, Lecithin, Phenoxyethanol, Hydroxyacetophenone, Terephthalylidene Dicamphor Sulfonic Acid, Phenylbenzimidazole Sulfonic Acid, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Aqua, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Dimethicone, Triethanolamine, Butylene Glycol, Propylene Glycol, Isododecane, Hylocereus Undatus Fruit Extract, Propylene Glycol, Sodium Benzoate, Phenoxyethanol, Ethylhexylglycerin, Aqua, Propanediol, Ectoin, Silanetriol, Hyaluronic Acid, Methylpropanediol, Citric Acid, Water (Aqua), Sodium Hyaluronate Crosspolymer, Sodium Hyaluronate, Glycerin, Aqua, Butylene Glycol, Carbomer, Polysorbate 20, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Laminaria Digitata Extract, Hydrogenated Lecithin, Cetyl-PG Hydroxyethyl Palmitamide, Ceramide (1, 2, 3, 4, 6II), Cholesterol, 1,2-Hexanediol, Niacinamide, Panthenol, Tocopheryl Acetate, Ammonium Acryloyldimethyltaurate/VP Copolymer, Polyacrylate Crosspolymer-6, Xanthan Gum, Sodium Stearoyl Glutamate, Dimethicone/Vinyl Dimethicone Crosspolymer, Silica, Allantoin, Disodium EDTA, Sodium Gluconate, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/dot-key-dragon-fruit-bounce-sunscreen-in-vivo-tested-spf-50-pa-50g"
+    }
+  },
+  {
+    "id": "dot-key-watermelon-in",
+    "name": "Dot & Key Watermelon Cooling Sunscreen SPF 50+ PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "watermelon"
+    ],
+    "market": "India",
+    "spf": "50+",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Butylene Glycol, Ethylhexyl Triazone, C12-15 Alkyl Benzoate, Dibutyl Adipate, Propylene Glycol Dicaprylate/Dicaprate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Lecithin, Polyglyceryl-3 Polyricinoleate, Phenoxyethanol, Ethylhexylglycerin, Trisodium Ethylenediamine Disuccinate, Dimethicone, Glycerin, Methylpropanediol, Titanium Dioxide, Silica, Dimethicone, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Aqua, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Terephthalylidene Dicamphor Sulfonic Acid, Citrullus Lanatus (Watermelon) Fruit Extract, Sodium Hyaluronate, Aloe Barbadensis (Aloe Vera) Leaf Juice, Oxothiazolidine, Butylene Glycol, Aqua, Sodium Benzoate, Tocopheryl Acetate, Dibutyl Adipate, C12-15 Alkyl Benzoate, Caprylic/Capric Triglyceride, Hydrogenated Polyisobutene, Sodium Lactate, Menthyl Lactate, Butyloctyl Salicylate, Zea Mays (Corn) Starch, Sorbitan Stearate, Sucrose Cocoate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, C14-22 Alcohols, C12-20 Alkyl Glucoside, Sodium Hydroxide, Sodium Gluconate, Disodium EDTA, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/watermelon-cooling-spf-50-face-sunscreen"
+    }
+  },
+  {
+    "id": "dot-key-cica-niacinamide-in",
+    "name": "Dot & Key Cica + Niacinamide Mattifying Gel Sunscreen SPF 50+ PA++++",
+    "brand": "Dot & Key",
+    "terms": [
+      "dot and key",
+      "cica",
+      "niacinamide"
+    ],
+    "market": "India",
+    "spf": "50+",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Water, Butyl Methoxydibenzoylmethane, Ethylhexyl Methoxycinnamate, Octocrylene, Propylene Glycol, Phosphate Ester, Phenoxyethanol, Ethylhexylglycerin, Methylpropanediol, Glycerin, Titanium Dioxide, Silica, Dimethicone, Sodium Acrylates Copolymer, Lecithin, Caprylic/Capric Triglyceride, Cyclopentasiloxane, Butyloctyl Salicylate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Terephthalylidene Dicamphor Sulfonic Acid, Ethylhexyl Triazone, C12-15 Alkyl Benzoate, Xylitylglucoside, Anhydroxylitol, Xylitol, Sorbitan Stearate, Sucrose Cocoate, Cetearyl Alcohol, Sorbitan Stearate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Dimethicone, Trideceth-6, PEG/PPG-18/18 Dimethicone, Allantoin, Dimethicone, Tocopheryl Acetate, Lactococcus Ferment Lysate, Glycerin, Aqua, Vaccinium Angustifolium (Blueberry) Fruit Extract, Laminaria Digitata Extract, Hydrogenated Lecithin, Cetyl-PG Hydroxyethyl Palmitamide, Ceramide (1, 2, 3, 4, 6II), Cholesterol, 1,2-hexanediol, Sodium Hyaluronate, Aqua, Oryza Sativa (Rice) Extract, Saccharomyces ferment lysate filtrate, Citric acid, Sodium Benzoate, Potassium sorbate, Glycerin, Aqua, Butylene Glycol, Carbomer, Polysorbate 20, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Sodium Gluconate, Disodium EDTA, Sodium Hydroxide, Phenoxyethanol, Ethylhexylglycerin",
+    "source": {
+      "label": "Dot & Key India ingredient listing",
+      "url": "https://www.dotandkey.com/products/cica-calming-mattifying-sunscreen-spf-50-pa"
+    }
+  },
+  {
+    "id": "conscious-chemist-berry-bright-in",
+    "name": "Conscious Chemist Berry Bright Sunscreen SPF 50 PA++++",
+    "brand": "Conscious Chemist",
+    "terms": [
+      "conscious chemist",
+      "berry bright"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Titanium Dioxide, Zinc Oxide, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Octocrylene, 1,3-Butylene Glycol, Lecithin, Ceramide NP, Phospholipids, Aluminum Hydroxide, Stearic Acid, Helianthus Annuus (Sunflower) Seed Oil, Alpha Lipoic Acid, Sodium Polyacrylate, Xylitol, Hectorite, Hydroxyethylcellulose, Niacinamide, Ceramide AP, Ceramide EOP, Cholesterol, Sodium Lauroyl Lactylate, Caprylic Acid, Glyceryl Stearate, Sodium Hyaluronate, Phytosphingosine, Milk Thistle Extract, D-alpha Tocopherol Acetate, Olive Squalane, Sorbitol, Resveratrol, Black Berry Extract, Sodium Levulinate, Potassium Sorbate, Fragrance",
+    "source": {
+      "label": "Conscious Chemist India ingredient listing",
+      "url": "https://consciouschemist.com/products/berry-bright-sunscreen-water-resistant"
+    }
+  },
+  {
+    "id": "conscious-chemist-peach-the-sun-in",
+    "name": "Conscious Chemist Peach the Sun Sunscreen SPF 50 PA++++",
+    "brand": "Conscious Chemist",
+    "terms": [
+      "conscious chemist",
+      "peach the sun"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Titanium Dioxide, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoy methane, Octocrylene , 1,3-Butylene Glycol, Lecithin, Ceramide Np, Phospholipids, Aluminium Hydroxide, Stearic Acid, Helianthus Annuus (Sunflower) Seed Oil, Oryza Sativa (Rice) Extract, Sodium Polyacrylate, Xylitol, Prunus Persica (peach) Fruit Extract, Ethyl Ascorbic Acid, Sodium Lauroyl Lactylate, Glycery Stearate, Sodium Hyaluronate, D-alpha Tocopherol Acetate, C12 C15 Alkyl Benzoate, Sorbitol, Sodium Levulinate, Potassium Sorbate, Fragrance, Cl 15510",
+    "source": {
+      "label": "Conscious Chemist India ingredient listing",
+      "url": "https://consciouschemist.com/products/hybrid-peach-sunscreen-spf-50-pa-zero-whitecast"
+    }
+  },
+  {
+    "id": "conscious-chemist-sun-drink-in",
+    "name": "Conscious Chemist Sun Drink Oil Free Sunscreen SPF 50 PA++++",
+    "brand": "Conscious Chemist",
+    "terms": [
+      "conscious chemist",
+      "sun drink"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Titanium Dioxide, Zinc Oxide, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Octocrylene, 1,3-Butylene glycol, Lecithin, Ceramide NP, Phospholipids, Aluminum Hydroxide, Stearic Acid, Helianthus Annuus (Sunflower) Seed Oil, Alpha lipoic acid, Sodium Polyacrylate, Xylitol, Ceramide AP, Ceramide EOP, Cholesterol, Sodium Lauroyl Lactylate, Caprylic Acid, Glyceryl Stearate, Sodium Hyaluronate, Phytosphingosine, Milk Thistle Extract, D-alpha Tocopherol Acetate, Olive squalane, Sorbitol, Resveratrol, Sodium Levulinate, Potassium Sorbate",
+    "source": {
+      "label": "Conscious Chemist India ingredient listing",
+      "url": "https://consciouschemist.com/products/sun-drink-oil-free-sunscreen-50-gm-af"
+    }
+  },
+  {
+    "id": "wishcare-niacinamide-oil-balance-in",
+    "name": "WishCare Niacinamide Oil Balance Fluid Sunscreen SPF 50 PA++++",
+    "brand": "WishCare",
+    "terms": [
+      "wishcare",
+      "niacinamide",
+      "oil balance"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Cyclopentasiloxane, Octyl Salicylate, Niacinamide, Silica, Avobenzone, Octocrylene, Butylene Glycol, Glycerine, Homosalate, Tapioca Starch, Neopentyl Glycol Diheptanoate, AMPS/HEMA Crosspolymer, C13-15 Alkane, Coco-Glucoside, Octyldodecanol, Polysorbate-20, Zinc Oxide, Titanium Dioxide, Oats Extract, Zinc PCA, Cetearyl Olivate, Sorbitan Olivate, Ceramide AP, Ceramide NP, Ceramide EOS, D-Panthenol, Centella Asiatica Extract, Ethylhexyl Glycerine, Phenoxyethanol, Coco-Glucoside, Xanthan Gum, Tocopherol Acetate, Hyaluronic Acid, Citric Acid",
+    "source": {
+      "label": "WishCare India ingredient listing",
+      "url": "https://www.mywishcare.com/products/niacinamide-oil-balance-fluid-spf-50-sunscreen"
+    }
+  },
+  {
+    "id": "wishcare-vitamin-c-pure-glow-milk-in",
+    "name": "WishCare Vitamin C Pure Glow Milk Sunscreen SPF 50 PA++++",
+    "brand": "WishCare",
+    "terms": [
+      "wishcare",
+      "pure glow milk"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Cyclopentasiloxane, Octyl Salicylate, Silica, Avobenzone, Octocrylene, Butylene Glycol, Glycerine, Homosalate, Octyldodecanol, Polysorbate-20, AMPS/HEMA Crosspolymer, C13-15 Alkane, Coco-Glucoside, Zinc Oxide, Titanium Dioxide, Cetearyl Olivate, Sorbitan Olivate, D-Panthenol, 3-O-Ethyl Ascorbic Acid, Coco- Glucoside, Soy Milk Peptide, Niacinamide, Kojic Acid, Xanthan Gum, Tocopherol Acetate, Licorice Extract, Ceramide AP, Ceramide NP, Ceramide EOS, Hyaluronic Acid, EthylhexylGlycerine, Phenoxyethanol, Citric Acid",
+    "source": {
+      "label": "WishCare India ingredient listing",
+      "url": "https://www.mywishcare.com/products/vitamin-c-pure-glow-milk-spf-50-sunscreen"
+    }
+  },
+  {
+    "id": "plum-niacinamide-rice-in",
+    "name": "Plum 2% Niacinamide & Rice Water Hybrid Sunscreen SPF 50 PA++++",
+    "brand": "Plum",
+    "terms": [
+      "plum",
+      "niacinamide",
+      "rice water",
+      "hybrid"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Benzophenone-3, Phospholipids, 1,3-Butylene Glycol, Propanediol, Niacinamide, Glycerin, Titanium Dioxide, Rice Ferment Filtrate, Oryza Sativa (Rice) Extract, Aluminum Hydroxide, Benzyl Alcohol, Hydroxyacetophenone, Stearic Acid, Caprylyl Glycol, Ammonium Acryloyldimethyltaurate/VP Copolymer, Sodium Polyacryloyldimethyl Taurate, Sodium Benzoate, Potassium Sorbate, Sodium Gluconate, D-Panthenol",
+    "source": {
+      "label": "Plum India ingredient listing",
+      "url": "https://plumgoodness.com/products/plum-2-niacinamide-rice-water-spf-50-pa-sunscreen-reduces-blemishes-brightens-skin-protects-from-uva-uvb-rays-fragrance-free-all-skin-types-100-vegan"
+    }
+  },
+  {
+    "id": "plum-cica-aqua-light-in",
+    "name": "Plum Cica & Hyaluronic Acid Aqua-Light Sunscreen SPF 50",
+    "brand": "Plum",
+    "terms": [
+      "plum",
+      "cica",
+      "hyaluronic acid",
+      "aqua light"
+    ],
+    "market": "India",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl Benzoate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Carbomer, 1,3-Butylene Glycol, Betaine, Caprylic/Capric Triglyceride, Helianthus Annuus (Sunflower) Seed Oil, Propanediol, Cetearyl Olivate, Sorbitan Olivate, Glycerin, Cetearyl Alcohol, Glyceryl Stearate, Titanium Dioxide, Zinc Oxide, Triethoxycaprylylsilane, Centella Asiatica (Cica) Extract, Hydrolyzed Sodium Hyaluronate, Sodium Hyaluronate Crosspolymer, Sodium Acetylated Hyaluronate, Sodium Hyaluronate, Argania Spinosa (Argan) Kernel Oil, Allantoin, Phenoxyethanol, Ethylhexylglycerin, Pentylene Glycol, Sodium Gluconate, Cocos Nucifera (Coconut) Oil, Lecithin, Xanthan Gum, Tocopheryl Acetate, Citric Acid",
+    "source": {
+      "label": "Plum India ingredient listing",
+      "url": "https://plumgoodness.com/products/cica-hyaluronic-acid-spf-50-pa-sunscreen"
+    }
+  },
+  {
+    "id": "plum-green-tea-zinc-in",
+    "name": "Plum Green Tea & Zinc Super-Matte Sunscreen Gel SPF 50 PA++++",
+    "brand": "Plum",
+    "terms": [
+      "plum",
+      "green tea",
+      "zinc",
+      "super matte"
+    ],
+    "market": "India",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Aqua, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Benzophenone-3, Butylene Glycol, Phospholipids, Glycerin, C12-15 Alkyl Benzoate, Betaine, Chitosan, Dimethicone, C12-17 Alkane, Sodium Polyacrylate, Titanium Dioxide, Aluminum Dioxide, Stearic Acid, Cetearyl Olivate, Sorbitan Olivate, Dicetyl Phosphate, Ceteth-10 Phosphate, Cetearyl Alcohol, Glyceryl Stearate, PEG-100 Stearate, Sodium Acrylates Copolymer, Lecithin, Camellia Sinensis (Green Tea) Leaf Extract, Zinc PCA, Propanediol, Olive Oil Glycereth-8 Ester, Ethylhexylglycerin, Phenoxyethanol, Xylitol, Silica, 1,2-Hexanediol, Glyceryl Acrylate/Acrylic Acid Copolymer, Sodium Polyacryloyldimethyl Taurate, Cyclodextrin, Sodium Gluconate",
+    "source": {
+      "label": "Plum India ingredient listing",
+      "url": "https://plumgoodness.com/products/green-tea-zinc-super-matte-spf-50-sunscreen-gel-for-oily-acne-prone-skin-copy"
+    }
+  },
+  {
+    "id": "plum-yuzu-alpha-arbutin-in",
+    "name": "Plum Yuzu & Alpha Arbutin Weightless Fluid Sunscreen SPF 35 PA++++",
+    "brand": "Plum",
+    "terms": [
+      "plum",
+      "yuzu",
+      "alpha arbutin"
+    ],
+    "market": "India",
+    "spf": "35",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Aqua, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Benzophenone-3, Butylene Glycol, Phospholipids, Glycerin, Isopentyldiol, Titanium Dioxide, Dicaprylyl Carbonate, Dibutyl Adipate, C12-15 Alkyl Benzoate, Alpha-Arbutin, Citrus Junos (Yuzu) Fruit Extract, Phenoxyethanol, Ethylhexylglycerin, Silica, Polyacrylate-13, Polyisobutene, Polysorbate-20, 1,2-Hexanediol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Tocopheryl Acetate, Disodium EDTA, Glyceryl Acrylate/Acrylic Acid Copolymer",
+    "source": {
+      "label": "Plum India ingredient listing",
+      "url": "https://plumgoodness.com/products/plum-yuzu-alpha-arbutin-weightless-fluid-sunscreen-35-pa-helps-fade-tan-dark-spots-ultra-light-texture-50-gm"
+    }
+  },
+  {
+    "id": "plum-squalane-dewy-bright-in",
+    "name": "Plum Squalane & Vitamin E Dewy-Bright Sunscreen SPF 50",
+    "brand": "Plum",
+    "terms": [
+      "plum",
+      "squalane",
+      "dewy bright"
+    ],
+    "market": "India",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Aqua, C12-15 Alkyl Benzoate, Ethylhexyl Salicylate, Dimethicone, Glyceryl Stearate, PEG-100 Stearate, Sodium Polyacryloyldimethyl Taurate, Hydrogenated Polydecene, Trideceth-10, Octocrylene, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Decyl Glucoside, Propylene Glycol, Xanthan Gum, Squalane, Neopentyl Glycol Diheptanoate, Silica, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Sodium Gluconate, Phenoxyethanol, Dimethicone/Vinyl Dimethicone Crosspolymer, Tocopheryl Acetate, Ethylhexylglycerin, Ethylhexyl Triazone",
+    "source": {
+      "label": "Plum India ingredient listing",
+      "url": "https://plumgoodness.com/products/squalane-vitamin-e-spf-50-pa-dewy-bright-sunscreen?variant=43532618006588"
+    }
+  }
+]

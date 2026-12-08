@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cetaphil-gentle-skin-cleanser-in",
+    "name": "Cetaphil Gentle Skin Cleanser",
+    "brand": "Cetaphil",
+    "terms": ["cetaphil", "gentle skin cleanser"],
+    "market": "India",
+    "context": {"category": "skincare", "exposureMode": "rinse_off", "productForm": "cleanser"},
+    "ingredients": "Aqua, Glycerin, Cetearyl Alcohol, Panthenol, Niacinamide, Pantolactone, Xanthan Gum, Sodium Cocoyl Isethionate, Sodium Benzoate, Citric Acid",
+    "source": {"label": "Cetaphil India ingredient listing", "url": "https://www.cetaphil.in/products/cleansers/gentle-skin-cleanser/8906005274105.html"}
+  },
+  {
+    "id": "cetaphil-gentle-exfoliating-sa-cleanser-in",
+    "name": "Cetaphil Gentle Exfoliating SA Cleanser",
+    "brand": "Cetaphil",
+    "terms": ["cetaphil", "gentle exfoliating", "sa cleanser"],
+    "market": "India",
+    "context": {"category": "skincare", "exposureMode": "rinse_off", "productForm": "cleanser"},
+    "ingredients": "Aqua, Glycerin, Cocamidopropyl Betaine, Coco-Glucoside, Gluconolactone, Betaine, PEG-120 Methyl Glucose Dioleate, Sodium Cocoamphoacetate, Glycereth-26, Panthenol, Mandelic Acid, Sodium Citrate, Sodium Hydroxide, Phenoxyethanol, Citric Acid, Ethylhexylglycerin, Disodium EDTA, Niacinamide, Salicylic Acid (Keratolytic Agent), Pantolactone, Tocopherol, Helianthus Annuus Seed Oil",
+    "source": {"label": "Cetaphil India ingredient listing", "url": "https://www.cetaphil.in/products-3/cetaphil-gentle-exfoliating-sa-cleanser/3499320017275.html"}
+  }
+]

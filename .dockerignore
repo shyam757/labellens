@@ -1,0 +1,11 @@
+**
+!README.md
+!backend/Dockerfile
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/app/
+!backend/app/**
+!data/curated/*.json
+**/__pycache__
+**/.env*
+**/.pytest*

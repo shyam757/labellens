@@ -20,6 +20,7 @@ git commit -m "docs(phase-0): initialize architecture, scientific integrity, sec
 ---
 
 ## Phase 1 Prompt — Application Foundation (React/TS/Tailwind + FastAPI)
+**Recommended Model:** `Gemini 4 Neon (Medium)` *(or `Carbon (Medium)`)*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/DEVELOPMENT_STATUS.md, docs/ARCHITECTURE.md, docs/SECURITY_REQUIREMENTS.md, and docs/DEFINITION_OF_DONE.md.
@@ -46,6 +47,7 @@ Now execute ONLY Phase 1 — Application Foundation:
 ---
 
 ## Phase 2A Prompt — Curated Knowledge Base Schema & First 10 Verified Ingredients
+**Recommended Model:** `Gemini 4 Carbon (Medium or High)` — *foundational schema & primary toxicology/regulatory source verification*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/DATABASE_DESIGN.md, docs/DATA_SOURCE_STRATEGY.md, and docs/SCIENTIFIC_INTEGRITY.md.
@@ -76,6 +78,7 @@ Now execute ONLY Phase 2A — Curated Knowledge Base (Schema + 10 Verified Start
 ---
 
 ## Phase 3 Prompt — Deterministic Parser, Matcher, `/api/analyze` & Evidence-First Results UI (MVP)
+**Recommended Model:** `Gemini 4 Carbon (Medium)` *(or `Neon (High)`)* — *complex INCI parsing edge cases, ambiguity state flow & MVP wiring*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/PRODUCT_REQUIREMENTS.md, docs/ARCHITECTURE.md, docs/SCIENTIFIC_INTEGRITY.md, and docs/SECURITY_REQUIREMENTS.md.
@@ -112,6 +115,7 @@ Now execute ONLY Phase 3 — Ingredient Identification & Analysis (End-to-End De
 ---
 
 ## Phase 2B Prompt — Expand Curated Knowledge Base Toward ~50 Verified Ingredients
+**Recommended Model:** `Gemini 4 Neon (Medium)` *(or `Orchestrator`)* — *structured batch curation using Phase 2A's verified schema & integrity tests*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/DATA_SOURCE_STRATEGY.md, and docs/SCIENTIFIC_INTEGRITY.md.
@@ -129,6 +133,7 @@ Now execute ONLY Phase 2B — Curated Knowledge Base Expansion (~50 Verified Ing
 ---
 
 ## Phase 4 Prompt — Grounded AI, Retrieval & Citation Validation (With Non-AI Fallback)
+**Recommended Model:** `Gemini 4 Carbon (High)` — *security-critical prompt-injection isolation, RAG abstraction & zero-hallucination citation validator*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/ARCHITECTURE.md, docs/DATABASE_DESIGN.md, docs/SCIENTIFIC_INTEGRITY.md, and docs/SECURITY_REQUIREMENTS.md.
@@ -152,6 +157,7 @@ Now execute ONLY Phase 4 — AI & Grounded RAG Integration:
 ---
 
 ## Phase 5 Prompt — Context-Aware Scientific Assessment
+**Recommended Model:** `Gemini 4 Carbon (Medium)` — *nuanced exposure-route separation (spray/inhalation vs. cream) & uncertainty logic*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/SCIENTIFIC_INTEGRITY.md, and docs/ARCHITECTURE.md.
@@ -172,6 +178,7 @@ Now execute ONLY Phase 5 — Context-Aware Scientific Assessment:
 ---
 
 ## Phase 6 Prompt — Secure OCR & Mandatory Editable Label Confirmation
+**Recommended Model:** `Gemini 4 Neon (Medium or High)` — *upload magic-byte validation, OCR integration & interactive confirmation UI*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/PRODUCT_REQUIREMENTS.md, docs/SECURITY_REQUIREMENTS.md, and docs/ARCHITECTURE.md.
@@ -194,6 +201,7 @@ Now execute ONLY Phase 6 — OCR & Image Scanning:
 ---
 
 ## Phase 7 Prompt — Optional Personalisation, Sensitive Preferences & Transparent Comparison
+**Recommended Model:** `Gemini 4 Neon (High)` *(switch to `Carbon` only if debugging complex RLS edge cases)*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/DATABASE_DESIGN.md, docs/SECURITY_REQUIREMENTS.md, and docs/SCIENTIFIC_INTEGRITY.md.
@@ -215,6 +223,7 @@ Now execute ONLY Phase 7 — Personalisation & Product Comparison:
 ---
 
 ## Phase 8 Prompt — Versioned Jurisdiction-Aware Regulatory Intelligence
+**Recommended Model:** `Gemini 4 Neon (Medium)` — *structured regulatory schema & verified EU/US/India rules*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/DATABASE_DESIGN.md, docs/DATA_SOURCE_STRATEGY.md, and docs/SCIENTIFIC_INTEGRITY.md.
@@ -232,6 +241,10 @@ Now execute ONLY Phase 8 — Regulatory Intelligence:
 ---
 
 ## Phases 9–11 Prompt — UI/UX Polish, Security & Scientific Audit, and Portfolio Deployment
+**Recommended Model:**
+- **Phase 9 (UI/UX & WCAG Polish):** `Gemini 4 Neon (Medium)` *(+ `Hydrogen` for minor visual tweaks)*
+- **Phase 10 (Scientific & Security Audit):** `Gemini 4 Carbon (High)`
+- **Phase 11 (Docker, CI & Portfolio Release):** `Gemini 4 Neon (Medium)` *(+ `Hydrogen` for final README/copy tweaks)*
 
 ```text
 Read AGENTS.md, HANDOVER.md, docs/SCIENTIFIC_INTEGRITY.md, docs/SECURITY_REQUIREMENTS.md, and docs/DEFINITION_OF_DONE.md.

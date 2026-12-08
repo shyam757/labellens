@@ -1,0 +1,831 @@
+[
+  {
+    "id": "la-roche-posay-anthelios-melt-in-milk-spf60-us",
+    "name": "La Roche-Posay Anthelios Melt-In Milk Sunscreen SPF 60",
+    "brand": "La Roche-Posay",
+    "terms": [
+      "la roche posay",
+      "anthelios",
+      "melt in milk"
+    ],
+    "market": "United States",
+    "spf": "60",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Styrene/Acrylates Copolymer, Dimethicone, Polymethylsilsesquioxane, Butyloctyl Salicylate, Glycerin, Alcohol Denat., Poly C10-30 Alkyl Acrylate, Caprylyl Methicone, Trisiloxane, Acrylates/Dimethicone Copolymer, Diethylhexyl Syringylidenemalonate, PEG-100 Stearate, Glyceryl Stearate, Phenoxyethanol, Potassium Cetyl Phosphate, Propylene Glycol, Caprylyl Glycol, PEG-8 Laurate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Triethanolamine, Tocopherol, Inulin Lauryl Carbamate, Disodium EDTA, p-Anisic Acid, Caprylic/Capric Triglyceride, Xanthan Gum, Cassia Alata Leaf Extract, Maltodextrin, Sodium Dodecylbenzenesulfonate",
+    "source": {
+      "label": "La Roche-Posay ingredient listing",
+      "url": "https://www.laroche-posay.us/our-products/sun/body-sunscreen/anthelios-melt-in-milk-sunscreen-spf-60-antheliosmeltinmilk.html?dwvar_antheliosmeltinmilk_size=150ML"
+    }
+  },
+  {
+    "id": "la-roche-posay-anthelios-melt-in-milk-spf100-us",
+    "name": "La Roche-Posay Anthelios Melt-In Milk Sunscreen SPF 100",
+    "brand": "La Roche-Posay",
+    "terms": [
+      "la roche posay",
+      "anthelios",
+      "melt in milk"
+    ],
+    "market": "United States",
+    "spf": "100",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, water, polymethylsilsesquioxane, glycerin, dimethicone, poly c10-30 alkyl acrylate, styrene/acrylates copolymer, silica, caprylyl methicone, acrylates/dimethicone copolymer, diethylhexyl syringylidenemalonate, PEG-100 stearate, glyceryl stearate, phenoxyethanol, potassium cetyl phosphate, tocopherol, caprylyl glycol, panthenol, acrylates/c10-30 alkyl acrylate crosspolymer, triethanolamine, PEG-8 laurate, inulin lauryl carbamate, chlorphenesin, p-anisic acid, caprylic/capric triglyceride, xanthan gum, disodium EDTA, cassia alata leaf extract, maltodextrin, sodium dodecylbenzenesulfonate",
+    "source": {
+      "label": "La Roche-Posay ingredient listing",
+      "url": "https://www.laroche-posay.us/our-products/sun/body-sunscreen/anthelios-melt-in-milk-sunscreen-for-face-body-spf-100-antheliosmeltinmilkspf100.html"
+    }
+  },
+  {
+    "id": "la-roche-posay-anthelios-tinted-mineral-spf50-us",
+    "name": "La Roche-Posay Anthelios Mineral Tinted Face Sunscreen SPF 50 (Tinted Shade)",
+    "brand": "La Roche-Posay",
+    "terms": [
+      "la roche posay",
+      "anthelios",
+      "tinted",
+      "mineral"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Titanium dioxide, water, isododecane, C12-15 alkyl benzoate, dimethicone, undecane, triethylhexanoin, isohexadecane, styrene/acrylates copolymer, nylon-12, caprylyl methicone, butyloctyl salicylate, phenethyl benzoate, silica, tridecane, dicaprylyl carbonate, dicaprylyl ether, talc, dimethicone/PEG-10/15 crosspolymer, aluminum stearate, pentylene glycol, PEG-9 polydimethylsiloxyethyl dimethicone, iron oxides, alumina, polyhydroxystearic acid, phenoxyethanol, magnesium sulfate, propylene glycol, caprylyl glycol, aluminum hydroxide, PEG-8 laurate, stearic acid, disteardimonium hectorite, diethylhexyl syringylidenemalonate, tocopherol, propylene carbonate, cassia alata leaf extract, maltodextrin, benzoic acid, disodium stearoyl glutamate",
+    "source": {
+      "label": "La Roche-Posay ingredient listing",
+      "url": "https://www.laroche-posay.us/our-products/sunscreen/tinted-sunscreen/anthelios-mineral-tinted-sunscreen-for-face-with-spf-antheliosmineraltintedsunscreen.html"
+    }
+  },
+  {
+    "id": "la-roche-posay-anthelios-uv-defense-spf50-us",
+    "name": "La Roche-Posay Anthelios UV Defense Invisible Sunscreen SPF 50",
+    "brand": "La Roche-Posay",
+    "terms": [
+      "la roche posay",
+      "anthelios",
+      "uv defense"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "AVOBENZONE, BEMOTRIZINOL, HOMOSALATE, OCTISALATE, OCTOCRYLENE, water, dimethicone, glycerin, dimethicone/peg-10/15 crosspolymer, phenethyl benzoate, butylene glycol, c12-22 alkyl acrylate/hydroxyethylacrylate copolymer, c12-15 alkyl benzoate, hydroxyacetophenone, pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate, arachidyl alcohol, hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer, sodium stearoyl glutamate, chlorphenesin, caprylyl glycol, behenyl alcohol, zinc pca, xanthan gum, pentylene glycol, tetrasodium glutamate diacetate, tocopherol, diethylhexyl syringylidenemalonate, trisodium ethylenediamine disuccinate, arachidyl glucoside, citric acid, cassia alata leaf extract, maltodextrin, dipropylene glycol, sorbitan isostearate, polysorbate 60, glycine soja (soybean) oil, sodium citrate, caprylic/capric triglyceride, litchi chinensis pericarp extract, benzyl benzoate, alteromonas ferment extract, methyl salicylate, benzyl alcohol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f609600-a3f5-96db-e063-6394a90ab843"
+    },
+    "brandPage": "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-uv-defense-spf-50-with-bemt-3606000625143.html"
+  },
+  {
+    "id": "la-roche-posay-anthelios-ultra-light-fluid-spf60-us",
+    "name": "La Roche-Posay Anthelios Ultra Light Fluid Face Sunscreen SPF 60",
+    "brand": "La Roche-Posay",
+    "terms": [
+      "la roche posay",
+      "anthelios",
+      "light fluid"
+    ],
+    "market": "United States",
+    "spf": "60",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, water, cyclopentasiloxane, alcohol denat., silica, dicaprylyl ether, styrene/acrylates copolymer, PEG-30 dipolyhydroxystearate, dimethicone, cyclohexasiloxane, polymethylsilsesquioxane, nylon-12, dicaprylyl carbonate, diethylhexyl syringylidenemalonate, phenoxyethanol, lauryl PEG/PPG-18/18 methicone, sodium chloride, caprylyl glycol, PEG-8 laurate, isostearyl alcohol, poly C10-30 alkyl acrylate, disteardimonium hectorite, p-anisic acid, caprylic/capric triglyceride, disodium EDTA, cassia alata leaf extract, propylene carbonate, sodium dodecylbenzenesulfonate, tocopherol",
+    "source": {
+      "label": "La Roche-Posay ingredient listing",
+      "url": "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-ultra-light-fluid-facial-sunscreen-spf-60-883140012993.html"
+    }
+  },
+  {
+    "id": "eltamd-uv-clear-spf46-us",
+    "name": "EltaMD UV Clear Broad-Spectrum SPF 46 Untinted",
+    "brand": "EltaMD",
+    "terms": [
+      "eltamd",
+      "uv clear"
+    ],
+    "market": "United States",
+    "spf": "46",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, Octinoxate, Water, Cyclopentasiloxane, Niacinamide, Octyldodecyl Neopentanoate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Butylene Glycol, Phenoxyethanol, Polyisobutene, Triethoxycaprylylsilane, Tocopheryl Acetate, PEG-7 Trimethylolpropane Coconut Ether, Oleth-3 Phosphate, Iodopropynyl Butylcarbamate, Lactic Acid, Sodium Hyaluronate, Phosphoric Acid",
+    "source": {
+      "label": "EltaMD ingredient listing",
+      "url": "https://eltamd.com/products/uv-clear-broad-spectrum-spf-46"
+    }
+  },
+  {
+    "id": "eltamd-uv-daily-spf40-us",
+    "name": "EltaMD UV Daily Broad-Spectrum SPF 40 Untinted",
+    "brand": "EltaMD",
+    "terms": [
+      "eltamd",
+      "uv daily"
+    ],
+    "market": "United States",
+    "spf": "40",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Octinoxate, Zinc Oxide, Water, Petrolatum, Isopropyl Palmitate, Dimethicone, Cetearyl Alcohol, Oleth-3 Phosphate, Phenoxyethanol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Cetearyl Glucoside, Polyether-1, Butylene Glycol, PEG-7 Trimethylolpropane Coconut Ether, Sodium Hyaluronate, Iodopropynyl Butylcarbamate, Tocopheryl Acetate, Triethoxycaprylylsilane",
+    "source": {
+      "label": "EltaMD ingredient listing",
+      "url": "https://eltamd.com/products/uv-daily-broad-spectrum-spf-40"
+    }
+  },
+  {
+    "id": "eltamd-uv-sport-spf50-us",
+    "name": "EltaMD UV Sport Broad-Spectrum SPF 50+",
+    "brand": "EltaMD",
+    "terms": [
+      "eltamd",
+      "uv sport"
+    ],
+    "market": "United States",
+    "spf": "50+",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, Octinoxate, Octisalate, Water, Isopropyl Palmitate, Octyldodecyl Neopentanoate, Cetyl PEG/PPG-10/1 Dimethicone, Hexyl Laurate, Polyglyceryl-4 Isostearate, Cetyl Dimethicone, Sodium Chloride, Beeswax, Hydrogenated Castor Oil, Triethoxycaprylylsilane, Disodium EDTA, Butylene Glycol, Tocopheryl Acetate, Iodopropynyl Butylcarbamate",
+    "source": {
+      "label": "EltaMD ingredient listing",
+      "url": "https://eltamd.com/collections/oily/products/eltamd-uv-sport-broad-spectrum-spf-50"
+    }
+  },
+  {
+    "id": "cerave-hydrating-sheer-spf30-us",
+    "name": "CeraVe Hydrating Sheer Sunscreen SPF 30 for Face and Body",
+    "brand": "CeraVe",
+    "terms": [
+      "cerave",
+      "hydrating sheer"
+    ],
+    "market": "United States",
+    "spf": "30",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Homosalate, Octisalate, Octocrylene, Zinc Oxide, water, glycerin, coco-caprylate/caprate, propanediol, butyloctyl salicylate, C12-22 alkyl acrylate/hydroxyethylacrylate copolymer, niacinamide, ethylhexyl methoxycrylene, oryza sativa (rice) bran wax, steareth-20, ceramide NP, ceramide AP, ceramide EOP, sorbitan isostearate, carbomer, triethoxycaprylylsilane, cetearyl alcohol, behentrimonium methosulfate, triethyl citrate, sodium lauroyl lactylate, sodium hyaluronate, cholesterol, chlorphenesin, hydroxyacetophenone, hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer, citric acid, caprylic/capric triglyceride, caprylyl glycol, trisodium ethylenediamine disuccinate, diethylhexyl syringylidenemalonate, xanthan gum, phytosphingosine, polyhydroxystearic acid, polysorbate 60, benzoic acid",
+    "source": {
+      "label": "CeraVe ingredient listing",
+      "url": "https://www.cerave.com/sunscreen/hydrating-sheer-sunscreen-broad-spectrum-spf-30-for-face-and-body"
+    }
+  },
+  {
+    "id": "cerave-am-facial-moisturizing-spf50-us",
+    "name": "CeraVe AM Facial Moisturizing Lotion SPF 50",
+    "brand": "CeraVe",
+    "terms": [
+      "cerave",
+      "am",
+      "facial"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Homosalate, Octisalate, Octocrylene, Zinc oxide, water, glycerin, dimethicone, propanediol, butyloctyl salicylate, steareth-20, cellulose, niacinamide, ethylhexyl methoxycrylene, steareth-2, ceramide NP, ceramide AP, ceramide EOP, sorbitan isostearate, carbomer, glycine soja (soybean) oil, triethoxycaprylylsilane, cetearyl alcohol, behentrimonium methosulfate, triethyl citrate, sodium hyaluronate, sodium lauroyl lactylate, cholesterol, tocopherol, chlorphenesin, hydroxyacetophenone, caprylyl glycol, hydroxyethylcellulose, hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer, trisodium ethylenediamine disuccinate, phytosphingosine, xanthan gum, polyhydroxystearic acid, polysorbate 60, oryza sativa (rice) bran wax, benzoic acid, C12-22 alkyl acrylate/hydroxyethylacrylate copolymer",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f8aa9e-2b43-0386-e063-6294a90a6aea"
+    }
+  },
+  {
+    "id": "cerave-ultra-light-moisturizing-spf30-us",
+    "name": "CeraVe Ultra-Light Moisturizing Lotion SPF 30",
+    "brand": "CeraVe",
+    "terms": [
+      "cerave",
+      "ultra light",
+      "moisturizing"
+    ],
+    "market": "United States",
+    "spf": "30",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Homosalate, Octisalate, Avobenzone, Octocrylene, Aqua, C12-15 alkyl benzoate, Glyceryl stearate SE, Methyl methacrylate crosspolymer, Glycerin, Pentylene glycol, Hydroxyacetophenone, Sodium acryloyldimethyltaurate/VP crosspolymer, Disodium EDTA, Sodium lauroyl lactylate, Citric acid, T-butyl alcohol, Ceramide NP, Phenoxyethanol, Ceramide AP, Phytosphingosine, Cholesterol, Xanthan gum, Carbomer, Ethylhexylglycerin, Sodium hyaluronate, Ceramide EOP",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5460ac74-2f47-4af0-8179-fb7e6aa43d74"
+    }
+  },
+  {
+    "id": "cerave-hydrating-mineral-sheer-tint-medium-spf30-us",
+    "name": "CeraVe Hydrating Mineral Face Sunscreen SPF 30 Sheer Tint Medium",
+    "brand": "CeraVe",
+    "terms": [
+      "cerave",
+      "hydrating mineral",
+      "sheer tint"
+    ],
+    "market": "United States",
+    "spf": "30",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Titanium Dioxide, Zinc Oxide, Water, C12-15 Alkyl Benzoate, Isohexadecane, Isononyl Isononanoate, Dicaprylyl Ether, Peg-30 Dipolyhydroxystearate, Triethylhexanoin, Polyglyceryl-4 Isostearate, Dicaprylyl Carbonate, Ethylene/Acrylic Acid Copolymer, Triethanolamine, Silica, Poly C10-30 Alkyl Acrylate, Stearic Acid, Ceramide NP, Ceramide AP, Ceramide EOP, Carbomer, Niacinamide, Cetearyl Alcohol, Triethoxycaprylylsilane, Behentrimonium Methosulfate, Sodium Chloride, Salicylic Acid, Sodium Hyaluronate, Sodium Lauroyl Lactylate, Cholesterol, Aluminum Stearate, Alumina, Aluminum Hydroxide, Iron Oxides, Phenoxyethanol, P-Anisic Acid, Chlorphenesin, Tocopherol, Disodium EDTA, Disodium Stearoyl Glutamate, Propylene Carbonate, Citric Acid, Caprylyl Glycol, Capryloyl Salicylic Acid, Caprylic/Capric Triglyceride, Diethylhexyl Syringylidenemalonate, Disteardimonium Hectorite, Xanthan Gum, Phytosphingosine, Polyhydroxystearic Acid, Ethylhexylglycerin",
+    "source": {
+      "label": "CeraVe ingredient listing",
+      "url": "https://www.cerave.com/sunscreen/face/hydrating-mineral-sunscreen-spf-30-face-sheer-tint-medium"
+    }
+  },
+  {
+    "id": "supergoop-unseen-spf50-us",
+    "name": "Supergoop! Unseen Sunscreen SPF 50",
+    "brand": "Supergoop!",
+    "terms": [
+      "supergoop",
+      "unseen"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "pa": "+++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Isododecane, Dimethicone/Bis-Isobutyl PPG-20 Crosspolymer, Dimethicone/Vinyl Dimethicone Crosspolymer, Dimethicone, Dimethicone Crosspolymer, Caprylic/Capric Triglyceride, Butyrospermum Parkii (Shea) Butter, Physalis Angulata Extract, Himanthalia Elongata Extract, Meadowfoam Estolide, Tocopherol, Jojoba Esters, Polymethylsilsesquioxane, Caprylyl Glycol, Diethylhexyl Syringylidenemalonate, Silica, Bisabolol, Dipotassium Glycyrrhizate",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21b3491f-7b02-9bc5-e063-6294a90a0dc3"
+    }
+  },
+  {
+    "id": "supergoop-play-everyday-spf50-us",
+    "name": "Supergoop! PLAY Everyday Lotion SPF 50 with Sunflower Extract",
+    "brand": "Supergoop!",
+    "terms": [
+      "supergoop",
+      "play",
+      "everyday"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "pa": "++++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Acrylates Copolymer, Diisopropyl Sebacate, Glycerin, Isodecyl Neopentanoate, Isododecane, Lauryl Lactate, Cetyl Alcohol, Potassium Cetyl Phosphate, Brassica Campestris/Aleurites Fordi Oil Copolymer, Oryza Sativa (Rice) Bran Extract, Cetearyl Olivate, Ammonium Acryloyldimethyltaurate/VP Copolymer, Hydroxyacetophenone, Sorbitan Olivate, Diethylhexyl Syringylidenemalonate, Aniba Rosaeodora (Rosewood) Wood Oil, Chlorphenesin, Citrus Aurantium Dulcis (Orange) Peel Oil, Citrus Limon (Lemon) Peel Oil, Ethylhexylglycerin, Eucalyptus Globulus Leaf Oil, Ocimum Basilicum (Basil) Flower/Leaf Extract, Pelargonium Graveolens Flower Oil, Pogostemon Cablin Oil, Pentylene Glycol, 1,2-Hexanediol, Caprylyl Glycol, Xanthan Gum, Helianthus Annuus (Sunflower) Extract, Behenic Acid, Cetyl Behenate, Isostearyl Isostearate, Trisodium Ethylenediamine Disuccinate, Tocopherol, Allantoin, Rosmarinus Officinalis (Rosemary) Leaf Extract, Caprylic/Capric Triglyceride, Dexpanthenol, Pentasodium Triphosphate, Citric Acid",
+    "source": {
+      "label": "Supergoop! ingredient listing",
+      "url": "https://supergoop.com/products/everyday-sunscreen"
+    }
+  },
+  {
+    "id": "supergoop-unseen-stick-spf40-us",
+    "name": "Supergoop! Unseen Sunscreen Stick SPF 40",
+    "brand": "Supergoop!",
+    "terms": [
+      "supergoop",
+      "unseen",
+      "stick"
+    ],
+    "market": "United States",
+    "spf": "40",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "stick"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Isododecane, Octyldodecanol, Polymethylsilsesquioxane, Dicaprylyl Carbonate, Caprylic/Capric Triglyceride, Diisopropyl Adipate, Silica, Butyloctyl Salicylate, C12-15 Alkyl Benzoate, Isohexadecane, Dimethicone Crosspolymer, Dibutyl Lauroyl Glutamide, Silica Silylate, Dibutyl Ethylhexanoyl Glutamide, Ethylcellulose, Caprylyl Glycol, Diethylhexyl Syringylidenemalonate, Himanthalia Elongata Extract, Meadowfoam Estolide, Tocopherol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2735c5c7-a4ef-33c3-e063-6294a90abf97"
+    }
+  },
+  {
+    "id": "supergoop-glowscreen-sunrise-spf40-us",
+    "name": "Supergoop! Glowscreen SPF 40 Sunrise",
+    "brand": "Supergoop!",
+    "terms": [
+      "supergoop",
+      "glowscreen"
+    ],
+    "market": "United States",
+    "spf": "40",
+    "pa": "+++",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Avobenzone, Octisalate, Octocrylene, Water, Propanediol, Butyloctyl Salicylate, Glycerin, C12-15 Alkyl Benzoate, Polymethylsilsesquioxane, Niacinamide, Glyceryl Stearate Citrate, Bismuth Oxychloride, Mica, Titanium Dioxide, Lauryl Lactate, Isododecane, Isodecyl Neopentanoate, Glyceryl Stearate, Diisopropyl Sebacate, Cetyl Phosphate, Caprylic/Capric Triglyceride, Coco-Caprylate, Ethylhexyl Hydroxystearate, Butylene Glycol, Arginine, Hydroxyacetophenone, Caprylyl Glycol, 1,2-Hexanediol, Iron Oxides, Sodium Hyaluronate, Chlorphenesin, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Trisodium Ethylenediamine Disuccinate, Phospholipids, Limonium Gerberi Extract, Leuconostoc/Radish Root Ferment Filtrate, Theobroma Cacao (Cocoa) Seed Extract, Pantothenic Acid, Tocopherol, Helianthus Annuus (Sunflower) Seed Oil, Ferulic Acid",
+    "source": {
+      "label": "Supergoop! ingredient listing",
+      "url": "https://supergoop.com/products/glowscreen-spf-40?variant=40266005512290"
+    }
+  },
+  {
+    "id": "blue-lizard-sensitive-mineral-spf50-us",
+    "name": "Blue Lizard Sensitive Mineral Sunscreen Lotion SPF 50",
+    "brand": "Blue Lizard",
+    "terms": [
+      "blue lizard",
+      "sensitive"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Titanium Dioxide, Zinc Oxide, 1,2-Hexanediol, Aloe Barbadensis Leaf Juice Powder, Alumina, Aluminum Stearate, Butyloctyl Salicylate, C12-15 Alkyl Benzoate, Caprylyl Glycol, Cetyl Dimethicone, Cetyl PEG/PPG-10/1 Dimethicone, Dimethicone, Disodium EDTA, Ethylhexyl Palmitate, Ethylhexyl Stearate, Euphorbia Cerifera (Candelilla) Wax, Hexyl Laurate, Hydroxyacetophenone, Methyl Glucose Dioleate, Octyldodecyl Neopentanoate, PEG-7 Hydrogenated Castor Oil, Polyglyceryl-4 Isostearate, Polyhydroxystearic Acid, Propanediol, Tocopherol, Tocopheryl Acetate, Triethoxycaprylylsilane, Trimethylsiloxysilicate, VP/Hexadecene Copolymer, Water",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32d78048-d281-1d80-e063-6394a90aec19"
+    }
+  },
+  {
+    "id": "blue-lizard-sensitive-mineral-stick-spf50-us",
+    "name": "Blue Lizard Sensitive Mineral Sunscreen Stick SPF 50",
+    "brand": "Blue Lizard",
+    "terms": [
+      "blue lizard",
+      "sensitive",
+      "stick"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "stick"
+    },
+    "ingredients": "Zinc Oxide, Aloe Barbadensis Leaf Extract, Behenyl Behenate, Butyrospermum Parkii (Shea) Butter, Caprylic/Capric Triglyceride, Cocos Nucifera (Coconut) Oil, Euphorbia Cerifera (Candelilla) Wax, Glycine Soja (Soybean) Oil, Helianthus Annuus (Sunflower) Seed Oil, Helianthus Annuus (Sunflower) Seed Wax, Polyhydroxystearic Acid, Ricinus Communis (Castor) Seed Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Squalane, Theobroma Cacao (Cocoa) Seed Butter, Tocopherol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f01177a-eba3-e3f9-e063-6294a90a5c34"
+    }
+  },
+  {
+    "id": "blue-lizard-sheer-face-mineral-spf50-us",
+    "name": "Blue Lizard Sheer Face Mineral Sunscreen SPF 50",
+    "brand": "Blue Lizard",
+    "terms": [
+      "blue lizard",
+      "sheer face"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Titanium Dioxide, Zinc Oxide, 1,2-Hexanediol, Alanine, Aloe Barbadensis Leaf Juice, Alumina, Aluminum Stearate, Anetholea Anisata Leaf Extract, Arginine, Aspartic Acid, Butyrospermum Parkii (Shea) Butter, C12-15 Alkyl Benzoate, Caprylic/Capric Triglyceride, Caprylyl Glycol, Diisopropyl Sebacate, Glycerin, Glycine, Glycine Soja (Soybean) Oil, Hibiscus Sabdariffa Flower Extract, Histidine, Hydroxyacetophenone, Isoleucine, Isostearyl Alcohol, Isostearyl Isostearate, Oryza Sativa (Rice) Extract, Oryza Sativa (Rice) Germ Extract, PCA, Phenylalanine, Polyglyceryl-3 Diisostearate, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Pongamia Pinnata Seed Extract, Proline, Rosa Canina (Rosehip) Fruit Oil, Sclerocarya Birrea (Marula) Seed Oil, Serine, Sodium Chloride, Sodium Hyaluronate, Sodium Lactate, Sodium PCA, Sorbitan Isostearate, Squalane, Tasmannia Lanceolata Leaf Extract, Threonine, Tocopheryl Acetate, Triethoxycaprylylsilane, Valine, VP/Hexadecane Copolymer, Water, Xanthan Gum",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30cd79da-2f25-a42a-e063-6394a90a8332"
+    },
+    "brandPage": "https://bluelizardsunscreen.com/products/sheer-mineral-sunscreen-lotion-for-face-1-7oz-tube"
+  },
+  {
+    "id": "black-girl-sunscreen-moisturizing-spf30-us",
+    "name": "Black Girl Sunscreen Moisturizing Sunscreen Lotion SPF 30",
+    "brand": "Black Girl Sunscreen",
+    "terms": [
+      "black girl sunscreen",
+      "spf 30"
+    ],
+    "market": "United States",
+    "spf": "30",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Acrylates/C12-22 Alkyl Methacrylate Copolymer, Aloe Barbadensis Leaf Juice, Butylphthalimide, Carbomer, Daucus Carota Sativa (Carrot) Seed Oil, Disodium EDTA, Ethylhexylglycerin, Helianthus Annuus (Sunflower) Seed Oil, Hydroxypropyl Methylcellulose, Isopropylphthalimide, Lecithin, Persea Gratissima (Avocado) Oil, Phenoxyethanol, Propylene Glycol, Simmondsia Chinensis (Jojoba) Seed Oil, Sodium Hydroxide, Sorbitan Oleate, Theobroma Cacao (Cocoa) Seed Butter, Tocopheryl Acetate, Water",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2bc42f6f-4eaf-fa28-e063-6294a90a93fb"
+    },
+    "brandPage": "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/"
+  },
+  {
+    "id": "black-girl-sunscreen-make-it-matte-spf45-us",
+    "name": "Black Girl Sunscreen Make It Matte Sunscreen SPF 45",
+    "brand": "Black Girl Sunscreen",
+    "terms": [
+      "black girl sunscreen",
+      "make it matte"
+    ],
+    "market": "United States",
+    "spf": "45",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Homosalate, Octisalate, Octocrylene, Avobenzone, Aloe Barbadensis Leaf Extract, Butyrospermum Parkii (Shea) Butter, Cetyl Ethylhexanoate, Cocos Nucifera (Coconut) Oil, Diisopropyl Adipate, Diisopropyl Sebacate, Neopentyl Glycol Diethylhexanoate, Silica, Silica Silylate, Squalane, Tocopheryl Acetate, VP/Hexadecene Copolymer",
+    "source": {
+      "label": "Black Girl Sunscreen ingredient listing",
+      "url": "https://blackgirlsunscreen.com/product/make-it-matte-spf-45/"
+    }
+  },
+  {
+    "id": "sun-bum-original-lotion-spf50-us",
+    "name": "Sun Bum Original Sunscreen Lotion SPF 50",
+    "brand": "Sun Bum",
+    "terms": [
+      "sun bum",
+      "original"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Butyloctyl Salicylate, Hydrated Silica, VP/Hexadecene Copolymer, Styrene/Acrylates Copolymer, Dimethicone, Polyester-8, Caprylyl Methicone, Ethylhexyl Stearate, Trideceth-6, Glyceryl Stearate, PEG-100 Stearate, Fragrance, Sodium Polyacrylate, Behenyl Alcohol, Dimethyl Capramide, Ethylhexylglycerin, Trimethylsiloxysilicate, Xanthan Gum, Polyaminopropyl Biguanide, Tocopheryl Acetate, BHT, Disodium EDTA, Methylisothiazolinone",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e8d50bb-9710-4799-a34f-062b3104aeda"
+    },
+    "brandPage": "https://www.sunbum.com/products/original-spf-50-sunscreen-lotion"
+  },
+  {
+    "id": "sun-bum-original-spray-spf50-us",
+    "name": "Sun Bum Original Sunscreen Spray SPF 50",
+    "brand": "Sun Bum",
+    "terms": [
+      "sun bum",
+      "original",
+      "spray"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "spray"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, alcohol denat., C12-15 alkyl benzoate, acrylates/octylacrylamide copolymer, dicaprylyl carbonate, PPG-5-ceteth-20, fragrance, tocopherol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf8c55b-5203-3a96-e063-6294a90a4e9e"
+    }
+  },
+  {
+    "id": "sun-bum-daily-gel-spf50-us",
+    "name": "Sun Bum Daily Gel Sunscreen Moisturizer SPF 50",
+    "brand": "Sun Bum",
+    "terms": [
+      "sun bum",
+      "daily gel"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, isododecane, dimethicone/bis-isobutyl PPG-20 crosspolymer, dicaprylyl carbonate, butyloctyl salicylate, hydrated silica, cocos nucifera (coconut) oil, crambe abyssinica seed oil, helianthus annuus (sunflower) seed oil, neopentyl glycol diheptanoate, polycitronellol acetate, polyester-7, pongamia pinnata seed extract, ricinus communis (castor) seed oil, simmondsia chinensis (jojoba) seed oil, tetrahexyldecyl ascorbate, tocopheryl acetate, tridecane, undecane",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15d8574d-94bb-4842-e063-6394a90a15e6"
+    }
+  },
+  {
+    "id": "vanicream-facial-moisturizer-spf30-us",
+    "name": "Vanicream Facial Moisturizer Broad Spectrum SPF 30",
+    "brand": "Vanicream",
+    "terms": [
+      "vanicream",
+      "facial moisturizer"
+    ],
+    "market": "United States",
+    "spf": "30",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "cream"
+    },
+    "ingredients": "Zinc oxide, water, C12-15 alkyl benzoate, isopentyldiol, squalane, glycerin, coco-caprylate/caprate, bis-octyldodecyl dimer dilinoleate/propanediol copolymer, glyceryl stearate, PEG-100 stearate, polyhydroxystearic acid, cetearyl alcohol, sucrose stearate, ceramide EOP, ceramide NG, ceramide NP, ceramide AS, ceramide AP, carnosine, phytosterols, hydrogenated lecithin, dimethicone, triethoxycaprylylsilane, polyacrylate crosspolymer-11, caprylyl glycol, 1,2-hexanediol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8c9a8d0-1f24-2240-e053-2a95a90a8dee"
+    }
+  },
+  {
+    "id": "aveeno-protect-hydrate-face-spf60-us",
+    "name": "Aveeno Protect + Hydrate Face Sunscreen SPF 60",
+    "brand": "Aveeno",
+    "terms": [
+      "aveeno",
+      "protect",
+      "hydrate",
+      "face"
+    ],
+    "market": "United States",
+    "spf": "60",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Butyloctyl Salicylate, Glycerin, Alcohol Denat., Silica, Caprylyl Methicone, Aluminum Starch Octenylsuccinate, Dimethicone, Polyurethane-62, Phenoxyethanol, Pentylene Glycol, Sodium Acryloyldimethyltaurate/VP Crosspolymer, Acrylates/Dimethicone Copolymer, Glyceryl Stearate, Chlorphenesin, Styrene/Acrylates Copolymer, Ascorbyl Palmitate, Disodium EDTA, Trideceth-6, Avena Sativa (Oat) Kernel Extract, Sodium Hydroxide",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cee59ad-f5e1-487d-b9cc-597664c62dac"
+    }
+  },
+  {
+    "id": "aveeno-baby-continuous-protection-spf50-us",
+    "name": "Aveeno Baby Continuous Protection Sensitive Skin Sunscreen SPF 50",
+    "brand": "Aveeno",
+    "terms": [
+      "aveeno",
+      "baby",
+      "continuous protection"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, Water, C12-15 Alkyl Benzoate, Styrene/Acrylates Copolymer, Octyldodecyl Citrate Crosspolymer, Phenyl Trimethicone, Cetyl PEG/PPG-10/1 Dimethicone, Dimethicone, Polyhydroxystearic Acid, Glycerin, Ethyl Methicone, Silica, Cetyl Dimethicone, Triethoxycaprylylsilane, Phenoxyethanol, Glyceryl Behenate, Sodium Chloride, Acrylates/Dimethicone Copolymer, Chlorphenesin, Phenethyl Alcohol, Avena Sativa (Oat) Kernel Flour, Caprylyl Glycol, Cetyl Dimethicone/Bis-Vinyldimethicone Crosspolymer, Chrysanthemum Parthenium (Feverfew) Flower/Leaf/Stem Juice",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bbd6710f-a665-437e-b86b-437f732984d1"
+    }
+  },
+  {
+    "id": "coppertone-sport-spray-spf50-us",
+    "name": "Coppertone Sport Sunscreen Spray SPF 50",
+    "brand": "Coppertone",
+    "terms": [
+      "coppertone",
+      "sport",
+      "spray"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "spray"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, alcohol denat., isobutane, neopentyl glycol diheptanoate, polyester-27, acrylates/octylacrylamide copolymer, dimethicone, fragrance",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f4d525-6061-d1fa-e063-6294a90acd90"
+    }
+  },
+  {
+    "id": "coppertone-pure-and-simple-spf50-us",
+    "name": "Coppertone Pure & Simple Mineral Sunscreen Lotion SPF 50",
+    "brand": "Coppertone",
+    "terms": [
+      "coppertone",
+      "pure",
+      "simple"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, water, C12-15 alkyl benzoate, isopropyl palmitate, butyloctyl salicylate, ethylhexyl isononanoate, cetyl PEG/PPG-10/1 dimethicone, propylene glycol, cyclopentasiloxane, bis-octyldodecyl dimer dilinoleate/propanediol copolymer, dimethicone, ethylhexyl pelargonate, ethylhexyl methoxycrylene, polyester-27, tocopherol, PEG-12 dimethicone crosspolymer, triethoxycaprylylsilane, beeswax, hydroxyacetophenone, sodium chloride, 1,2-hexanediol, caprylyl glycol",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=081484f8-58f5-f2a4-e063-6394a90a3379"
+    }
+  },
+  {
+    "id": "neutrogena-ultra-sheer-dry-touch-spf55-us",
+    "name": "Neutrogena Ultra Sheer Dry-Touch Sunscreen Lotion SPF 55",
+    "brand": "Neutrogena",
+    "terms": [
+      "neutrogena",
+      "ultra sheer",
+      "dry touch"
+    ],
+    "market": "United States",
+    "spf": "55",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Styrene/Acrylates Copolymer, Silica, Dimethicone, Potassium Cetyl Phosphate, Benzyl Alcohol, Beeswax, Caprylyl Methicone, Glyceryl Stearate, PEG-100 Stearate, Cetyl Dimethicone, Caprylyl Glycol, Ethylhexylglycerin, Aluminum Starch Octenylsuccinate, Behenyl Alcohol, Acrylates/Dimethicone Copolymer, Xanthan Gum, Sodium Polyacrylate, Chlorphenesin, Dimethicone PEG - 10/15 Crosspolymer, Hydrolyzed Jojoba Esters, Fragrance, Disodium EDTA, Ethylhexyl Stearate, Tocopheryl Acetate, BHT, Trideceth-6, Jojoba Esters",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd4365b-9b16-4daf-9db5-b268bd17c37a"
+    }
+  },
+  {
+    "id": "neutrogena-ultra-sheer-invisible-gel-spf40-us",
+    "name": "Neutrogena Ultra Sheer Invisible Gel Face Sunscreen SPF 40",
+    "brand": "Neutrogena",
+    "terms": [
+      "neutrogena",
+      "ultra sheer",
+      "invisible gel"
+    ],
+    "market": "United States",
+    "spf": "40",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "gel"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Isododecane, Dimethicone, Hydrogenated Castor Oil, Coco-Caprylate/Caprate, Silica, Dimethicone Crosspolymer, Polyester-7, Neopentyl Glycol Diheptanoate, Ethylhexyl Methoxycrylene, Tocopheryl Acetate",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b9a4bd9-cbe1-60c5-e063-6394a90a5892"
+    }
+  },
+  {
+    "id": "banana-boat-sport-coolzone-spray-spf50-plus-us",
+    "name": "Banana Boat Sport CoolZone Clear Sunscreen Spray SPF 50+",
+    "brand": "Banana Boat",
+    "terms": [
+      "banana boat",
+      "sport",
+      "coolzone"
+    ],
+    "market": "United States",
+    "spf": "50+",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "spray"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Alcohol Denat., Isobutane, C12-15 Alkyl Benzoate, Isododecane, VA/Butyl Maleate/Isobornyl Acrylate Copolymer, Caprylyl Glycol, Dimethicone, Fragrance, Menthyl Lactate, Mineral Oil, Aloe Barbadensis Leaf Extract",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab84b94b-8e04-605f-e053-2a95a90a8e34"
+    }
+  },
+  {
+    "id": "banana-boat-kids-sport-roll-on-spf60-plus-us",
+    "name": "Banana Boat Kids Sport Roll-On Sunscreen Lotion SPF 60+",
+    "brand": "Banana Boat",
+    "terms": [
+      "banana boat",
+      "kids sport",
+      "roll on"
+    ],
+    "market": "United States",
+    "spf": "60+",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Glycerin, Propylene Glycol, Cetyl Dimethicone, Phenoxyethanol, Cetyl Alcohol, Caprylyl Glycol, Acrylates/C12-22 Alkyl Methacrylate Copolymer, Sodium Polyacrylate, Chlorphenesin, Disodium EDTA",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7563a84-f622-dad6-e053-2a95a90aa8d9"
+    }
+  },
+  {
+    "id": "eucerin-age-defense-spf50-us",
+    "name": "Eucerin Age Defense Face Sunscreen Lotion SPF 50",
+    "brand": "Eucerin",
+    "terms": [
+      "eucerin",
+      "age defense"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Alcohol Denat., Butyloctyl Salicylate, Silica, C12-15 Alkyl Benzoate, Polyglyceryl-6 Stearate, Sodium Stearoyl Glutamate, Diisostearoyl Polyglyceryl-3 Dimer Dilinoleate, Behenyl Alcohol, Butylene Glycol Dicaprylate/Dicaprate, Cetearyl Alcohol, Copernicia Cerifera (Carnauba) Wax, Dibutyl Adipate, Sodium Hyaluronate, Glycyrrhiza Inflata Root Extract, Glycyrrhetinic Acid, Tocopherol, Dimethicone, Silica Dimethyl Silylate, Diethylhexyl Syringylidenemalonate, Ethylcellulose, Glyceryl Behenate, L-Carnitine, Polyglyceryl-6 Octastearate, Phenoxyethanol, Glycerin, Xanthan Gum, Ethylhexylglycerin, Disodium EDTA, Hydroxyacetophenone, Polyglyceryl-6 Behenate, Cetyl Alcohol, Sodium Ascorbyl Phosphate",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd9d4f30-fb37-9935-e053-2995a90a9936"
+    }
+  },
+  {
+    "id": "eucerin-oil-control-spf50-us",
+    "name": "Eucerin Oil Control Face Sunscreen Lotion SPF 50",
+    "brand": "Eucerin",
+    "terms": [
+      "eucerin",
+      "oil control"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Avobenzone, Homosalate, Octisalate, Octocrylene, Water, Alcohol Denat., Butyloctyl Salicylate, Silica, C12-15 Alkyl Benzoate, Polyglyceryl-6 Stearate, Sodium Stearoyl Glutamate, Diisostearoyl Polyglyceryl-3 Dimer Dilinoleate, Behenyl Alcohol, Butylene Glycol Dicaprylate/Dicaprate, Cetearyl Alcohol, Copernicia Cerifera (Carnauba) Wax, Dibutyl Adipate, L-Carnitine, Glycyrrhiza Inflata Root Extract, Glycyrrhetinic Acid, Tocopherol, Dimethicone, Silica Dimethyl Silylate, Diethylhexyl Syringylidenemalonate, Ethylcellulose, Glyceryl Behenate, Polyglyceryl-6 Octastearate, Phenoxyethanol, Glycerin, Xanthan Gum, Ethylhexylglycerin, Disodium EDTA, Hydroxyacetophenone, Polyglyceryl-6 Behenate, Cetyl Alcohol, Sodium Ascorbyl Phosphate",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cda04484-ba84-2276-e053-2a95a90a41c8"
+    }
+  },
+  {
+    "id": "cetaphil-sheer-mineral-face-liquid-spf50-us",
+    "name": "Cetaphil Sheer Mineral Face Liquid Sunscreen SPF 50",
+    "brand": "Cetaphil",
+    "terms": [
+      "cetaphil",
+      "sheer mineral",
+      "face liquid"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, ALLANTOIN, BISABOLOL, BUTYLOCTYL SALICYLATE, C12-15 ALKYL BENZOATE, CAPRYLYL GLYCOL, CAPRYLYL METHICONE, DIMETHICONE, DIMETHICONOL/PROPYLSILSESQUIOXANE/SILICATE CROSSPOLYMER, ETHYLHEXYLGLYCERIN, HEXYLENE GLYCOL, ISODODECANE, LAURYL PEG-10 TRIS(TRIMETHYLSILOXY)SILYLETHYL DIMETHICONE, LAURYL PEG-8 DIMETHICONE, NIACINAMIDE, OCTYLDODECYL NEOPENTANOATE, PEG-10, PHENOXYETHANOL, POLYMETHYLSILSESQUIOXANE, PROPANEDIOL, SODIUM CHLORIDE, SODIUM HYDROXIDE, TETRASODIUM GLUTAMATE DIACETATE, TOCOPHEROL (VITAMIN E), TRILAURETH-4 PHOSPHATE, WATER",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d09b812-b3ca-4214-bed7-7e21ee3288b7"
+    }
+  },
+  {
+    "id": "pipette-mineral-water-resistant-spf50-us",
+    "name": "Pipette Mineral Sunscreen SPF 50 Water Resistant",
+    "brand": "Pipette",
+    "terms": [
+      "pipette",
+      "mineral sunscreen",
+      "water resistant"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, Water, Caprylic/Capric Triglyceride, VP/Eicosene Copolymer, Copernicia Cerifera (Carnauba) Wax, Glycerin, Cetearyl Alcohol, Cetyl Palmitate, Squalane, Pongamia Pinnata Seed Extract, Bentonite, Coco-Glucoside, Oryza Sativa (Rice) Bran Wax, Sorbitan Olivate, Methylheptylglycerin, Polyhydroxystearic Acid, Xanthan Gum, Caprylhydroxamic Acid, Sodium Gluconate",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3491a921-44c3-ced9-e063-6294a90ac12c"
+    }
+  },
+  {
+    "id": "thinksport-mineral-spf50-us",
+    "name": "Thinksport Mineral Sunscreen Lotion SPF 50",
+    "brand": "Thinksport",
+    "terms": [
+      "thinksport",
+      "sunscreen"
+    ],
+    "market": "United States",
+    "spf": "50",
+    "context": {
+      "category": "sunscreen",
+      "exposureMode": "leave_on",
+      "productForm": "lotion"
+    },
+    "ingredients": "Zinc Oxide, Purified Water, Caprylic/Capric Triglyceride, Polyglyceryl-4 Isostearate, Glycerin, Hydrogenated Glyceryl Abietate, Hexyl Laurate, Cetyl Dimethicone, Sorbitan Sesquioleate, Magnesium Sulfate, Tocopherol, Sodium Hyaluronate, Helianthus Annuus (Sunflower) Seed Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Olea Europaea (Olive) Fruit Oil, Citrus Paradisi (Grapefruit) Peel Oil, Vaccinium Macrocarpon (Cranberry) Seed Oil, Rubus Idaeus (Raspberry) Seed Oil, Hydrogenated Castor Oil, Caprylhydroxamic Acid, Triethoxycaprylylsilane, Glyceryl Caprylate, Natural Fragrance Oil",
+    "source": {
+      "label": "DailyMed Drug Facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e83e382-8eb0-40f2-bdca-2db5e184661e"
+    }
+  }
+]

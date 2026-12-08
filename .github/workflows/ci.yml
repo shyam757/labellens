@@ -1,0 +1,94 @@
+name: LabelLens CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: labellens
+          POSTGRES_PASSWORD: labellens_ci
+          POSTGRES_DB: labellens
+        ports:
+          - "5432:5432"
+        options: >-
+          --health-cmd "pg_isready -U labellens -d labellens"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://labellens:labellens_ci@127.0.0.1:5432/labellens
+      LABELLENS_TEST_DATABASE_URL: postgresql://labellens:labellens_ci@127.0.0.1:5432/labellens
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.12.1"
+          python-version: "3.12"
+          cache-dependency-glob: backend/uv.lock
+      - name: Install OCR runtime libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libgl1 libglib2.0-0t64 libgomp1
+      - run: uv sync --locked --extra postgres
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync python -m app.repositories.seed_postgres
+      - run: uv run --no-sync pytest
+      - run: uvx --from pip-audit pip-audit --path .venv/lib/python3.12/site-packages
+
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test -- --maxWorkers=1 --testTimeout=45000
+      - run: npm run build
+      - run: npm audit --audit-level=high
+
+  containers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker compose config --quiet
+      - run: docker compose up --build --wait --wait-timeout 180
+      - name: Check the same-origin preview
+        run: |
+          curl --fail --silent --show-error http://127.0.0.1:8080/ | grep '<title>LabelLens'
+          curl --fail --silent --show-error http://127.0.0.1:8080/health | jq -e '.status == "ok"'
+          curl --fail --silent --show-error http://127.0.0.1:8080/api/analyze \
+            --header 'Content-Type: application/json' \
+            --data '{"ingredients_text":"Zinc Oxide, Phenoxyethanol, Polysorbate"}' |
+            jq -e '.coverage_summary.recognized_entries == 2 and .coverage_summary.ambiguous_matches == 1'
+      - if: failure()
+        run: docker compose logs --no-color
+      - if: always()
+        run: docker compose down

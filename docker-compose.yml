@@ -1,0 +1,40 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_ENV: production
+      ALLOWED_ORIGINS: http://localhost:${LABELLENS_PORT:-8080},http://127.0.0.1:${LABELLENS_PORT:-8080}
+      VOICE_MODEL: small.en
+      VOICE_AUTO_DOWNLOAD: "${VOICE_AUTO_DOWNLOAD:-true}"
+    volumes:
+      - voice-models:/home/labellens/.cache/huggingface
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=2).close()"
+      interval: 10s
+      timeout: 4s
+      start_period: 20s
+      retries: 5
+
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${LABELLENS_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 10s
+      timeout: 4s
+      retries: 5
+
+volumes:
+  voice-models:

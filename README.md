@@ -1,89 +1,109 @@
 # LabelLens
 
-**Know what's inside.**
+Cosmetic labels list ingredients, while useful evidence often depends on concentration, route of exposure, and product form. LabelLens turns a label into an ingredient-by-ingredient report with citations, reviewed use conditions, and visible gaps in coverage.
 
-> An evidence-first, context-aware cosmetic ingredient intelligence platform — built to replace fear-based safety scores with claim-level scientific provenance, clear exposure context, and honest uncertainty.
+**Release status.** Run the app locally from this repo. The release workflow and hosting template are included. See the verification log for observed local checks and pending hosted checks. [Development status](docs/DEVELOPMENT_STATUS.md) · [Release guide](docs/RELEASE.md)
 
----
+## Try a label
 
-## Current Status
+1. Choose **Mineral sunscreen cream** or enter `Zinc Oxide, Phenoxyethanol, Polysorbate`. Leave Polysorbate for confirmation unless the label gives a grade.
+2. Compare **Cream** and **Spray** to see how the report distinguishes evidence for skin application from inhalation findings. Open a citation to inspect its source and study conditions.
+3. Open **Regulatory references** and switch between markets. Each reviewed rule has a date, use conditions, and a primary source.
 
-- **Active Phase:** Phase 0 — Initialization & Architecture (**Completed**, awaiting review to begin Phase 1)
-- **Implementation State:** Architecture, scientific integrity policies, security requirements, database design, roadmap, and handover documentation are established. No frontend or backend application code has been written yet.
-- **Live Tracker:** See [docs/DEVELOPMENT_STATUS.md](docs/DEVELOPMENT_STATUS.md) and [HANDOVER.md](HANDOVER.md).
+The app also includes a published product lookup (covering 106 source-linked sunscreen and skincare declarations by name or front-label photo), plus direct ingredient label scanning and English dictation clips. Both media input modes show an editable draft for confirmation. Compare two labels as a guest, or optionally configure an account workspace for saved reports and ingredient preferences. [Workspace setup](docs/PERSONAL_WORKSPACE.md)
 
----
+![LabelLens desktop preview with the three ingredient input modes](docs/screenshots/labellens-desktop.png)
 
-## Why LabelLens Is Different
+[Phone-sized results screenshot](docs/screenshots/labellens-mobile.png)
 
-Most cosmetic ingredient checkers rely on opaque red/yellow/green ratings, outdated static lists, or unverified AI summaries that conflate **chemical hazard** with **real-world topical risk**. LabelLens takes a fundamentally different engineering and scientific approach:
+## Architecture
 
-1. **Claim-Level Provenance (Zero Uncited Claims):** Every scientific statement (function, documented benefit, documented concern, regulatory note) is stored as an atomic claim linked to a verified source ID, supporting passage/summary, publication/assessment date, route of exposure, and an explicit evidence strength rubric (`strong` / `moderate` / `limited` / `insufficient`).
-2. **Hazard vs. Exposure-Risk Separation:** Intrinsic chemical hazard is structurally separated from actual topical exposure context (leave-on vs. rinse-off, product form, concentration). Oral or inhalation studies are explicitly labeled and never presented as topical cosmetic risk.
-3. **Honest Coverage & Uncertainty (No Fake Safety Scores):** LabelLens never generates an aggregate "85/100 Safe" score or finished-product verdict from an ingredient list. Instead, it reports a transparent **Coverage Summary** (Exact Match, Recognized Synonym, Ambiguous — Needs Confirmation, Unknown) and explicitly states what cannot be inferred (such as concentration, formulation pH, SPF efficacy, or personal allergy risk).
-4. **Deterministic-First with Citation-Verified AI (Later Phase):** Core parsing, matching, and cited fact retrieval work deterministically with zero AI dependency. When optional RAG explanations are introduced in Phase 4, the backend validates that every cited source ID comes strictly from retrieved approved records and blocks unsupported claims.
-5. **Security & Privacy by Design:** Untrusted user inputs and external texts are strictly isolated against prompt injection, secrets stay out of Git, and optional sensitive user preferences (e.g., personal sensitivities) and label photos follow strict minimization and ownership controls.
-
----
-
-## Planned Technology Stack
-
-| Layer | Technology | Rationale |
-| :--- | :--- | :--- |
-| **Frontend** | React + Vite + TypeScript + Tailwind CSS | Fast, strict typing, accessible mobile-first UI |
-| **Backend** | Python 3.12 + FastAPI + Pydantic v2 | Strong schema validation, clean OpenAPI contracts, Python scientific/AI ecosystem |
-| **Storage** | Local versioned JSON behind a Repository interface (MVP) → PostgreSQL / Supabase + `pgvector` (Phase 4+) | Zero paid-service friction for MVP, seamless migration path to relational + vector search |
-| **AI / RAG** | Provider-agnostic LLM + Embeddings interface with mandatory non-AI fallback (Phase 4+) | Vendor independence, verifiable citations, resilient offline/fallback mode |
-| **OCR** | Evaluated against real cosmetic labels before commitment (Phase 6) | Evidence-based engine selection + mandatory user confirmation step |
-| **Quality & DevOps** | Pytest, Vitest, ESLint/TypeScript strict checks, GitHub Actions CI, Docker Compose | Reproducible local setup and portfolio-grade engineering discipline |
-
----
-
-## Repository Structure (Target)
-
-```text
-LabelLens/
-├── LabelLens_Project_Brief.md      # Original master brief (preserved untouched)
-├── LabelLens_Project_Brief.pdf     # Original PDF brief (preserved untouched)
-├── README.md                       # Project overview & portfolio entry point
-├── AGENTS.md                       # Operating rules & doc map for AI coding agents
-├── HANDOVER.md                     # Cross-session / cross-model continuity snapshot
-├── .gitignore                      # Git ignore rules for Python, Node, env, OS files
-├── docs/                           # Persistent engineering & scientific documentation
-│   ├── PROJECT_BRIEF.md
-│   ├── PRODUCT_REQUIREMENTS.md
-│   ├── ARCHITECTURE.md
-│   ├── DATABASE_DESIGN.md
-│   ├── DATA_SOURCE_STRATEGY.md
-│   ├── SCIENTIFIC_INTEGRITY.md
-│   ├── SECURITY_REQUIREMENTS.md
-│   ├── ROADMAP.md
-│   ├── DEFINITION_OF_DONE.md
-│   ├── DEVELOPMENT_STATUS.md
-│   ├── DECISIONS.md
-│   └── BUILD_PROMPTS.md            # Phase-by-phase professional build prompts
-├── backend/                        # (Phase 1+) FastAPI app, parser, matcher, tests
-├── frontend/                       # (Phase 1+) React + Vite + TypeScript + Tailwind app
-└── data/                           # (Phase 2+) Versioned curated ingredient knowledge base
+```mermaid
+flowchart LR
+    A["Paste, label photo, or English dictation"] --> B["React review and product context"]
+    B --> C["FastAPI parser and ingredient resolver"]
+    D["Versioned JSON or optional PostgreSQL"] --> C
+    C --> E["Context assessment and claim citations"]
+    E --> F["Evidence cards and grounded summary"]
+    C --> G["Market references from a versioned catalog"]
+    B -. optional account .-> H["Supabase workspace"]
 ```
 
----
+The React and TypeScript frontend uses Vite and Tailwind CSS. FastAPI and Pydantic validate API inputs. RapidOCR and Faster Whisper run on the API server. Curated summaries work with the bundled data. Optional Ollama selection is constrained to reviewed claim IDs that the server validates and cites. [Architecture](docs/ARCHITECTURE.md) · [Grounded explanations](docs/GROUNDED_EXPLANATIONS.md)
 
-## Local Development Setup
+## Run with Docker
 
-Application scaffolding begins in **Phase 1**. Verified local prerequisites on the development machine:
+From the repository root, with a running Linux Docker engine and Compose:
 
-- **Python:** 3.12+ (with `uv` or `venv`)
-- **Node.js:** 20+ (tested locally on v26.8.1; on Windows PowerShell with restricted script policy, use `npm.cmd`)
-- **Git:** 2.x (configure `user.name` and `user.email` before first commit)
-- **Docker:** Optional for later phases
+```powershell
+docker compose up --build --wait
+```
 
-Exact startup and test commands will be documented here as soon as Phase 1 is verified.
+Open [LabelLens](http://localhost:8080/). The frontend proxies API requests to the private backend service. Set `LABELLENS_PORT` before starting Compose if port 8080 is busy. Use `docker compose down` to stop the stack. [Health checks and voice model setup](docs/RELEASE.md)
 
----
+## Local Development Setup (Verified on Windows PowerShell)
 
-## Scientific Integrity & Disclaimer
+### Prerequisites
+- **Python:** 3.12+ and [`uv`](https://docs.astral.sh/uv/) (`0.12+`)
+- **Node.js:** 22.12+, 24 LTS, or 26+ (Note: if Windows PowerShell blocks `npm.ps1`, run `npm.cmd` as shown below)
 
-LabelLens provides **educational ingredient information only**. It is **not** a medical diagnosis tool, a dermatological recommendation engine, a universal toxicity calculator, or a certification of finished-product safety. Always read full product labeling and consult qualified healthcare professionals for medical or allergy advice.
+### 1. Start the Backend API (`http://localhost:8000`)
 
-See [docs/SCIENTIFIC_INTEGRITY.md](docs/SCIENTIFIC_INTEGRITY.md) for the complete evidence and provenance policy.
+Open Terminal 1 from the repository root:
+```powershell
+cd backend
+uv sync --locked
+uv run --no-sync uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+```
+- Interactive OpenAPI docs (development mode): http://localhost:8000/docs
+- Health endpoint: http://localhost:8000/health
+
+To use Voice Dictation, download the local weights once after `uv sync`. From `backend/`, run:
+
+```powershell
+.\.venv\Scripts\python.exe -c 'from faster_whisper.utils import download_model; download_model("small.en")'
+```
+
+Open **Voice Dictation**, record up to 30 seconds and stop to review the transcript. Audio goes to the LabelLens backend for transcription in memory. After setup, the local model can transcribe while offline. The first clip also loads the model into memory and can take more than a minute on older hardware. The backend reads its model name or local model directory from `VOICE_MODEL`.
+
+### 2. Start the Frontend Web App (`http://localhost:5173`)
+
+Open Terminal 2 from the repository root:
+```powershell
+cd frontend
+npm.cmd ci
+npm.cmd run dev
+```
+Open http://localhost:5173 in your browser. Click any of the three illustrative sample pills (*Mineral sunscreen cream*, *Mineral sunscreen spray*, or *Hydrating serum*) and click **Analyze Ingredients** to explore cards, route separation, ambiguity confirmation, and the **Evidence Drawer**.
+
+Both services have local defaults. Copy an `.env.example` to `.env` when you need a new configuration file for custom settings.
+
+For a phone on your local network, leave `VITE_API_BASE_URL` unset and run `npm.cmd run dev -- --host 0.0.0.0` on a trusted network. Open the computer’s LAN address on port 5173 from the phone. Vite forwards `/api` and `/health` to the backend on the computer. If the backend uses a different port, set `LABELLENS_API_PROXY_TARGET` in the frontend terminal before starting Vite.
+
+The phone’s live camera and microphone require a secure browsing context. A plain HTTP LAN preview supports typed input and photo uploads. Use HTTPS to test in-app camera and voice. For a production build, route `/api` and `/health` to the backend on the same HTTPS origin, or set `VITE_API_BASE_URL` before building and configure the backend to allow that frontend origin.
+
+### 3. Run Linting, Type-Checks, Tests & Production Build
+
+**Backend:**
+```powershell
+cd backend
+uv sync --locked --extra postgres
+uv run --no-sync ruff check .
+uv run --no-sync pytest
+```
+
+**Frontend:**
+```powershell
+cd frontend
+npm.cmd run typecheck
+npm.cmd run test
+npm.cmd run build
+```
+
+The [CI workflow](.github/workflows/ci.yml) also configures PostgreSQL with pgvector, dependency audits, and a container smoke test. The verification log records results and skipped environments. [Verification commands and results](docs/DEVELOPMENT_STATUS.md)
+
+## Evidence and privacy
+
+KB 0.5.3 contains 53 reviewed ingredient records, 61 sources, 112 claims, and 8 ambiguous aliases, alongside 13 versioned regulatory reference rules across the EU, US, and India. The report separates documented hazard, applicability to the selected exposure, evidence strength, and regulation. It preserves unmatched ingredients and asks the user to resolve ambiguous names. A label alone cannot establish concentration, SPF, finished-product compliance, or personal allergy risk. Some claims still need full-text re-verification. The app provides educational ingredient information. [Scientific integrity](docs/SCIENTIFIC_INTEGRITY.md)
+
+The API caps uploads before parsing. Accepted multipart uploads may temporarily use the host’s temporary storage before OCR reads the image and strips metadata. Guest analysis works without an account. An optional account workspace uses opt-in consent and database row policies. API rate limits apply per process. Hosted sign-in and physical phone media permissions still need testing. [Security requirements](docs/SECURITY_REQUIREMENTS.md) · [Phase 10 audit](docs/DEVELOPMENT_STATUS.md#phase-10-verification-on-2026-12-06)

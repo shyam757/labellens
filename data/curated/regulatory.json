@@ -1,0 +1,301 @@
+{
+  "version": "1.0.0",
+  "frameworks": {
+    "EU": {
+      "jurisdiction": "EU",
+      "title": "EU Cosmetics Regulation (EC) No 1223/2009",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
+      "effective_date": "2026-05-18",
+      "last_checked_date": "2026-12-06",
+      "reference": "Article 14 and Annexes",
+      "conditions": "The annexes list conditions and restrictions for specific substances and uses, including preservatives and UV filters."
+    },
+    "US": {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "reference": "§ M020.1",
+      "conditions": "The monograph describes conditions for topical OTC sunscreen drug products, including active ingredients, testing and labeling."
+    },
+    "IN": {
+      "jurisdiction": "IN",
+      "title": "CDSCO — Cosmetics Rules, 2020 (G.S.R. 763(E))",
+      "source_url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/Cosmetics%20Rules%202020.pdf#page=86",
+      "effective_date": "2020-12-15",
+      "last_checked_date": "2026-12-06",
+      "reference": "Rule 39 and Ninth Schedule",
+      "conditions": "Rule 39 refers to applicable Bureau of Indian Standards (BIS) requirements. This catalog covers selected provisions in the public CDSCO rules. Ingredient limits in the BIS tables are unverified here."
+    }
+  },
+  "rules": [
+    {
+      "jurisdiction": "EU",
+      "title": "EU Cosmetics Regulation (EC) No 1223/2009",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
+      "effective_date": "2013-07-11",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "phenoxyethanol-preservative",
+      "ingredient_id": "ing_phenoxyethanol",
+      "categories": [
+        "sunscreen",
+        "skincare"
+      ],
+      "reference": "Annex V, entry 29",
+      "max_concentration_pct": 1,
+      "concentration_basis": "as a preservative in the ready-to-use preparation",
+      "conditions": "Annex V specifies this maximum for the preservative use of phenoxyethanol."
+    },
+    {
+      "jurisdiction": "EU",
+      "title": "EU Cosmetics Regulation (EC) No 1223/2009",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
+      "effective_date": "2016-05-12",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "zinc-oxide-uv-filter",
+      "ingredient_id": "ing_zinc_oxide",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "Annex VI, entries 30 and 30a, footnote 3",
+      "max_concentration_pct": 25,
+      "concentration_basis": "combined non-nano and nano zinc oxide as a UV filter in the ready-to-use preparation",
+      "conditions": "Applications that can expose the lungs by inhalation are excluded. Nano grades must meet specified composition, particle size, solubility and coating requirements."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "avobenzone-sunscreen-active",
+      "ingredient_id": "ing_avobenzone",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(b)",
+      "max_concentration_pct": 3,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "bemotrizinol-sunscreen-active",
+      "ingredient_id": "ing_bemotrizinol",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(c)",
+      "max_concentration_pct": 6,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply. The order also specifies an 18-month requester exclusivity period and bemotrizinol-specific conditions."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "ensulizole-sunscreen-active",
+      "ingredient_id": "ing_ensulizole",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(f)",
+      "max_concentration_pct": 4,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "homosalate-sunscreen-active",
+      "ingredient_id": "ing_homosalate",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(g)",
+      "max_concentration_pct": 15,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "octinoxate-sunscreen-active",
+      "ingredient_id": "ing_octinoxate",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(i)",
+      "max_concentration_pct": 7.5,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "octisalate-sunscreen-active",
+      "ingredient_id": "ing_octisalate",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(j)",
+      "max_concentration_pct": 5,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "octocrylene-sunscreen-active",
+      "ingredient_id": "ing_octocrylene",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(k)",
+      "max_concentration_pct": 10,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "titanium_dioxide-sunscreen-active",
+      "ingredient_id": "ing_titanium_dioxide",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(o)",
+      "max_concentration_pct": 25,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FDA OTC Monograph M020 — Sunscreen Drug Products",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+      "effective_date": "2026-08-09",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "zinc_oxide-sunscreen-active",
+      "ingredient_id": "ing_zinc_oxide",
+      "categories": [
+        "sunscreen"
+      ],
+      "forms": [
+        "cream",
+        "lotion",
+        "gel"
+      ],
+      "leave_on": true,
+      "reference": "§ M020.10(q)",
+      "max_concentration_pct": 25,
+      "concentration_basis": "as a topical OTC sunscreen active ingredient",
+      "conditions": "This ceiling applies to use as an active ingredient in a topical OTC sunscreen. Finished-product testing, labeling, and active-ingredient combination conditions also apply."
+    },
+    {
+      "jurisdiction": "IN",
+      "title": "CDSCO — Cosmetics Rules, 2020 (G.S.R. 763(E))",
+      "source_url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/Cosmetics%20Rules%202020.pdf#page=86",
+      "effective_date": "2020-12-15",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "hexachlorophene-manufacture",
+      "exact_name": "Hexachlorophene",
+      "categories": [
+        "sunscreen",
+        "skincare"
+      ],
+      "reference": "Rule 39(4)",
+      "conditions": "Manufacture of cosmetics containing hexachlorophene is prohibited, with an exception for soaps containing up to 1% by weight and carrying the prescribed warning against use on babies."
+    },
+    {
+      "jurisdiction": "IN",
+      "title": "CDSCO — Cosmetics Rules, 2020 (G.S.R. 763(E))",
+      "source_url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/Cosmetics%20Rules%202020.pdf#page=79",
+      "effective_date": "2020-12-15",
+      "last_checked_date": "2026-12-06",
+      "rule_id": "hexachlorophene-import",
+      "exact_name": "Hexachlorophene",
+      "categories": [
+        "sunscreen",
+        "skincare"
+      ],
+      "reference": "Rule 18(3)",
+      "conditions": "The rule prohibits import of cosmetics containing hexachlorophene."
+    }
+  ]
+}

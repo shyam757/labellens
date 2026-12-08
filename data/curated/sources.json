@@ -1,0 +1,612 @@
+[
+  {
+    "id": "src_sccs_fragrance_1459_11",
+    "title": "SCCS/1459/11 Opinion on Fragrance Allergens in Cosmetic Products",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/document/download/392a791e-d831-4bb0-a449-7031bffcd6a4_en?filename=sccs_o_102.pdf",
+    "published_date": "2012-06-27",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "Public regulatory opinion with original concise summary"
+  },
+  {
+    "id": "src_andersch_bjorkman_2014_linalool",
+    "title": "Air-oxidized linalool elicits eczema in allergic patients: a repeated open application test study",
+    "authors_or_org": "Andersch Björkman et al.",
+    "source_type": "primary_study",
+    "url_or_doi": "https://doi.org/10.1111/cod.12163",
+    "published_date": "2014",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "Copyrighted journal article with original summary of public primary-study abstract"
+  },
+  {
+    "id": "src_sccs_ehmc_1671_24",
+    "title": "SCCS/1671/24 Opinion on Ethylhexyl Methoxycinnamate, 2026 corrigendum",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/document/download/3166a978-06de-4526-b25e-8d5a66943a2e_en?filename=sccs_o_294.pdf",
+    "published_date": "2026-03-26",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "Public regulatory opinion with original concise summary"
+  },
+  {
+    "id": "src_tga_sunscreen_actives_2025",
+    "title": "Safety review of seven active sunscreen ingredients",
+    "authors_or_org": "Australian Therapeutic Goods Administration (TGA)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://www.tga.gov.au/resources/publication/corporate-reports/safety-review-seven-active-sunscreen-ingredients",
+    "published_date": "2025-07-08",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "Public government review with original concise summary"
+  },
+  {
+    "id": "src_pubchem_water_962",
+    "title": "PubChem Compound Summary for CID 962, Water",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_pubchem_glycerol_753",
+    "title": "PubChem Compound Summary for CID 753, Glycerol",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_cir_glycerin_2019",
+    "title": "Safety Assessment of Glycerin as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/1091581819883820",
+    "published_date": "2019",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_pubchem_niacinamide_936",
+    "title": "PubChem Compound Summary for CID 936, Nicotinamide",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_cir_niacinamide_2005",
+    "title": "Final Report of the Safety Assessment of Niacinamide and Niacin",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1080/10915810500434183",
+    "published_date": "2005",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_wohlrab_niacinamide_2014",
+    "title": "Niacinamide - Mechanisms of Action and Its Topical Use in Dermatology",
+    "authors_or_org": "Johannes Wohlrab, Daniela Kreft",
+    "source_type": "peer_reviewed_review",
+    "url_or_doi": "https://doi.org/10.1159/000359974",
+    "published_date": "2014",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Peer-reviewed dermatology review; DOI citation with original summary only"
+  },
+  {
+    "id": "src_cir_polysorbates_2015",
+    "title": "Safety Assessment of Polysorbates as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://cir-safety.org/sites/default/files/PSorba_062015_FR_0.pdf",
+    "published_date": "2015-07-10",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_pubchem_phenoxyethanol_31236",
+    "title": "PubChem Compound Summary for CID 31236, 2-Phenoxyethanol",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/31236",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_sccs_phenoxyethanol_1575_16",
+    "title": "Opinion on Phenoxyethanol (SCCS/1575/16)",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/system/files/2021-08/sccs_o_195_0.pdf",
+    "published_date": "2016-10-06",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "European Commission official scientific opinion; reuse with source attribution"
+  },
+  {
+    "id": "src_cir_phenoxyethanol_1990",
+    "title": "Final Report on the Safety Assessment of Phenoxyethanol",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.3109/10915819009078737",
+    "published_date": "1990",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_pubchem_tocopherol_14985",
+    "title": "PubChem Compound Summary for CID 14985, Alpha-Tocopherol",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/14985",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_cir_tocopherols_2018",
+    "title": "Safety Assessment of Tocopherols and Tocotrienols as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/1091581818794455",
+    "published_date": "2018",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_pubchem_zinc_oxide_14806",
+    "title": "PubChem Compound Summary for CID 14806, Zinc Oxide",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/14806",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_sccs_zinc_oxide_1489_12",
+    "title": "Opinion on Zinc Oxide (nano form) (SCCS/1489/12)",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/system/files/2016-11/sccs_o_103_0.pdf",
+    "published_date": "2012-09-18",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "European Commission official scientific opinion; reuse with source attribution"
+  },
+  {
+    "id": "src_pubchem_titanium_dioxide_26042",
+    "title": "PubChem Compound Summary for CID 26042, Titanium Dioxide",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/26042",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_sccs_tio2_nano_1516_13",
+    "title": "Opinion on Titanium Dioxide (nano form) (SCCS/1516/13, revision of 22 April 2014)",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/publications/revision-opinion-titanium-dioxide-nano-form_en",
+    "published_date": "2014-04-22",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "European Commission official scientific opinion; reuse with source attribution"
+  },
+  {
+    "id": "src_sccs_tio2_inhalation_1617_20",
+    "title": "Opinion on Titanium Dioxide (TiO2) used in cosmetic products that lead to exposure by inhalation (SCCS/1617/20)",
+    "authors_or_org": "European Commission Scientific Committee on Consumer Safety (SCCS)",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/publications/titanium-dioxide-tio2-used-cosmetic-products-lead-exposure-inhalation_en",
+    "published_date": "2020-10-06",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "European Commission official scientific opinion; reuse with source attribution"
+  },
+  {
+    "id": "src_fda_sunscreen_m020_2026",
+    "title": "FDA OTC Monograph M020: Sunscreen Drug Products for Over-the-Counter Human Use",
+    "authors_or_org": "US Food and Drug Administration (FDA)",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse.pdf#page=2",
+    "published_date": "2026-08-09",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "US Federal Government public domain monograph"
+  },
+  {
+    "id": "src_fda_skin_protectant_m016_2021",
+    "title": "FDA OTC Monograph M016: Skin Protectant Drug Products for Over-the-Counter Human Use",
+    "authors_or_org": "US Food and Drug Administration (FDA)",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M016SkinProtectantDrugProductsforOTCHumanUse09242021.pdf#page=3",
+    "published_date": "2021-09-24",
+    "accessed_date": "2026-12-06",
+    "license_or_usage_rights": "US Federal Government public domain monograph"
+  },
+  {
+    "id": "src_eu_cosmetics_reg_1223_2009",
+    "title": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council on Cosmetic Products",
+    "authors_or_org": "European Parliament and Council of the European Union",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+    "published_date": "2009-11-30",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "EUR-Lex official legislation; reuse permitted with attribution"
+  },
+  {
+    "id": "src_pubchem_sodium_hyaluronate_3084049",
+    "title": "PubChem Compound Summary for CID 3084049, Sodium Hyaluronate",
+    "authors_or_org": "National Center for Biotechnology Information (NCBI) PubChem",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/3084049",
+    "published_date": "2026",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "US Government public domain metadata; original concise summary"
+  },
+  {
+    "id": "src_cir_hyaluronates_2009",
+    "title": "Final Report of the Safety Assessment of Hyaluronic Acid, Potassium Hyaluronate, and Sodium Hyaluronate",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/1091581809337738",
+    "published_date": "2009",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_cir_dimethicone_2003",
+    "title": "Final Report on the Safety Assessment of Stearoxy Dimethicone, Dimethicone, Methicone, Amino Bispropyl Dimethicone, Aminopropyl Dimethicone, Amodimethicone, Amodimethicone Hydroxystearate, Behenoxy Dimethicone, C24-28 Alkyl Methicone, C30-45 Alkyl Methicone, C30-45 Alkyl Dimethicone, Cetearyl Methicone, Cetyl Dimethicone, Dimethoxysilyl Ethylenediaminopropyl Dimethicone, Hexyl Methicone, Hydroxypropyldimethicone, Stearamidopropyl Dimethicone, Stearyl Dimethicone, Stearyl Methicone, and Vinyl Dimethicone",
+    "authors_or_org": "Cosmetic Ingredient Review (CIR) Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1080/10915810390204854",
+    "published_date": "2003",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article; DOI citation with original summary only"
+  },
+  {
+    "id": "src_cir_shea_2017",
+    "title": "Safety Assessment of Butyrospermum parkii (Shea)-Derived Ingredients as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://www.cir-safety.org/sites/default/files/shea092017final.pdf",
+    "published_date": "2017",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_stearic_1987",
+    "title": "Final Report on the Safety Assessment of Oleic Acid, Lauric Acid, Palmitic Acid, Myristic Acid, and Stearic Acid",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.3109/10915818709098563",
+    "published_date": "1987",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_pubchem_cetearyl_eucosmetics",
+    "title": "PubChem CID 62238, Cetearyl Alcohol: EUCOSMETICS inventory functions and synonym data",
+    "authors_or_org": "NCBI PubChem and European Commission cosmetic ingredient inventory",
+    "source_type": "chemical_database",
+    "url_or_doi": "https://pubchem.ncbi.nlm.nih.gov/compound/62238",
+    "published_date": "2006",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_cetearyl_1988",
+    "title": "Final Report on the Safety Assessment of Cetearyl Alcohol, Cetyl Alcohol, Isostearyl Alcohol, Myristyl Alcohol, and Behenyl Alcohol",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.3109/10915818809023137",
+    "published_date": "1988",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_eu_cosmetics_article_19",
+    "title": "Regulation (EC) No 1223/2009 on cosmetic products, Article 19 (consolidated text, 18 May 2026)",
+    "authors_or_org": "European Parliament and Council of the European Union",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=20",
+    "published_date": "2026-05-18",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_grape_2014",
+    "title": "Safety Assessment of Vitis vinifera (Grape)-Derived Ingredients as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/1091581814545247",
+    "published_date": "2014",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original concise summary only"
+  },
+  {
+    "id": "src_cir_apple_2023",
+    "title": "Safety Assessment of Apple-Derived Ingredients as Used in Cosmetics",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/10915818231156873",
+    "published_date": "2023",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original concise summary only"
+  },
+  {
+    "id": "src_hc_pineapple_fruit",
+    "title": "Natural Health Products Ingredients Database: Ananas sativus (Pineapple) Fruit Extract",
+    "authors_or_org": "Health Canada",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=15266&wbdisable=true",
+    "published_date": "2019-03-01",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original concise summary only"
+  },
+  {
+    "id": "src_hc_strawberry_fruit",
+    "title": "Natural Health Products Ingredients Database: Fragaria ananassa (Strawberry) Fruit Extract",
+    "authors_or_org": "Health Canada",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=17795&wbdisable=true",
+    "published_date": "2019-03-01",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original concise summary only"
+  },
+  {
+    "id": "src_eu_cosmetic_glossary_2025",
+    "title": "Commission Implementing Decision (EU) 2025/1175: Glossary of common cosmetic ingredient names",
+    "authors_or_org": "European Commission",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj",
+    "published_date": "2025-06-16",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original concise summary only"
+  },
+  {
+    "id": "src_cir_butylene_glycol_1985",
+    "title": "Final Report on the Safety Assessment of Butylene Glycol, Hexylene Glycol, Ethoxydiglycol, and Dipropylene Glycol",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://journals.sagepub.com/doi/pdf/10.3109/10915818509078692",
+    "published_date": "1985",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_alkane_diols_2018",
+    "title": "Safety Assessment of Alkane Diols as Used in Cosmetics",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://www.cir-safety.org/sites/default/files/aldiol032018FR.pdf",
+    "published_date": "2018-06-13",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_propylene_glycol_2012",
+    "title": "Safety Assessment of Propylene Glycol, Tripropylene Glycol, and PPGs as Used in Cosmetics",
+    "authors_or_org": "Monice M. Fiume et al. (Cosmetic Ingredient Review Expert Panel)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://journals.sagepub.com/doi/full/10.1177/1091581812461381",
+    "published_date": "2012-10-11",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_12_glycols_2012",
+    "title": "Safety Assessment of 1,2-Glycols as Used in Cosmetics",
+    "authors_or_org": "Wilbur Johnson Jr. et al. (Cosmetic Ingredient Review Expert Panel)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://journals.sagepub.com/doi/full/10.1177/1091581812460409",
+    "published_date": "2012-10-11",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_triglycerides_2022",
+    "title": "Amended Safety Assessment of Triglycerides as Used in Cosmetics",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://journals.sagepub.com/doi/pdf/10.1177/10915818221123790",
+    "published_date": "2022",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_squalane_squalene_1982",
+    "title": "Final Report on the Safety Assessment of Squalane and Squalene",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://journals.sagepub.com/doi/pdf/10.3109/10915818209013146",
+    "published_date": "1982",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_jama_matta_sunscreen_2020",
+    "title": "Effect of Sunscreen Application on Plasma Concentration of Sunscreen Active Ingredients: A Randomized Clinical Trial",
+    "authors_or_org": "Murali K. Matta, Jeffry Florian, Robbert Zusterzeel, et al.",
+    "source_type": "primary_study",
+    "url_or_doi": "10.1001/jama.2019.20747",
+    "published_date": "2020-01-21",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_fda_bemotrizinol_announcement_2026",
+    "title": "FDA Expands Sunscreen Options for the First Time in 20 Years",
+    "authors_or_org": "U.S. Food and Drug Administration",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://www.fda.gov/news-events/press-announcements/fda-expands-sunscreen-options-first-time-20-years",
+    "published_date": "2026-06-09",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_fda_bemotrizinol_scientific_review_2025",
+    "title": "Scientific Review Supporting Proposed Administrative Order OTC000039 (Bemotrizinol)",
+    "authors_or_org": "U.S. Food and Drug Administration",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/order/supportDoc/OTC000039/Internal_Documents/2025.12.09%20ScientificReview_BemotrizinolOTC000039_090026f88e15dab7.pdf",
+    "published_date": "2025-12-09",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_sccs_mbbt_nano_1546_15",
+    "title": "SCCS/1546/15: Opinion on 2,2’-Methylene-bis-(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol) (nano form), Submission III (S79)",
+    "authors_or_org": "Scientific Committee on Consumer Safety",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://health.ec.europa.eu/publications/revision-opinion-22-methylene-bis-6-2h-benzotriazol-2-yl-4-1133-tetramethylbutylphenolnano-form_en?prefLang=sv",
+    "published_date": "2015",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_fda_sunscreen_proposed_order_otc000008_2021",
+    "title": "Proposed Administrative Order OTC000008: Amending Over-the-Counter Monograph M020: Sunscreen Drug Products for Over-the-Counter Human Use",
+    "authors_or_org": "U.S. Food and Drug Administration",
+    "source_type": "regulatory_opinion",
+    "url_or_doi": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/Proposed%20Administrative%20Order%20OTC000008_Amending%20M020_Sunscreen_Signed24Sept2021.pdf",
+    "published_date": "2021-09-24",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation with original summary only"
+  },
+  {
+    "id": "src_cir_glyceryl_stearate_1982",
+    "title": "Final Report on the Safety Assessment of Glyceryl Stearate and Glyceryl Stearate/SE",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.3109/10915818209021268",
+    "published_date": "1982",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_peg_stearates_1983",
+    "title": "Final Report on the Safety Assessment of PEG-2, -6, -8, -12, -20, -32, -40, -50, -100, and -150 Stearates",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.3109/10915818309142000",
+    "published_date": "1983",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_hc_peg_100_stearate",
+    "title": "Natural Health Products Ingredients Database: Chemical Substance - PEG-100 Stearate",
+    "authors_or_org": "Health Canada",
+    "source_type": "regulatory_database",
+    "url_or_doi": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=365",
+    "published_date": "2019-03-01",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Public Health Canada database. Paraphrased information with attribution."
+  },
+  {
+    "id": "src_cir_cocamidopropyl_betaine_2012",
+    "title": "Final Report of the Cosmetic Ingredient Review Expert Panel on the Safety Assessment of Cocamidopropyl Betaine (CAPB)",
+    "authors_or_org": "Christina L. Burnett et al., Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.1177/1091581812447202",
+    "published_date": "2012",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_sodium_laureth_sulfate_1983",
+    "title": "Final Report on the Safety Assessment of Sodium Laureth Sulfate and Ammonium Laureth Sulfate",
+    "authors_or_org": "Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.3109/10915818309140713",
+    "published_date": "1983",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_edta_salts_2002",
+    "title": "Final Report on the Safety Assessment of EDTA, Calcium Disodium EDTA, Diammonium EDTA, Dipotassium EDTA, Disodium EDTA, TEA-EDTA, Tetrasodium EDTA, Tripotassium EDTA, Trisodium EDTA, HEDTA, and Trisodium HEDTA",
+    "authors_or_org": "Rebecca S. Lanigan and Torill A. Yamarik, Cosmetic Ingredient Review",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.1080/10915810290096522",
+    "published_date": "2002",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_microbial_polysaccharide_gums_2016",
+    "title": "Safety Assessment of Microbial Polysaccharide Gums as Used in Cosmetics",
+    "authors_or_org": "Monice M. Fiume et al., Cosmetic Ingredient Review Expert Panel",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.1177/1091581816651606",
+    "published_date": "2016",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_sodium_benzoate_2001",
+    "title": "Final Report on the Safety Assessment of Benzyl Alcohol, Benzoic Acid, and Sodium Benzoate",
+    "authors_or_org": "Bindu Nair, Cosmetic Ingredient Review",
+    "source_type": "safety_assessment",
+    "url_or_doi": "10.1080/10915810152630729",
+    "published_date": "2001",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Copyrighted journal article. Paraphrased passages with attribution."
+  },
+  {
+    "id": "src_cir_2b_aha_1998",
+    "title": "Final Report on the Safety Assessment of Glycolic Acid, Lactic Acid, and Related Salts and Esters",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety (CIR)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/109158189801700101",
+    "published_date": "1998",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original summary only"
+  },
+  {
+    "id": "src_cir_2b_citric_2012",
+    "title": "On the Safety Assessment of Citric Acid, Inorganic Citrate Salts, and Alkyl Citrate Esters as Used in Cosmetics",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety (CIR)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://cir-safety.org/sites/default/files/citric032012FR.pdf",
+    "published_date": "2012-03-27",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original summary only"
+  },
+  {
+    "id": "src_cir_2b_salicylic_2019",
+    "title": "Amended Safety Assessment of Salicylic Acid and Salicylates as Used in Cosmetics",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety (CIR)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://www.cir-safety.org/sites/default/files/salicy042019FAR.pdf",
+    "published_date": "2019-06-05",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original summary only"
+  },
+  {
+    "id": "src_cir_2b_panthenol_2022",
+    "title": "Safety Assessment of Panthenol, Pantothenic Acid, and Derivatives as Used in Cosmetics",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety (CIR)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/10915818221124809",
+    "published_date": "2022",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original summary only"
+  },
+  {
+    "id": "src_cir_2b_allantoin_2010",
+    "title": "Final Report of the Safety Assessment of Allantoin and Its Related Complexes",
+    "authors_or_org": "Expert Panel for Cosmetic Ingredient Safety (CIR)",
+    "source_type": "safety_assessment",
+    "url_or_doi": "https://doi.org/10.1177/1091581810362805",
+    "published_date": "2010",
+    "accessed_date": "2026-12-05",
+    "license_or_usage_rights": "Source citation and original summary only"
+  }
+]

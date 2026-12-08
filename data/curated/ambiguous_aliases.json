@@ -1,0 +1,86 @@
+[
+  {
+    "alias": "Vitamin E",
+    "candidate_ingredient_ids": [
+      "ing_tocopherol"
+    ],
+    "other_plausible_inci_names": [
+      "Tocopheryl Acetate",
+      "Tocotrienols"
+    ],
+    "clarification_note": "Informal ingredient lists sometimes write 'Vitamin E' for either pure Tocopherol or esterified derivatives such as Tocopheryl Acetate, which are distinct INCI substances with different stability and skin sensitization profiles."
+  },
+  {
+    "alias": "Hyaluronic Acid",
+    "candidate_ingredient_ids": [
+      "ing_sodium_hyaluronate"
+    ],
+    "other_plausible_inci_names": [
+      "Hyaluronic Acid (free acid INCI)",
+      "Hydrolyzed Hyaluronic Acid"
+    ],
+    "clarification_note": "Hyaluronic Acid (free acid) and Sodium Hyaluronate (sodium salt) are distinct INCI entries, although marketing copy frequently groups them together. Please confirm if the packaging specifically states Sodium Hyaluronate."
+  },
+  {
+    "alias": "Polysorbate",
+    "candidate_ingredient_ids": [
+      "ing_polysorbate_20",
+      "ing_polysorbate_60",
+      "ing_polysorbate_80"
+    ],
+    "clarification_note": "Sunscreens can contain different polysorbate grades, including 20, 60, and 80. If the label does not give a number, leave the grade unspecified."
+  },
+  {
+    "alias": "Grape Extract",
+    "candidate_ingredient_ids": [
+      "ing_grape_fruit_extract",
+      "ing_grape_seed_extract"
+    ],
+    "other_plausible_inci_names": [
+      "Vitis Vinifera (Grape) Leaf Extract"
+    ],
+    "clarification_note": "Grape extract does not specify the plant part. Check whether the label says fruit, seed, or leaf before choosing."
+  },
+  {
+    "alias": "Apple Extract",
+    "candidate_ingredient_ids": [
+      "ing_apple_fruit_extract"
+    ],
+    "other_plausible_inci_names": [
+      "Pyrus Malus (Apple) Peel Extract",
+      "Pyrus Malus (Apple) Seed Extract"
+    ],
+    "clarification_note": "If the label specifies apple fruit, choose the fruit extract. Peel and seed extracts are separate ingredients."
+  },
+  {
+    "alias": "Pineapple Extract",
+    "candidate_ingredient_ids": [
+      "ing_pineapple_fruit_extract"
+    ],
+    "other_plausible_inci_names": [
+      "Ananas Sativus Fruit Water Extract"
+    ],
+    "clarification_note": "Pineapple fruit extract is a possible match. Check whether the label names fruit extract or a different preparation."
+  },
+  {
+    "alias": "Strawberry Extract",
+    "candidate_ingredient_ids": [
+      "ing_strawberry_fruit_extract"
+    ],
+    "other_plausible_inci_names": [
+      "Fragaria Vesca (Strawberry) Fruit Extract",
+      "Fragaria Vesca (Strawberry) Leaf Extract"
+    ],
+    "clarification_note": "The label may specify cultivated strawberry (Fragaria ananassa), wild strawberry (Fragaria vesca), or a different plant part."
+  },
+  {
+    "alias": "Strawberry Fruit Extract",
+    "candidate_ingredient_ids": [
+      "ing_strawberry_fruit_extract"
+    ],
+    "other_plausible_inci_names": [
+      "Fragaria Vesca (Strawberry) Fruit Extract"
+    ],
+    "clarification_note": "The fruit is specified, but the strawberry species is not. Check for Fragaria ananassa or Fragaria vesca on the label."
+  }
+]

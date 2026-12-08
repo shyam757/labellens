@@ -1,0 +1,44 @@
+[
+  {
+    "id": "himalaya-sunprotect-light-tint-in",
+    "name": "Himalaya Sun Protect+ Ultra-Light Sunscreen Light Tint SPF 50 PA++++",
+    "brand": "Himalaya",
+    "terms": ["himalaya", "ultra light", "light tint"],
+    "market": "India",
+    "pack": "50 g",
+    "spf": "50",
+    "pa": "++++",
+    "context": {"category": "sunscreen", "exposureMode": "leave_on", "productForm": "cream"},
+    "ingredients": "Aqua, Caprylic/Capric Triglyceride, Octocrylene, Undecane, Cocoglycerides, Glycerin, Zinc Oxide, Titanium Dioxide, Butyl Methoxydibenzoylmethane, Hordeum Vulgare (Barley) Seed Flour, Stearyl/Octyldodecyl Citrate Crosspolymer, Citric Acid, Sodium Citrate, Tridecane, Sorbitan Stearate, Glyceryl Stearate SE, Phenylbenzimidazole Sulfonic Acid, Phenoxyethanol, Hectorite, Propanediol, Alumina, Lactic Acid, Sodium Stearoyl Glutamate, Jojoba Esters, Polyhydroxystearic Acid, Tetrasodium Glutamate Diacetate, CI 77492, Tocopherol, Fragrance, Pongamia Pinnata Seed Extract, C15-19 Alkane, Sodium Hydroxide, Sucrose Cocoate, Xanthan Gum, Cetyl Alcohol, Simmondsia Chinensis (Jojoba) Seed Oil, Triticum Vulgare (Wheat) Germ Oil, Ethylhexylglycerin, Caprylhydroxamic Acid, CI 77491, Hydrogenated Vegetable Oil, Persea Gratissima (Avocado) Oil, Papain, CI 77499",
+    "source": {"label": "Himalaya Light Tint back label", "url": "https://himalayawellness.in/cdn/shop/files/AmazonPDP-02.jpg?v=1748345092&width=2000"},
+    "brandPage": "https://himalayawellness.in/products/himalaya-sun-protect-ultra-light-sunscreen?variant=43405016039523"
+  },
+  {
+    "id": "himalaya-sunprotect-gel-in",
+    "name": "Himalaya Sun Protect+ Ultra-Light Sunscreen Crème Gel SPF 50 PA++++",
+    "brand": "Himalaya",
+    "terms": ["himalaya", "sunprotect", "ultra light"],
+    "market": "India",
+    "pack": "50 g",
+    "spf": "50",
+    "pa": "++++",
+    "context": {"category": "sunscreen", "exposureMode": "leave_on", "productForm": "gel"},
+    "ingredients": "Aqua, Caprylic/Capric Triglyceride, Octocrylene, Undecane, Cocoglycerides, Glycerin, Zinc Oxide, Titanium Dioxide, Butyl Methoxydibenzoylmethane, Hordeum Vulgare (Barley) Seed Flour, Stearyl/Octyldodecyl Citrate Crosspolymer, Citric Acid, Sodium Citrate, Tridecane, Sorbitan Stearate, Glyceryl Stearate SE, Phenylbenzimidazole Sulfonic Acid, Phenoxyethanol, Hectorite, Propanediol, Alumina, Lactic Acid, Sodium Stearoyl Glutamate, Jojoba Esters, Polyhydroxystearic Acid, Caramel, Tetrasodium Glutamate Diacetate, Fragrance, Pongamia Pinnata Seed Extract, Tocopherol, Sodium Hydroxide, Sucrose Cocoate, Xanthan Gum, Cetyl Alcohol, Simmondsia Chinensis (Jojoba) Seed Oil, Triticum Vulgare (Wheat) Germ Oil, Ethylhexylglycerin, Caprylhydroxamic Acid, Papain",
+    "source": {"label": "Himalaya Crème Gel back label", "url": "https://himalayawellness.in/cdn/shop/files/AmazonPDP_Sunscreen-02.jpg?v=1748345092&width=2000"},
+    "brandPage": "https://himalayawellness.in/products/himalaya-sun-protect-ultra-light-sunscreen?variant=43404987138147"
+  },
+  {
+    "id": "himalaya-sunprotect-lotion-in",
+    "name": "Himalaya Sun Protect+ Ultra-Light Sunscreen Lotion SPF 50 PA++++",
+    "brand": "Himalaya",
+    "terms": ["himalaya", "ultra light", "lotion"],
+    "market": "India",
+    "pack": "100 ml",
+    "spf": "50",
+    "pa": "++++",
+    "context": {"category": "sunscreen", "exposureMode": "leave_on", "productForm": "lotion"},
+    "ingredients": "Aqua, Caprylic/Capric Triglyceride, Octocrylene, Undecane, Cocoglycerides, Glycerin, Zinc Oxide, Titanium Dioxide, Butyl Methoxydibenzoylmethane, Hordeum Vulgare (Barley) Seed Flour, Stearyl/Octyldodecyl Citrate Crosspolymer, Tridecane, Sorbitan Stearate, Citric Acid, Sodium Citrate, Glyceryl Stearate SE, Phenylbenzimidazole Sulfonic Acid, Phenoxyethanol, Hectorite, Propanediol, Alumina, Lactic Acid, Sodium Stearoyl Glutamate, Jojoba Esters, Polyhydroxystearic Acid, Caramel, Tetrasodium Glutamate Diacetate, Fragrance, Pongamia Pinnata Seed Extract, Tocopherol, Sodium Hydroxide, Sucrose Cocoate, Xanthan Gum, Cetyl Alcohol, Simmondsia Chinensis (Jojoba) Seed Oil, Triticum Vulgare (Wheat) Germ Oil, Ethylhexylglycerin, Caprylhydroxamic Acid, Papain",
+    "source": {"label": "Himalaya Lotion back label", "url": "https://himalayawellness.in/cdn/shop/files/AmazonPDPBottlepack-02.jpg?v=1748345092&width=2000"},
+    "brandPage": "https://himalayawellness.in/products/himalaya-sun-protect-ultra-light-sunscreen?variant=43404987170915"
+  }
+]
