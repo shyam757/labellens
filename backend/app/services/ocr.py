@@ -8,6 +8,8 @@ Security & privacy controls:
 - Flags low-confidence tokens (`< 0.85`) and requires user confirmation prior to analysis.
 """
 
+import ctypes
+import gc
 import io
 import re
 import warnings
@@ -71,6 +73,15 @@ _ACTIVE_AMOUNT_RE = re.compile(
 _LIST_SEPARATORS = (",", ";", "•", "·")
 
 
+def _release_native_memory() -> None:
+    """Encourage Python and Linux glibc to return freed OCR buffers to the OS."""
+    gc.collect()
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except OSError:
+        pass
+
+
 class OcrEngine(Protocol):
     """Pluggable OCR backend protocol accepting an RGB uint8 numpy image array."""
 
@@ -116,6 +127,8 @@ class RapidOcrEngine(OcrEngine):
                     "Try cropping closer to the label text."
                 ),
             ) from exc
+        finally:
+            _release_native_memory()
         if not raw_results:
             return []
 

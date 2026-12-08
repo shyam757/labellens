@@ -5,6 +5,7 @@ FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     UV_PYTHON_DOWNLOADS=never \
+    MALLOC_ARENA_MAX=2 \
     PATH=/workspace/backend/.venv/bin:$PATH \
     HF_HOME=/home/labellens/.cache/huggingface
 
