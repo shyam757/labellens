@@ -1,10 +1,10 @@
 # Development Status
 
-**Last Verified:** 2026-12-07
+**Last Verified:** 2026-12-08
 
-**Current phase:** Full repository audit across Phases 0–11 completed and verified locally on 2026-12-07. Full-text provenance re-verification for selected historical citations, physical handset HTTPS testing, and optional hosted deployment remain open.
+**Current phase:** Phase 11 hosted free-tier deployment and GitHub Actions CI verified on 2026-12-08 (`main` @ `d3d0b56`). Both Render free services (`labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com`) and GitHub Actions run `47981995030` are green. Physical-phone HTTPS camera/mic checks, optional Supabase Auth personal workspace setup, and full-text re-verification of selected historical citations remain open.
 
-**Next work:** Create a clean Git checkpoint commit for Phases 1–11 + audit fixes, then (after explicit user approval) perform physical-phone HTTPS media checks or optional hosted CI/preview validation. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
+**Next work:** Perform physical Android/iPhone HTTPS camera & microphone verification on the live Render URL, and optionally enable the Supabase Free Tier Personal Workspace or re-verify historical citations. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
 
 ---
 
@@ -24,7 +24,19 @@
 | **Phase 8** | Regulatory Intelligence | Completed | Automated checks and local HTTP smoke test passed | 13 source-linked EU, US, and India provisions, with product scope and unverified states |
 | **Phase 9** | Mobile UI and Accessibility | Implemented | Real-browser keyboard, reflow, and automated accessibility checks | Mobile layout and touch targets, native evidence dialog, analysis feedback, and same-origin phone preview. Physical media permissions and assistive technology testing remain open. |
 | **Phase 10** | Scientific, Security & Reliability Audit | Completed locally | Full repo audit & dependency scans passed; selected full-text re-reviews open | Line-by-line Phase 0–11 code/data/CI audit on 2026-12-07 fixed OCR OOM, CI curl syntax, PostgREST grants flow, JWT padding, and UI race conditions |
-| **Phase 11** | Deployment & Portfolio Release | Release setup verified locally | Hosted checks pending | Healthy Docker config, actionlint-verified GitHub Actions workflow, schema-validated Render template, and updated README (`KB 0.5.3` + 106 catalog products) |
+| **Phase 11** | Deployment & Portfolio Release | **Completed (Core Guest App Live)** | Yes (`d3d0b56`, CI `47981995030`, Render Free) | GitHub Actions CI passed; Render Docker API + Static Web live on free tiers with verified `/health`, `/api/analyze`, CORS, and security headers |
+
+---
+
+## Hosted free-tier deployment and CI verification on 2026-12-08
+
+- **Git Checkpoint & Remote Push:** Committed Phases 1–11 and 2026-12-07 audit fixes on `main` (`d3d0b56`, 150 files) and pushed to `https://github.com/shyam757/labellens.git` using Git's OpenSSL TLS backend (`git -c http.sslBackend=openssl push -u origin main`).
+- **GitHub Actions CI:** Workflow `LabelLens CI` run [`47981995030`](https://github.com/shyam757/labellens/actions/runs/47981995030) completed with `conclusion: success`. Added the CI badge to `README.md`.
+- **Render Blueprint Deployment (Free Tier, Manual Deploys):**
+  - **Live API:** `https://labellens-api-278f.onrender.com/health` returned HTTP `200` (`{"status":"ok","service":"labellens-api","version":"0.2.0","environment":"production","knowledge_base_version":"0.5.3","reviewed_ingredient_count":53}`).
+  - **Live Analysis & CORS:** `POST https://labellens-api-278f.onrender.com/api/analyze` with `Origin: https://labellens-web-fwiw.onrender.com` returned HTTP `200`, `Access-Control-Allow-Origin: https://labellens-web-fwiw.onrender.com`, `KB 0.5.3`, and `4` analyzed entries.
+  - **Live Frontend:** `HEAD https://labellens-web-fwiw.onrender.com/` returned HTTP `200` with `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, and `Permissions-Policy: camera=(self), microphone=(self), geolocation=()`.
+- **Remaining Open Checks:** Physical Android/iPhone HTTPS camera & microphone testing on the live URL, optional Supabase Free Tier Personal Workspace enablement, and full-text re-verification of selected historical citations.
 
 ---
 

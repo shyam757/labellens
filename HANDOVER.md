@@ -1,18 +1,20 @@
 # HANDOVER.md — Cross-Session & Cross-Model Continuity
 
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-08
 
-**Current phase:** Full post-Codex repository audit (Phases 0–11) completed and verified locally on 2026-12-07. All backend (`115 passed, 0 failed`), SQL policy, frontend (`33 passed`), build, schema, and dependency vulnerability gates are green.
+**Current phase:** Phase 11 Core Guest App deployed and verified on 100% free tiers (GitHub Actions CI + Render Free Web Service & Static Site) on 2026-12-08 (`main` @ `d3d0b56`).
 
-**Next work:** Create a Git commit checkpoint for Phases 1–11 + audit fixes, then (with user approval) proceed to physical Android/iPhone HTTPS camera & microphone testing or optional hosted release validation. Hosted CI, live Supabase Auth sign-in, and full-text re-verification of selected historical citations remain open.
+**Next work:** Test the live HTTPS app (`https://labellens-web-fwiw.onrender.com`) on a physical Android/iPhone device for camera/photo & mobile UX checks; optionally enable Supabase Free Tier for Personal Workspace or re-verify selected historical citations / India BIS tables.
 
-**Recommended models for next phase (Git Checkpoint + Physical-Device / Hosted Release Validation):**
+**Recommended models for next phase (Physical-Device Verification / Optional Supabase or KB Expansion):**
 - **Codex:** `GPT-5.4` *(or `GPT-6.2 Sol` in your Codex picker)* — **Medium** reasoning, **Standard** speed.
-- **Gemini 4:** `Gemini 4 Neon` — **Medium** thinking *(use `Gemini 4 Hydrogen` with **Low** thinking for quick copy/commit tasks, or `Gemini 4 Carbon` with **High** thinking if verifying new primary scientific literature)*.
+- **Gemini 4:** `Gemini 4 Neon` — **Medium** thinking *(use `Gemini 4 Hydrogen` with **Low** thinking for quick copy/commit tasks, or `Gemini 4 Carbon` with **High** thinking if verifying new primary scientific literature or India BIS tables)*.
 
 ---
 
 ## 1. Verified Workspace State
+
+- **Hosted free-tier release & CI (2026-12-08).** Committed Phases 1–11 + audit fixes (`d3d0b56`) and pushed `main` to `https://github.com/shyam757/labellens.git`. GitHub Actions `LabelLens CI` run `47981995030` passed (`conclusion: success`). Render Blueprint deployed `https://labellens-api-278f.onrender.com` (`/health` 200 OK, `KB 0.5.3`, 53 ingredients; `/api/analyze` 200 OK with strict `Access-Control-Allow-Origin: https://labellens-web-fwiw.onrender.com`) and `https://labellens-web-fwiw.onrender.com` (200 OK with all 4 security headers). Added CI badge and live demo link to `README.md`. [Verification](docs/DEVELOPMENT_STATUS.md#hosted-free-tier-deployment-and-ci-verification-on-2026-12-08)
 
 - **Full post-Codex repository audit (2026-12-07).** Inspected every backend, frontend, curated data (`KB 0.5.3`: 53 ingredients, 61 sources, 112 claims, 8 ambiguous aliases, 13 regulatory rules), product catalog (106 formulas, 33 photos), SQL, container, CI, and documentation file. Fixed RapidOCR `det_limit_type="max"` upscaling OOM + 16 MP header bomb handling (`backend/app/services/ocr.py`), broken `+` line continuations in `.github/workflows/ci.yml`, Supabase PostgREST `.insert`/`.update` column-grant compatibility and unpadded Base64URL JWT decoding (`PersonalWorkspace.tsx`, `personal.ts`), `/api/analyze` `AbortController` cancellation + active `Clear` button + `'stick'` form support in `ProductComparison.tsx`, parameter-tolerant WAV `Content-Type` + `Content-Length` pre-check in `routes/voice.py`, Nginx/Render security headers and SPA rewrites, and stale `KB 0.5.2` counts in `README.md`. Verified `115 passed` backend tests, `33 passed` frontend tests, PGlite RLS checks, `actionlint`, Render schema, `0` vulnerabilities in `pip-audit` and `npm.cmd audit`, and untouched original project briefs. [Audit log](docs/DEVELOPMENT_STATUS.md#full-repository-audit-and-bug-fixes-on-2026-12-07) · [ADR-021](docs/DECISIONS.md#adr-021-post-codex-repository-audit-hardening-ocr-detector-bounds-postgrest-column-grants-and-request-cancellation)
 
@@ -86,7 +88,7 @@
 
 ## 3. Next Action & Model Reminder for Next Session / Agent
 
-1. Stage and commit a clean Git checkpoint on `main` (making sure untracked local scratch folders like `tmp/` and `backend/.pytest-phase4-baseline` remain excluded), then review [the release guide](docs/RELEASE.md) and remaining physical-device / hosted verification items.
+1. Commit and push the release-docs update (`README.md`, `docs/DEVELOPMENT_STATUS.md`, `HANDOVER.md`) if desired, then test `https://labellens-web-fwiw.onrender.com` on a physical Android/iPhone over HTTPS (camera/photo capture, product lookup, and mobile reflow). Optionally enable Supabase Free Tier per [docs/PERSONAL_WORKSPACE.md](docs/PERSONAL_WORKSPACE.md) or re-verify historical citations / India BIS tables.
 2. **Recommended Model Configuration (Stop for User Approval Before Starting Next Phase):**
    - **Codex:** `GPT-5.4` *(or `GPT-6.2 Sol`)*, **Medium** reasoning, **Standard** speed.
    - **Gemini 4:** `Gemini 4 Neon`, **Medium** thinking *(or `Gemini 4 Carbon` with **High** thinking for new primary scientific/regulatory curation; `Gemini 4 Hydrogen` with **Low** thinking for lightweight copy tweaks)*.

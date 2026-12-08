@@ -1,8 +1,10 @@
 # LabelLens
 
+[![LabelLens CI](https://github.com/shyam757/labellens/actions/workflows/ci.yml/badge.svg)](https://github.com/shyam757/labellens/actions/workflows/ci.yml)
+
 Cosmetic labels list ingredients, while useful evidence often depends on concentration, route of exposure, and product form. LabelLens turns a label into an ingredient-by-ingredient report with citations, reviewed use conditions, and visible gaps in coverage.
 
-**Release status.** Run the app locally from this repo. The release workflow and hosting template are included. See the verification log for observed local checks and pending hosted checks. [Development status](docs/DEVELOPMENT_STATUS.md) · [Release guide](docs/RELEASE.md)
+**Release status.** Hosted on Render free tiers at [labellens-web-fwiw.onrender.com](https://labellens-web-fwiw.onrender.com) (backed by `labellens-api-278f.onrender.com`; free-tier cold starts take ~30–60s after 15 minutes idle, and voice model auto-download remains disabled on the 512 MB free instance). You can also run the full stack locally with Docker Compose. [Development status](docs/DEVELOPMENT_STATUS.md) · [Release guide](docs/RELEASE.md)
 
 ## Try a label
 
