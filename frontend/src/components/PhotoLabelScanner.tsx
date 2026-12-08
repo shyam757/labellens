@@ -16,7 +16,13 @@ import {
 } from 'lucide-react';
 import { ApiClientError, extractIngredientsFromImage } from '../api/client';
 import type { OcrExtractResponse } from '../types/api';
-import { captureNativeStill, frameDetail, labelFrame, makeLabelPhoto } from '../utils/labelPhoto';
+import {
+  captureNativeStill,
+  frameDetail,
+  labelFrame,
+  makeLabelPhoto,
+  prepareUploadPhoto,
+} from '../utils/labelPhoto';
 import { LabelPhotoCrop } from './LabelPhotoCrop';
 
 const MAX_FILE_BYTES = 5 * 1024 * 1024;
@@ -197,8 +203,9 @@ export function PhotoLabelScanner({
       setOcrError('Please choose a JPEG, PNG, or WebP photo of the ingredient label.');
       return;
     }
-    if (file.size > MAX_FILE_BYTES) {
-      showPreview(file);
+    const prepared = await prepareUploadPhoto(file);
+    if (prepared.size > MAX_FILE_BYTES) {
+      showPreview(prepared);
       setOcrError('This photo is over 5 MB. Crop it around the ingredient list to scan it.');
       return;
     }
@@ -208,13 +215,13 @@ export function PhotoLabelScanner({
     uploadRef.current = controller;
     setIsExtracting(true);
     if (!keepDraft) {
-      showPreview(file);
+      showPreview(prepared);
       setOcrResult(null);
     }
     try {
-      const extracted = await extractIngredientsFromImage(file, controller.signal);
+      const extracted = await extractIngredientsFromImage(prepared, controller.signal);
       if (controller.signal.aborted) return;
-      if (keepDraft) showPreview(file);
+      if (keepDraft) showPreview(prepared);
       setOcrResult(extracted);
       setEditableText(extracted.extracted_ingredients_text);
       setShowRawText(false);

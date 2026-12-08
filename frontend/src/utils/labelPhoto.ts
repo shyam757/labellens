@@ -1,4 +1,6 @@
 const MAX_OCR_UPLOAD_BYTES = 5 * 1024 * 1024;
+const TARGET_OCR_UPLOAD_BYTES = 2 * 1024 * 1024;
+const MAX_OCR_EDGE_PX = 1800;
 
 type PhotoCapture = {
   getPhotoCapabilities?: () => Promise<{ imageWidth?: { max?: number }; imageHeight?: { max?: number } }>;
@@ -23,7 +25,7 @@ export function makeLabelPhoto(
   height: number,
 ): Promise<File> {
   const canvas = document.createElement('canvas');
-  const scale = Math.min(1, 3200 / Math.max(width, height));
+  const scale = Math.min(1, MAX_OCR_EDGE_PX / Math.max(width, height));
   canvas.width = Math.round(width * scale);
   canvas.height = Math.round(height * scale);
   const context = canvas.getContext('2d');
@@ -34,12 +36,28 @@ export function makeLabelPhoto(
     const encode = (quality: number) => {
       canvas.toBlob((blob) => {
         if (!blob) reject(new Error('Photo could not be encoded'));
-        else if (blob.size > MAX_OCR_UPLOAD_BYTES && quality > 0.9) encode(0.89);
+        else if (blob.size > TARGET_OCR_UPLOAD_BYTES && quality > 0.8) encode(0.78);
         else resolve(new File([blob], 'label-close-up.jpg', { type: 'image/jpeg' }));
       }, 'image/jpeg', quality);
     };
-    encode(0.97);
+    encode(0.9);
   });
+}
+
+export async function prepareUploadPhoto(file: File): Promise<File> {
+  if (typeof createImageBitmap !== 'function') return file;
+  try {
+    const image = await createImageBitmap(file);
+    try {
+      const longest = Math.max(image.width, image.height);
+      if (longest <= MAX_OCR_EDGE_PX && file.size <= TARGET_OCR_UPLOAD_BYTES) return file;
+      return await makeLabelPhoto(image, 0, 0, image.width, image.height);
+    } finally {
+      image.close();
+    }
+  } catch {
+    return file;
+  }
 }
 
 export async function captureNativeStill(
@@ -67,8 +85,9 @@ export async function captureNativeStill(
       if (guide && Math.abs(image.width / image.height / guide.aspectRatio - 1) < 0.02) {
         return await makeLabelPhoto(image, ...labelFrame(image.width, image.height, guide.insets));
       }
-      if (blob.type === 'image/jpeg' && blob.size <= MAX_OCR_UPLOAD_BYTES
-        && image.width * image.height <= 16_000_000) {
+      if (blob.type === 'image/jpeg' && blob.size <= TARGET_OCR_UPLOAD_BYTES
+        && Math.max(image.width, image.height) <= MAX_OCR_EDGE_PX
+        && blob.size <= MAX_OCR_UPLOAD_BYTES) {
         return new File([blob], 'camera-still.jpg', { type: blob.type });
       }
       return await makeLabelPhoto(image, 0, 0, image.width, image.height);

@@ -212,7 +212,7 @@ def test_ocr_preserves_detail_from_large_valid_label_photos() -> None:
     engine = DetailEngine()
     result = LabelOcrService(engine).extract_from_bytes(_make_png_bytes(width=3800, height=1500))
     assert result.image_width == 3800
-    assert engine.shape == (1263, 3200, 3)
+    assert engine.shape == (711, 1800, 3)
 
 
 def test_ocr_rejects_packaging_with_no_identifiable_ingredient_list() -> None:

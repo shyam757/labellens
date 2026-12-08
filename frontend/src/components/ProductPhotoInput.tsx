@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import { Camera, Upload } from 'lucide-react';
 import { ApiClientError, readProductPhoto } from '../api/client';
-import { captureNativeStill, makeLabelPhoto } from '../utils/labelPhoto';
+import { captureNativeStill, makeLabelPhoto, prepareUploadPhoto } from '../utils/labelPhoto';
 
 const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
 const MAX_BYTES = 5 * 1024 * 1024;
@@ -78,7 +78,8 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
       setError('Choose a JPEG, PNG or WebP photo of the front of the product.');
       return;
     }
-    if (file.size > MAX_BYTES) {
+    const prepared = await prepareUploadPhoto(file);
+    if (prepared.size > MAX_BYTES) {
       setError('Crop the photo around the front label or save a copy under 5 MB, then upload it again.');
       return;
     }
@@ -88,7 +89,7 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
     activeRead.current = controller;
     setReading(true);
     try {
-      const text = await readProductPhoto(file, controller.signal);
+      const text = await readProductPhoto(prepared, controller.signal);
       if (!controller.signal.aborted) onRead(text);
     } catch (err) {
       if (!controller.signal.aborted) {
