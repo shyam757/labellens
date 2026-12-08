@@ -39,7 +39,7 @@ from app.services.parser import parse_ingredient_list
 MAX_UPLOAD_BYTES = 5 * 1024 * 1024  # 5 MB
 MAX_IMAGE_PIXELS = 16_000_000  # 16 MP decompression bomb cap
 Image.MAX_IMAGE_PIXELS = MAX_IMAGE_PIXELS
-MAX_OCR_DIMENSION = 1800
+MAX_OCR_DIMENSION = 1280
 LOW_CONFIDENCE_THRESHOLD = 0.85
 ENGLISH_RECOGNIZER = (
     Path(__file__).resolve().parents[1] / "assets" / "ocr" / "en_PP-OCRv5_rec_mobile.onnx"
@@ -86,12 +86,14 @@ class RapidOcrEngine(OcrEngine):
         from rapidocr_onnxruntime import RapidOCR
 
         # Bound detector resolution via limit_type="max", disable the extra angle
-        # classifier (EXIF orientation is already applied), and use 1 intra-op thread
-        # so peak ONNX memory stays well within 512 MB free-tier containers.
+        # classifier (EXIF orientation is already applied), and keep single-item
+        # recognition batches with 1 intra-op thread so peak ONNX memory stays
+        # under ~280 MB inside 512 MB free-tier containers.
         self._engine = RapidOCR(
-            det_limit_side_len=960,
+            det_limit_side_len=736,
             det_limit_type="max",
             use_cls=False,
+            rec_batch_num=1,
             max_side_len=MAX_OCR_DIMENSION,
             intra_op_num_threads=1,
             inter_op_num_threads=1,

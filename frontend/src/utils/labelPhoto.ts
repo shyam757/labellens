@@ -1,6 +1,6 @@
 const MAX_OCR_UPLOAD_BYTES = 5 * 1024 * 1024;
 const TARGET_OCR_UPLOAD_BYTES = 2 * 1024 * 1024;
-const MAX_OCR_EDGE_PX = 1800;
+const MAX_OCR_EDGE_PX = 1280;
 
 type PhotoCapture = {
   getPhotoCapabilities?: () => Promise<{ imageWidth?: { max?: number }; imageHeight?: { max?: number } }>;
