@@ -4,7 +4,7 @@
 
 Cosmetic labels list ingredients, while useful evidence often depends on concentration, route of exposure, and product form. LabelLens turns a label into an ingredient-by-ingredient report with citations, reviewed use conditions, and visible gaps in coverage.
 
-**Release status.** Hosted on Render free tiers at [labellens-web-fwiw.onrender.com](https://labellens-web-fwiw.onrender.com) (backed by `labellens-api-278f.onrender.com`; free-tier cold starts take ~30–60s after 15 minutes idle, and voice model auto-download remains disabled on the 512 MB free instance). You can also run the full stack locally with Docker Compose. [Development status](docs/DEVELOPMENT_STATUS.md) · [Release guide](docs/RELEASE.md)
+**Release status.** Hosted on Render free tiers at [labellens-web-fwiw.onrender.com](https://labellens-web-fwiw.onrender.com) (backed by `labellens-api-278f.onrender.com`; free-tier cold starts take ~30–60s after 15 minutes idle, and hosted voice dictation is unavailable on the 512 MB free instance because Whisper model weights are not bundled and auto-download is disabled). Run the full stack locally with Docker Compose for local voice dictation. [Development status](docs/DEVELOPMENT_STATUS.md) · [Release guide](docs/RELEASE.md)
 
 ## Try a label
 

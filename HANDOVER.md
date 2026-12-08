@@ -88,7 +88,7 @@
 
 ## 3. Next Action & Model Reminder for Next Session / Agent
 
-1. Commit and push the release-docs update (`README.md`, `docs/DEVELOPMENT_STATUS.md`, `HANDOVER.md`) if desired, then test `https://labellens-web-fwiw.onrender.com` on a physical Android/iPhone over HTTPS (camera/photo capture, product lookup, and mobile reflow). Optionally enable Supabase Free Tier per [docs/PERSONAL_WORKSPACE.md](docs/PERSONAL_WORKSPACE.md) or re-verify historical citations / India BIS tables.
+1. On the Render-hosted HTTPS app (`https://labellens-web-fwiw.onrender.com`), test camera/photo capture, product lookup, mobile reflow, and microphone access / recording UI on a physical Android or iPhone (hosted transcription is unavailable on Render's 512 MB free instance). Test end-to-end voice transcription against a local HTTPS / Docker Compose instance with cached Whisper weights. Optionally enable Supabase Free Tier per [docs/PERSONAL_WORKSPACE.md](docs/PERSONAL_WORKSPACE.md) or re-verify historical citations / India BIS tables.
 2. **Recommended Model Configuration (Stop for User Approval Before Starting Next Phase):**
    - **Codex:** `GPT-5.4` *(or `GPT-6.2 Sol`)*, **Medium** reasoning, **Standard** speed.
    - **Gemini 4:** `Gemini 4 Neon`, **Medium** thinking *(or `Gemini 4 Carbon` with **High** thinking for new primary scientific/regulatory curation; `Gemini 4 Hydrogen` with **Low** thinking for lightweight copy tweaks)*.
