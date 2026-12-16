@@ -139,11 +139,22 @@ export function ProductLookup({ onUseFormula, onScanIngredients }: {
           }} />
       )}
       {results?.length === 0 && (
-          <p role="status" className="text-sm text-slate-700">
-            {readFromPhoto
-              ? 'The text on this photo didn’t identify a catalog product. Try a clearer front photo or scan the ingredient panel.'
-              : 'I couldn’t match that name to a product. Share a photo of the packaging to look for the brand and variant.'}
-          </p>
+          <div role="status" className="rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-sm text-slate-800">
+            <p>
+              {readFromPhoto
+                ? /\bingredients?\b/i.test(query)
+                  ? 'This photo looks like an ingredient list rather than a front product name. Scan the ingredient panel directly to analyze every ingredient on your bottle.'
+                  : 'The text on this photo didn’t match one of the 106 catalog products. You can edit the text above, retake a clearer front photo, or scan the ingredient panel on the back of your product.'
+                : 'I couldn’t match that name to a catalog product. Share a photo of the front packaging, or scan the ingredient panel directly.'}
+            </p>
+            <button
+              type="button"
+              onClick={onScanIngredients}
+              className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-brand-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-brand-700"
+            >
+              Switch to Scan Label Photo
+            </button>
+          </div>
       )}
       {showPhoto && <ProductPhotoInput onRead={(text) => search(text, true)} onScanIngredients={onScanIngredients} />}
       {!!results?.length && (

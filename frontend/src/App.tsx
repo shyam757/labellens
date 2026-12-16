@@ -90,6 +90,7 @@ export default function App() {
       try {
         const result = await analyzeIngredients(request, controller.signal);
         if (controller.signal.aborted) return;
+        setApiState({ status: 'connected' });
         revealResults.current = !preserveExpansion;
         setAnalysis({ request, result });
         if (!preserveExpansion) {

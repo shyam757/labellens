@@ -1,6 +1,9 @@
 """FastAPI application entrypoint and global middleware/error configuration."""
 
 import logging
+import threading
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request, status
 from fastapi.exceptions import RequestValidationError
@@ -23,7 +26,7 @@ from app.core.security import (
 )
 from app.repositories.json_repo import build_ingredient_repository, get_ingredient_repository
 from app.schemas.common import ErrorBody, ErrorDetail, ErrorResponse
-from app.services.ocr import MAX_UPLOAD_BYTES
+from app.services.ocr import MAX_UPLOAD_BYTES, warm_ocr_engine
 
 logger = logging.getLogger("labellens.api")
 JSON_ENVELOPE_LIMIT = 1024 * 1024
@@ -48,6 +51,12 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     """Create and configure a FastAPI application instance."""
     settings = settings_override or get_settings()
 
+    @asynccontextmanager
+    async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+        if settings.app_env != "test":
+            threading.Thread(target=warm_ocr_engine, name="ocr-warmup", daemon=True).start()
+        yield
+
     application = FastAPI(
         title="LabelLens API",
         description=(
@@ -57,6 +66,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
         version=settings.app_version,
         docs_url="/docs" if settings.app_env != "production" else None,
         redoc_url="/redoc" if settings.app_env != "production" else None,
+        lifespan=lifespan,
     )
 
     application.state.analyze_limiter = SlidingWindowRateLimiter(

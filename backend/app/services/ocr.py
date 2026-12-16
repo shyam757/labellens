@@ -11,6 +11,7 @@ Security & privacy controls:
 import ctypes
 import gc
 import io
+import logging
 import re
 import warnings
 from dataclasses import dataclass
@@ -48,8 +49,27 @@ ENGLISH_RECOGNIZER = (
 )
 
 _INGREDIENTS_SECTION_RE = re.compile(
-    r"^(?:(active|inactive|other)\s+)?ingredients\b(?:\s*\(inci\))?"
-    r"|^(?:inci(?: names?)?|composition)\b",
+    r"^[\s•·*▪▸\-–—]*(?:(active|inactive|other|full|key|complete|all)\s+)?"
+    r"[iIl1]ngred[iIl1]ents?(?:\s+list)?\b(?:\s*\(inci\))?"
+    r"|^[\s•·*▪▸\-–—]*(?:inci(?:\s+(?:names?|list))?|composition)\b",
+    re.IGNORECASE,
+)
+_INLINE_INGREDIENTS_RE = re.compile(
+    r"(?:^|(?<=[\s•·|]))(?:(active|inactive|other|full|key|complete)\s+)?"
+    r"ingredients(?:\s*\(inci\))?\s*[:\-–—]\s*",
+    re.IGNORECASE,
+)
+_LIKELY_INCI_TERM_RE = re.compile(
+    r"\b(?:aqua|water|eau|alcohol|acid|oxide|butter|extract|oil|dimethicone|"
+    r"phenoxyethanol|parfum|fragrance|niacinamide|panthenol|ceramide|octocrylene|"
+    r"homosalate|avobenzone|polysorbate|cetearyl|cetyl|stearyl|xanthan|carbomer|"
+    r"copolymer|edta|sorbate|citrate|hydroxide|betaine|peptide|collagen|squalane|"
+    r"allantoin|bisabolol|caffeine|urea|lanolin|petrolatum|titanium|zinc|silica|"
+    r"kaolin|mica|ci\s*\d{5})\b"
+    r"|\w*(?:glycerin|glycerol|glycol|siloxane|paraben|cinnamate|salicylate|"
+    r"benzoate|stearate|palmitate|oleate|laurate|myristate|triazone|"
+    r"methoxydibenzoylmethane|acrylate\w*|glucoside|sulfate|sulphate|"
+    r"hyaluron\w*|tocopher\w*)\b",
     re.IGNORECASE,
 )
 _NON_INGREDIENT_SECTION_RE = re.compile(
@@ -239,7 +259,18 @@ def _find_unheaded_list(
         value = line.text[: stop.start()].rstrip() if stop else line.text
         tokens = parse_ingredient_list(value)
         value_line = OcrLineItem(text=value, confidence=line.confidence)
-        if len(tokens) == 1 and tokens[0].normalized_text in known_ingredient_names:
+        if (
+            len(tokens) == 1
+            and not _PACKAGING_LINE_RE.match(value)
+            and (
+                tokens[0].normalized_text in known_ingredient_names
+                or (
+                    len(value) <= 64
+                    and _LIKELY_INCI_TERM_RE.search(value) is not None
+                    and not any(ch in value for ch in ":?!%")
+                )
+            )
+        ):
             known_rows.append(value_line)
         starts_list = value.endswith(_LIST_SEPARATORS) or len(tokens) > 1
         continues_list = current and current[-1].text.endswith(_LIST_SEPARATORS)
@@ -272,6 +303,10 @@ def _isolate_ingredient_sections(
     for line in lines:
         value = line.text
         match = _INGREDIENTS_SECTION_RE.match(value)
+        if not match:
+            inline = _INLINE_INGREDIENTS_RE.search(value)
+            if inline and inline.start() <= 28:
+                match = inline
         if match:
             current = []
             sections.append(current)
@@ -410,12 +445,20 @@ class _OcrRead:
 
     @property
     def needs_enhancement(self) -> bool:
-        return (
+        if (
             len(self.tokens) < 2
             or not self.has_heading
             or self.ingredient_text.endswith(_LIST_SEPARATORS)
-            or any(token.low_confidence for token in self.tokens)
-        )
+        ):
+            return True
+        # When a clear headed section already yielded >= 8 tokens, skip a 2nd full
+        # ONNX pass unless more than a quarter of tokens actually had low line confidence.
+        if len(self.tokens) >= 8:
+            weak_lines = sum(
+                token.confidence < LOW_CONFIDENCE_THRESHOLD for token in self.tokens
+            )
+            return weak_lines > max(1, len(self.tokens) // 4)
+        return any(token.low_confidence for token in self.tokens)
 
     def improves_on(self, original: "_OcrRead") -> bool:
         if not self.tokens:
@@ -526,6 +569,14 @@ class LabelOcrService:
 @lru_cache
 def _get_default_rapid_ocr_engine() -> OcrEngine:
     return RapidOcrEngine()
+
+
+def warm_ocr_engine() -> None:
+    """Pre-load the ONNX models in the background so the first phone scan is fast."""
+    try:
+        _get_default_rapid_ocr_engine()
+    except Exception as exc:
+        logging.getLogger("labellens.ocr").warning("OCR warmup skipped (%s)", type(exc).__name__)
 
 
 def _read_product_label_text(engine: OcrEngine, image: np.ndarray) -> str:

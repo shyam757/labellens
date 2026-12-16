@@ -8,6 +8,14 @@ describe('published product lookup', () => {
     expect(findProductsFromPhoto(front.replace('\n50\n', '\n30\n'))).toEqual([]);
     expect(findProductsFromPhoto('dimalaya 1930')).toEqual([]);
   });
+
+  it('tolerates curved-tube PA clipping, retail pack differences, non-stick blurbs, and logo OCR typos in photos', () => {
+    const vaselinePhoto = 'Vase1ine Healthy Bright Gluta-Hya Luminous Defense\nSPF 50 + PA++\nNon-stick light feel\n80 ml\nFormulated in Korea';
+    expect(findProductsFromPhoto(vaselinePhoto)[0]?.id).toBe('vaseline-gluta-hya-luminous-defense-in-175');
+
+    const himalayaClippedPa = 'H1malaya\nSUN PROTECT+\nULTRA-LIGHT SUNSCREEN\nLIGHT TINT\nSPF 5O PA+++';
+    expect(findProductsFromPhoto(himalayaClippedPa).map(({ id }) => id)).toContain('himalaya-sunprotect-light-tint-in');
+  });
   it('matches the dictated Himalaya Light Tint paragraph to its own label', () => {
     const candidates = findProducts('Himalayas sun protect ultra light sunscreen light take SPF PA plus plus plus plus 50 90% natural hygiene, jojoba and vitamin E makeup release wet resistant dermatologist for all skin types');
     expect(candidates.map((result) => result.id)).toEqual(['himalaya-sunprotect-light-tint-in']);

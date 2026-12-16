@@ -10,6 +10,7 @@ import {
   Loader2,
   Plus,
   RotateCcw,
+  Smartphone,
   Upload,
   Video,
   VideoOff,
@@ -17,16 +18,19 @@ import {
 import { ApiClientError, extractIngredientsFromImage } from '../api/client';
 import type { OcrExtractResponse } from '../types/api';
 import {
+  attachStreamToVideo,
   captureNativeStill,
   frameDetail,
+  isSupportedPhotoFile,
   labelFrame,
   makeLabelPhoto,
+  openRearCameraStream,
   prepareUploadPhoto,
+  safePlayVideo,
 } from '../utils/labelPhoto';
 import { LabelPhotoCrop } from './LabelPhotoCrop';
 
 const MAX_FILE_BYTES = 5 * 1024 * 1024;
-const ALLOWED_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const LIVE_FRAME_LIMIT = 5;
 const LIVE_FRAME_INTERVAL_MS = 1600;
 const LIVE_GUIDE = { horizontal: 0.07, vertical: 0.10 };
@@ -93,6 +97,7 @@ export function PhotoLabelScanner({
   const [torchError, setTorchError] = useState(false);
   const [preview, setPreview] = useState<PhotoPreview | null>(null);
   const [isExtracting, setIsExtracting] = useState(false);
+  const [slowExtract, setSlowExtract] = useState(false);
   const [ocrError, setOcrError] = useState<string | null>(null);
   const [ocrResult, setOcrResult] = useState<OcrExtractResponse | null>(null);
   const [editableText, setEditableText] = useState('');
@@ -102,6 +107,7 @@ export function PhotoLabelScanner({
   const [liveReading, setLiveReading] = useState<LabelReading | null>(null);
   const [liveAttempts, setLiveAttempts] = useState(0);
   const [liveDone, setLiveDone] = useState(false);
+  const [liveRound, setLiveRound] = useState(0);
 
   const stopCameraStream = useCallback(() => {
     cameraRequestRef.current += 1;
@@ -127,10 +133,40 @@ export function PhotoLabelScanner({
   }, [stopCameraStream]);
 
   useEffect(() => {
+    if (!isExtracting) {
+      setSlowExtract(false);
+      return;
+    }
+    const timer = window.setTimeout(() => setSlowExtract(true), 4000);
+    return () => window.clearTimeout(timer);
+  }, [isExtracting]);
+
+  useEffect(() => {
     if (cameraOpen && videoRef.current) {
-      videoRef.current.srcObject = streamRef.current;
+      attachStreamToVideo(videoRef.current, streamRef.current);
+      if (videoRef.current.videoWidth > 0 && videoRef.current.videoHeight > 0) {
+        setFrameReady(true);
+      }
     }
   }, [cameraOpen]);
+
+  useEffect(() => {
+    if (!cameraOpen) return;
+    const poll = window.setInterval(() => {
+      const video = videoRef.current;
+      if (video && video.videoWidth > 0 && video.videoHeight > 0) {
+        setFrameReady(true);
+      }
+    }, 250);
+    const onVisibility = () => {
+      if (document.hidden) stopCameraStream();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearInterval(poll);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [cameraOpen, stopCameraStream]);
 
   const previewUrl = preview?.url;
   useEffect(() => () => { if (previewUrl) URL.revokeObjectURL(previewUrl); }, [previewUrl]);
@@ -150,11 +186,10 @@ export function PhotoLabelScanner({
     const request = cameraRequestRef.current;
     let timer: number;
     let attempts = 0;
+    let consecutiveNetworkErrors = 0;
     let best: LabelReading | null = null;
 
     function finishSampling() {
-      streamRef.current?.getTracks().forEach((track) => track.stop());
-      streamRef.current = null;
       setLiveDone(true);
     }
 
@@ -168,17 +203,25 @@ export function PhotoLabelScanner({
         if (controller.signal.aborted || request !== cameraRequestRef.current) return;
         const result = await extractIngredientsFromImage(file, controller.signal);
         if (controller.signal.aborted || request !== cameraRequestRef.current) return;
+        consecutiveNetworkErrors = 0;
         if (!best || readingScore(result) > readingScore(best.result)) {
           best = { file, result };
           setLiveReading(best);
         }
+        if (result.tokens.length >= 4 && result.mean_confidence >= 0.88) {
+          finishSampling();
+          return;
+        }
       } catch (error) {
         if (controller.signal.aborted || request !== cameraRequestRef.current) return;
         if (!(error instanceof ApiClientError && error.status === 422)) {
-          setOcrError(error instanceof ApiClientError ? error.message
-            : 'Live scanning paused. Try again or upload a close-up photo.');
-          finishSampling();
-          return;
+          consecutiveNetworkErrors += 1;
+          if (consecutiveNetworkErrors >= 2 || attempts >= LIVE_FRAME_LIMIT) {
+            setOcrError(error instanceof ApiClientError ? error.message
+              : 'Live scanning paused. Try Scan Again, Phone Camera App, or upload a close-up photo.');
+            finishSampling();
+            return;
+          }
         }
       }
       if (attempts < LIVE_FRAME_LIMIT) {
@@ -193,20 +236,14 @@ export function PhotoLabelScanner({
       window.clearTimeout(timer);
       controller.abort();
     };
-  }, [cameraOpen, cameraMode, frameReady]);
+  }, [cameraOpen, cameraMode, frameReady, liveRound]);
 
   const processSelectedFile = async (file: File, keepDraft = false) => {
     if (cameraStarting) stopCameraStream();
     setOcrError(null);
 
-    if (!ALLOWED_MIME_TYPES.has(file.type)) {
-      setOcrError('Please choose a JPEG, PNG, or WebP photo of the ingredient label.');
-      return;
-    }
-    const prepared = await prepareUploadPhoto(file);
-    if (prepared.size > MAX_FILE_BYTES) {
-      showPreview(prepared);
-      setOcrError('This photo is over 5 MB. Crop it around the ingredient list to scan it.');
+    if (!isSupportedPhotoFile(file)) {
+      setOcrError('Please choose a JPEG, PNG, WebP, or phone camera photo of the ingredient label.');
       return;
     }
 
@@ -214,6 +251,23 @@ export function PhotoLabelScanner({
     const controller = new AbortController();
     uploadRef.current = controller;
     setIsExtracting(true);
+    let prepared: File;
+    try {
+      prepared = await prepareUploadPhoto(file);
+    } catch (err) {
+      if (!controller.signal.aborted) {
+        setIsExtracting(false);
+        setOcrError(err instanceof Error ? err.message : 'Could not decode this photo.');
+      }
+      return;
+    }
+    if (controller.signal.aborted) return;
+    if (prepared.size > MAX_FILE_BYTES) {
+      setIsExtracting(false);
+      showPreview(prepared);
+      setOcrError('This photo is over 5 MB. Crop it around the ingredient list to scan it.');
+      return;
+    }
     if (!keepDraft) {
       showPreview(prepared);
       setOcrResult(null);
@@ -252,14 +306,7 @@ export function PhotoLabelScanner({
     setLiveDone(false);
     setCameraStarting(true);
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        video: {
-          facingMode: { ideal: 'environment' },
-          width: { ideal: 3840 },
-          height: { ideal: 2160 },
-        },
-        audio: false,
-      });
+      const stream = await openRearCameraStream();
       if (cameraRequest !== cameraRequestRef.current) {
         stream.getTracks().forEach((track) => track.stop());
         return;
@@ -284,7 +331,7 @@ export function PhotoLabelScanner({
       if (cameraRequest !== cameraRequestRef.current) return;
       stopCameraStream();
       setOcrError(
-        'Camera access was denied or unavailable on this device. You can upload a photo file below instead.',
+        'Live browser camera was denied or unavailable on this device. Use Phone Camera App or Upload Label Photo below.',
       );
     } finally {
       if (cameraRequest === cameraRequestRef.current) setCameraStarting(false);
@@ -458,6 +505,16 @@ export function PhotoLabelScanner({
 
             <button
               type="button"
+              onClick={() => cameraFallbackInputRef.current?.click()}
+              disabled={cameraStarting}
+              className="inline-flex items-center gap-2 rounded-lg border border-brand-300 bg-white px-4 py-2.5 text-xs font-semibold text-brand-800 shadow-sm transition hover:bg-brand-50"
+            >
+              <Smartphone className="h-4 w-4 text-brand-700" aria-hidden="true" />
+              Phone Camera App
+            </button>
+
+            <button
+              type="button"
               onClick={() => fileInputRef.current?.click()}
               disabled={cameraStarting}
               className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-xs font-semibold text-slate-800 shadow-sm transition hover:bg-slate-50"
@@ -470,7 +527,7 @@ export function PhotoLabelScanner({
           <input
             ref={fileInputRef}
             type="file"
-            accept="image/jpeg,image/png,image/webp"
+            accept="image/*"
             aria-label="Upload ingredient label image"
             tabIndex={-1}
             className="sr-only"
@@ -484,7 +541,7 @@ export function PhotoLabelScanner({
           <input
             ref={cameraFallbackInputRef}
             type="file"
-            accept="image/jpeg,image/png,image/webp"
+            accept="image/*"
             capture="environment"
             aria-label="Capture a label photo with the device camera"
             tabIndex={-1}
@@ -536,7 +593,18 @@ export function PhotoLabelScanner({
           <div className="flex justify-center">
             <div className="relative min-w-0 max-w-full">
               <video ref={videoRef} autoPlay playsInline muted
-                onPlaying={() => setFrameReady(true)} onEmptied={() => setFrameReady(false)}
+                onLoadedMetadata={(e) => {
+                  safePlayVideo(e.currentTarget);
+                  if (e.currentTarget.videoWidth > 0 && e.currentTarget.videoHeight > 0) setFrameReady(true);
+                }}
+                onLoadedData={(e) => {
+                  if (e.currentTarget.videoWidth > 0 && e.currentTarget.videoHeight > 0) setFrameReady(true);
+                }}
+                onCanPlay={(e) => {
+                  if (e.currentTarget.videoWidth > 0 && e.currentTarget.videoHeight > 0) setFrameReady(true);
+                }}
+                onPlaying={() => setFrameReady(true)}
+                onEmptied={() => setFrameReady(false)}
                 className="block max-h-72 max-w-full rounded-lg bg-black" />
               {cameraMode !== 'photo' && (
                 <div aria-hidden="true"
@@ -551,21 +619,50 @@ export function PhotoLabelScanner({
               <p role="status" className="text-xs text-slate-200">
                 {liveDone ? (liveReading
                   ? 'Scan complete. Review the best reading.'
-                  : 'Try another angle or upload a close-up photo.')
+                  : 'No clear list yet — move closer or tap Scan Again / Switch to Close-up.')
                   : liveAttempts
                     ? `Reading camera frames (${liveAttempts}/${LIVE_FRAME_LIMIT})…`
                     : 'Hold the label still to start reading.'}
               </p>
-              <button type="button" disabled={!liveReading}
-                className="editorial-primary disabled:opacity-50"
-                onClick={() => {
-                  if (!liveReading) return;
-                  stopCameraStream();
-                  setOcrError(null);
-                  showReading(liveReading);
-                }}>
-                Review Best Reading
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                {liveDone && (
+                  <>
+                    <button
+                      type="button"
+                      className="rounded-md bg-slate-800 px-3 py-2 text-xs font-semibold text-white hover:bg-slate-700"
+                      onClick={() => {
+                        setOcrError(null);
+                        setLiveAttempts(0);
+                        setLiveDone(false);
+                        setLiveRound((prev) => prev + 1);
+                      }}
+                    >
+                      Scan Again
+                    </button>
+                    <button
+                      type="button"
+                      className="rounded-md bg-slate-800 px-3 py-2 text-xs font-semibold text-brand-200 hover:bg-slate-700"
+                      onClick={() => {
+                        setOcrError(null);
+                        setCameraMode('close-up');
+                        setLiveDone(false);
+                      }}
+                    >
+                      Switch to Close-up
+                    </button>
+                  </>
+                )}
+                <button type="button" disabled={!liveReading}
+                  className="editorial-primary disabled:opacity-50"
+                  onClick={() => {
+                    if (!liveReading) return;
+                    stopCameraStream();
+                    setOcrError(null);
+                    showReading(liveReading);
+                  }}>
+                  Review Best Reading
+                </button>
+              </div>
             </div>
           ) : <div className="flex justify-center">
             <button
@@ -584,7 +681,11 @@ export function PhotoLabelScanner({
       {isExtracting && (
         <div role="status" className="flex items-center justify-center gap-3 rounded-xl border border-slate-200 bg-slate-50 p-6 text-xs font-medium text-slate-700">
           <Loader2 className="h-4 w-4 animate-spin text-brand-600" aria-hidden="true" />
-          <span>Reading the ingredient list…</span>
+          <span>
+            {slowExtract
+              ? 'Waking up the free label scanner (first scan after idle can take ~30–45s) — reading the ingredient list…'
+              : 'Reading the ingredient list…'}
+          </span>
         </div>
       )}
 

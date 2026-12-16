@@ -1,8 +1,8 @@
 # HANDOVER.md — Cross-Session & Cross-Model Continuity
 
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-16
 
-**Current phase:** Phase 11 Core Guest App deployed and verified on 100% free tiers (GitHub Actions CI + Render Free Web Service & Static Site) on 2026-12-08 (`main` @ `d3d0b56`).
+**Current phase:** Mobile camera, photo OCR, cold-start resilience, and front-label product lookup hardened and verified locally on 2026-12-16 (`43/43` backend OCR & security tests, `34/34` frontend Vitest tests, clean Vite build). Ready for manual redeploy of **both** `labellens-api` and `labellens-web` on Render and physical-phone re-verification.
 
 **Next work:** Test the live HTTPS app (`https://labellens-web-fwiw.onrender.com`) on a physical Android/iPhone device for camera/photo & mobile UX checks; optionally enable Supabase Free Tier for Personal Workspace or re-verify selected historical citations / India BIS tables.
 
@@ -13,6 +13,8 @@
 ---
 
 ## 1. Verified Workspace State
+
+- **Mobile camera, photo OCR & cold-start hardening (2026-12-16).** Live inspection of `labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com` plus cross-browser mobile camera research revealed 6 mobile failure modes: (1) `labellens-web` was still serving an older frontend bundle while `labellens-api` had ~53.5s cold starts after idle sleep; (2) mobile Safari/WebViews require explicit `webkit-playsinline` + `safePlayVideo()` + metadata/polling readiness and `visibilitychange` cleanup to prevent black/frozen `<video>` previews and permanently disabled capture buttons; (3) Android `ImageCapture.takePhoto()` hangs or returns 4:3 sensor stills that mismatched 16:9 preview aspect ratios, discarding the Close-up Camera guide crop (and triple-lens phones often need the OS macro camera via `<input capture="environment">`); (4) iPhone `HEIC`/`HEIF` and empty-MIME Android gallery uploads were rejected before canvas JPEG transcoding; (5) `findProductsFromPhoto` rejected real front-of-pack photos when curved tubes clipped a `+` off `PA++++`, showed a different pack size, included `"non-stick"` copy, or had minor logo OCR typos; and (6) backend label extraction needed startup ONNX pre-warming, single-pass fast return on clear ≥8-token headed lists, flexible/garbled heading matching (`• Full lngredients:`), and unpunctuated INCI chemical-stem extraction for curved bottles. All 6 were fixed and verified (`ruff`, `43 passed` OCR/security pytest, `tsc`, `34 passed` Vitest, `vite build`). [Verification](docs/DEVELOPMENT_STATUS.md#mobile-camera-photo-ocr-and-cold-start-hardening-on-2026-12-16)
 
 - **Hosted free-tier release & CI (2026-12-08).** Committed Phases 1–11 + audit fixes (`d3d0b56`) and pushed `main` to `https://github.com/shyam757/labellens.git`. GitHub Actions `LabelLens CI` run `47981995030` passed (`conclusion: success`). Render Blueprint deployed `https://labellens-api-278f.onrender.com` (`/health` 200 OK, `KB 0.5.3`, 53 ingredients; `/api/analyze` 200 OK with strict `Access-Control-Allow-Origin: https://labellens-web-fwiw.onrender.com`) and `https://labellens-web-fwiw.onrender.com` (200 OK with all 4 security headers). Added CI badge and live demo link to `README.md`. [Verification](docs/DEVELOPMENT_STATUS.md#hosted-free-tier-deployment-and-ci-verification-on-2026-12-08)
 

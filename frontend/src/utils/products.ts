@@ -117,14 +117,14 @@ export function findProducts(rawQuery: string, allowBrandCandidates = false): Pu
   if (/\b(?:malaysia|indonesia|thailand|philippines|singapore|uk|japan|australia|canada|europe)\b/.test(query)) return [];
 
   const market = MARKET_NAMES.find(([pattern]) => pattern.test(query))?.[1];
-  const spf = query.match(/\bspf\s*(?:pa\s*\++\s+)?(\d{1,3})\b\s*(\+?)/)?.slice(1).join('');
+  const spf = query.match(/\bspf\s*(?:pa\s*\++\s+)?(\d{1,3})\b(?:\s*(\+)(?!\s*(?:pa\b|\+)))?/)?.slice(1).join('');
   const pa = query.match(/\bpa\s*(\++)/)?.[1];
   const pack = query.match(/\b(\d+)\s*(ml|g)\b/)?.slice(1).join(' ');
   const words = wordsOnly(query);
   const tint = /\b(?:tint|tinted)\b/.test(words) && !/\bnon tinted\b/.test(words);
   const untinted = /\b(?:untinted|non tinted)\b/.test(words);
   const shade = words.match(/\b(light|medium|deep|dark) tint(?:ed)?\b/)?.[1];
-  const form = words.match(/\b(spray|stick)\b/)?.[1];
+  const form = words.match(/(?<!\b(?:non|no|not|dont|doesnt|wont)\s)\b(spray|stick)\b/)?.[1];
   const category = /\b(?:sunscreen|sunblock|spf|cleanser|moisturising|face wash)\b/.test(words);
   return index.flatMap(({ product, brand, title, terms, keywords }) => {
     if (!contains(words, brand) || (!allowBrandCandidates && words === brand)
@@ -150,15 +150,45 @@ export function findProducts(rawQuery: string, allowBrandCandidates = false): Pu
     .map(({ product }) => product);
 }
 
+const PHOTO_OCR_QUERY_LIMIT = 1200;
+const PHOTO_BRAND_REPAIRS: [RegExp, string][] = [
+  [/\b(?:dimalaya|h1malaya|hlmalaya)\b/g, 'himalaya'],
+  [/\b(?:neutr0gena|neutrogen4)\b/g, 'neutrogena'],
+  [/\b(?:vase1ine|vasellne)\b/g, 'vaseline'],
+  [/\b(?:minima1ist|mlnimalist)\b/g, 'minimalist'],
+  [/\b(?:aqua1ogica|aqual0gica)\b/g, 'aqualogica'],
+  [/\b(?:cetaphi1|cetaphll)\b/g, 'cetaphil'],
+  [/\b(?:b1oderma|bloderma)\b/g, 'bioderma'],
+  [/\b(?:ceravc|cerav3)\b/g, 'cerave'],
+];
+
 export function findProductsFromPhoto(text: string): PublishedProduct[] {
-  const front = normalize(text.slice(0, PRODUCT_QUERY_LIMIT));
-  // The stylized initial on this package can be read as a D. Require the printed
-  // product family before using that correction, and keep any explicit SPF constraint.
-  const query = /\bdimalaya\b/.test(front) && /\bultra light sunscreen\b/.test(front)
-    ? front.replace(/\bdimalaya\b/g, 'himalaya').replace(/\bspfi(?=\s*\d)/g, 'spf ')
-    : text;
-  const matches = findProducts(query);
-  return matches.length ? matches : findProducts(query, true);
+  let front = normalize(text.slice(0, PHOTO_OCR_QUERY_LIMIT))
+    .replace(/\bspf[il1]?(?=\s*\d)/g, 'spf ')
+    .replace(/\bspf\s*([35])o\b/g, 'spf $10');
+
+  const hasProductContext = /\b(?:sunscreen|sunblock|spf|lotion|cream|gel|serum|cleanser|moisturis\w*|ultra light)\b/.test(front);
+  if (hasProductContext) {
+    for (const [pattern, replacement] of PHOTO_BRAND_REPAIRS) {
+      front = front.replace(pattern, replacement);
+    }
+  }
+
+  const strict = findProducts(front);
+  if (strict.length) return strict;
+  const broad = findProducts(front, true);
+  if (broad.length) return broad;
+
+  // Curved or glossy front packaging frequently clips one '+' off 'PA++++', carries a
+  // different retail pack size (e.g. 80 g vs 50 g), or notes 'Formulated in Korea/Europe'.
+  // Keep explicit SPF mismatches strict, but relax PA count, pack size, and origin blurbs
+  // so the user can visually compare candidate products before confirming.
+  const relaxed = front
+    .replace(/(?:\+\s*)?\bpa\s*\++/g, ' ')
+    .replace(/\b\d+\s*(?:ml|g)\b/g, ' ')
+    .replace(/\b(?:formulated|developed|designed|tested|inspired)\s+in\s+(?:south\s+korea|korea|japan|europe|france|uk|australia|canada)\b/g, ' ');
+  const relaxedStrict = findProducts(relaxed);
+  return relaxedStrict.length ? relaxedStrict : findProducts(relaxed, true);
 }
 
 export function findRelatedProducts(matches: PublishedProduct[], limit: number): PublishedProduct[] {

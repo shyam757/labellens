@@ -1,8 +1,8 @@
 # Development Status
 
-**Last Verified:** 2026-12-08
+**Last Verified:** 2026-12-16
 
-**Current phase:** Phase 11 hosted free-tier deployment and GitHub Actions CI verified on 2026-12-08 (`main` @ `d3d0b56`). Both Render free services (`labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com`) and GitHub Actions run `47981995030` are green. Physical-phone HTTPS camera/mic checks, optional Supabase Auth personal workspace setup, and full-text re-verification of selected historical citations remain open.
+**Current phase:** Mobile camera, photo OCR, cold-start resilience, and front-label product lookup hardened on 2026-12-16 (`43 passed` backend OCR/security tests, `34 passed` frontend Vitest tests, clean production build). Pending Render manual redeploy of both `labellens-api` and `labellens-web` (`autoDeployTrigger: "off"`) and physical-phone re-test.
 
 **Next work:** Perform physical Android/iPhone HTTPS camera & microphone verification on the live Render URL, and optionally enable the Supabase Free Tier Personal Workspace or re-verify historical citations. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
 
@@ -25,6 +25,20 @@
 | **Phase 9** | Mobile UI and Accessibility | Implemented | Real-browser keyboard, reflow, and automated accessibility checks | Mobile layout and touch targets, native evidence dialog, analysis feedback, and same-origin phone preview. Physical media permissions and assistive technology testing remain open. |
 | **Phase 10** | Scientific, Security & Reliability Audit | Completed locally | Full repo audit & dependency scans passed; selected full-text re-reviews open | Line-by-line Phase 0–11 code/data/CI audit on 2026-12-07 fixed OCR OOM, CI curl syntax, PostgREST grants flow, JWT padding, and UI race conditions |
 | **Phase 11** | Deployment & Portfolio Release | **Completed (Core Guest App Live)** | Yes (`d3d0b56`, CI `47981995030`, Render Free) | GitHub Actions CI passed; Render Docker API + Static Web live on free tiers with verified `/health`, `/api/analyze`, CORS, and security headers |
+
+---
+
+## Mobile camera, photo OCR, and cold-start hardening on 2026-12-16
+
+Live probing against `https://labellens-web-fwiw.onrender.com` and `https://labellens-api-278f.onrender.com` (observing a `53.54s` cold-start `/health` wake and `15.97s` initial cold ONNX load) combined with mobile Safari / Android Chrome WebRTC research identified and fixed six mobile failure modes across **Product Photo**, **Scan Live**, **Close-up Camera**, **Take Photo**, and **Upload Photo**:
+
+1. **Mobile `<video>` Autoplay, Lifecycle & Native OS Macro Camera (`frontend/src/utils/labelPhoto.ts`, `PhotoLabelScanner.tsx`, `ProductPhotoInput.tsx`):** Added progressive 1080p → fallback `openRearCameraStream()`, `webkit-playsinline` + safe `.play()` invocation (`safePlayVideo`), `onLoadedMetadata`/`onCanPlay`/`onLoadedData` + 250 ms dimension readiness polling (so capture buttons and Live Scan never stay disabled on iOS/Android), `visibilitychange` stream cleanup (preventing orphaned black Android camera tracks), and visible **Phone Camera App** (`capture="environment"`) buttons for OS macro-lens autofocus on triple-camera phones.
+2. **Android `ImageCapture.takePhoto()` Bypass & Exact Close-up Cropping (`frontend/src/utils/labelPhoto.ts`):** When the live camera stream already delivers ≥ 960 px, capture directly from `<video>` via `<canvas>` in ~15 ms (preserving the exact on-screen guide framing and avoiding Android camera HAL freezes); for lower-res streams, added a 1.5s `takePhoto()` timeout and center-matched aspect-ratio guide cropping (`cropStillToGuide`).
+3. **iPhone HEIC/HEIF & Gallery Photo Transcoding (`frontend/src/utils/labelPhoto.ts`, `PhotoLabelScanner.tsx`, `ProductPhotoInput.tsx`):** Switched file inputs to `accept="image/*"` and transcoded non-server-native raster formats (`HEIC`, `HEIF`, `AVIF`, `BMP`, empty-MIME camera roll files) and oversized photos in-browser via `createImageBitmap` / `HTMLImageElement` fallback into ≤ `1280` px JPEGs under `2 MB`.
+4. **Render Free-Tier Cold-Start Retry & Waking Status (`frontend/src/api/client.ts`, `App.tsx`, `PhotoLabelScanner.tsx`, `ProductPhotoInput.tsx`):** Added automatic `/health` wake + retry in `fetchOcrWithColdStartRetry` on remote `502`/`503`/`504` or transient cold-start drops, plus a 4-second `"Waking up the free label scanner…"` indicator, and background ONNX pre-warming (`warm_ocr_engine`) in `backend/app/main.py` lifespan.
+5. **Live Camera Retry & Early Completion (`PhotoLabelScanner.tsx`):** Kept the camera stream alive after 5 frames with **Scan Again** and **Switch to Close-up** actions (eliminating the dead black preview state), tolerated single transient network hiccups, and completed early once ≥ 4 tokens reach ≥ 88% mean confidence.
+6. **Real Packaging OCR & Front-Label Product Matching (`backend/app/services/ocr.py`, `frontend/src/utils/products.ts`, `ProductLookup.tsx`):** Added flexible/garbled heading detection (`• Full lngredients:`), unpunctuated curved-bottle INCI chemical-stem extraction, single-pass fast return on clear ≥ 8-token headed lists, fuzzy front-photo matching (clipped `PA+++`, retail pack-size differences, `"non-stick"` copy, common brand logo OCR typos), and a 1-tap **Switch to Scan Label Photo** bridge when a product isn't in the 106-item catalog.
+7. **Observed Verification:** `ruff check --no-cache .` (`All checks passed!`), `pytest tests/test_ocr_security_and_extract.py tests/test_health_and_security.py` (`43 passed`), `npm.cmd run typecheck` (`0 errors`), `vitest run --maxWorkers=1` (`6 files, 34 passed`), and `npm.cmd run build` (`✓ built in 11.31s`).
 
 ---
 

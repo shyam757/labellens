@@ -2,12 +2,96 @@ const MAX_OCR_UPLOAD_BYTES = 5 * 1024 * 1024;
 const TARGET_OCR_UPLOAD_BYTES = 2 * 1024 * 1024;
 const MAX_OCR_EDGE_PX = 1280;
 
+const SERVER_READY_IMAGE_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
+const BROWSER_DECODABLE_IMAGE_TYPES = new Set([
+  'image/jpeg',
+  'image/jpg',
+  'image/png',
+  'image/webp',
+  'image/heic',
+  'image/heif',
+  'image/avif',
+  'image/bmp',
+]);
+const RASTER_EXTENSION_RE = /\.(?:jpe?g|png|webp|heic|heif|avif|bmp)$/i;
+
 type PhotoCapture = {
   getPhotoCapabilities?: () => Promise<{ imageWidth?: { max?: number }; imageHeight?: { max?: number } }>;
   takePhoto: (settings?: { imageWidth?: number; imageHeight?: number }) => Promise<Blob>;
 };
 
 export type FrameInsets = { horizontal: number; vertical: number };
+
+export function isSupportedPhotoFile(file: File): boolean {
+  const mime = file.type.toLowerCase().trim();
+  if (mime === 'image/svg+xml') return false;
+  if (BROWSER_DECODABLE_IMAGE_TYPES.has(mime)) return true;
+  if (mime.startsWith('image/')) return true;
+  return mime === '' && RASTER_EXTENSION_RE.test(file.name);
+}
+
+export async function openRearCameraStream(): Promise<MediaStream> {
+  const attempts: MediaStreamConstraints[] = [
+    {
+      video: {
+        facingMode: { ideal: 'environment' },
+        width: { ideal: 1920 },
+        height: { ideal: 1080 },
+      },
+      audio: false,
+    },
+    {
+      video: { facingMode: 'environment' },
+      audio: false,
+    },
+    {
+      video: true,
+      audio: false,
+    },
+  ];
+
+  let lastError: unknown;
+  for (const constraints of attempts) {
+    try {
+      return await navigator.mediaDevices.getUserMedia(constraints);
+    } catch (err) {
+      lastError = err;
+      // Do not re-prompt if the user or browser security policy explicitly denied permission.
+      if (
+        err instanceof DOMException
+        && (err.name === 'NotAllowedError' || err.name === 'SecurityError' || err.name === 'PermissionDeniedError')
+      ) {
+        throw err;
+      }
+    }
+  }
+  throw lastError;
+}
+
+export function safePlayVideo(video: HTMLVideoElement): void {
+  if (typeof navigator !== 'undefined' && /jsdom/i.test(navigator.userAgent)) return;
+  try {
+    const maybePromise = video.play?.();
+    if (maybePromise && typeof maybePromise.catch === 'function') {
+      maybePromise.catch(() => {});
+    }
+  } catch {
+    // Ignore synchronous autoplay rejections
+  }
+}
+
+export function attachStreamToVideo(video: HTMLVideoElement, stream: MediaStream | null): void {
+  video.muted = true;
+  video.playsInline = true;
+  video.setAttribute('playsinline', '');
+  video.setAttribute('webkit-playsinline', '');
+  if (video.srcObject !== stream) {
+    video.srcObject = stream;
+  }
+  if (stream) {
+    safePlayVideo(video);
+  }
+}
 
 export function labelFrame(
   width: number, height: number, { horizontal, vertical }: FrameInsets,
@@ -26,8 +110,8 @@ export function makeLabelPhoto(
 ): Promise<File> {
   const canvas = document.createElement('canvas');
   const scale = Math.min(1, MAX_OCR_EDGE_PX / Math.max(width, height));
-  canvas.width = Math.round(width * scale);
-  canvas.height = Math.round(height * scale);
+  canvas.width = Math.max(1, Math.round(width * scale));
+  canvas.height = Math.max(1, Math.round(height * scale));
   const context = canvas.getContext('2d');
   if (!context || width <= 0 || height <= 0) return Promise.reject(new Error('Photo unavailable'));
   context.drawImage(source, x, y, width, height, 0, 0, canvas.width, canvas.height);
@@ -44,20 +128,90 @@ export function makeLabelPhoto(
   });
 }
 
-export async function prepareUploadPhoto(file: File): Promise<File> {
-  if (typeof createImageBitmap !== 'function') return file;
-  try {
-    const image = await createImageBitmap(file);
-    try {
-      const longest = Math.max(image.width, image.height);
-      if (longest <= MAX_OCR_EDGE_PX && file.size <= TARGET_OCR_UPLOAD_BYTES) return file;
-      return await makeLabelPhoto(image, 0, 0, image.width, image.height);
-    } finally {
-      image.close();
+function loadHtmlImage(file: Blob): Promise<HTMLImageElement> {
+  return new Promise((resolve, reject) => {
+    if (
+      typeof URL.createObjectURL !== 'function'
+      || (typeof navigator !== 'undefined' && /jsdom/i.test(navigator.userAgent))
+    ) {
+      reject(new Error('HTMLImageElement decoding unavailable'));
+      return;
     }
-  } catch {
-    return file;
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    const timer = window.setTimeout(() => {
+      URL.revokeObjectURL(url);
+      reject(new Error('Image decode timed out'));
+    }, 4000);
+    img.onload = () => {
+      window.clearTimeout(timer);
+      URL.revokeObjectURL(url);
+      resolve(img);
+    };
+    img.onerror = () => {
+      window.clearTimeout(timer);
+      URL.revokeObjectURL(url);
+      reject(new Error('Image decode failed'));
+    };
+    img.src = url;
+  });
+}
+
+export async function prepareUploadPhoto(file: File): Promise<File> {
+  const serverReady = SERVER_READY_IMAGE_TYPES.has(file.type.toLowerCase());
+  if (typeof createImageBitmap === 'function') {
+    try {
+      const image = await createImageBitmap(file);
+      try {
+        const longest = Math.max(image.width, image.height);
+        if (serverReady && longest <= MAX_OCR_EDGE_PX && file.size <= TARGET_OCR_UPLOAD_BYTES) {
+          return file;
+        }
+        return await makeLabelPhoto(image, 0, 0, image.width, image.height);
+      } finally {
+        image.close();
+      }
+    } catch {
+      // Fall through to HTMLImageElement decoder (e.g. Safari HEIC/HEIF) or raw fallback.
+    }
   }
+
+  if (!serverReady || file.size > TARGET_OCR_UPLOAD_BYTES) {
+    try {
+      const img = await loadHtmlImage(file);
+      return await makeLabelPhoto(img, 0, 0, img.naturalWidth, img.naturalHeight);
+    } catch {
+      if (!serverReady) {
+        throw new Error(
+          'This photo format could not be converted on your browser. Try taking a photo directly or choose a JPEG, PNG, or WebP image.',
+        );
+      }
+    }
+  }
+  return file;
+}
+
+function cropStillToGuide(
+  imgWidth: number,
+  imgHeight: number,
+  guide: { insets: FrameInsets; aspectRatio: number },
+): [x: number, y: number, width: number, height: number] {
+  const stillRatio = imgWidth / imgHeight;
+  let viewX = 0;
+  let viewY = 0;
+  let viewW = imgWidth;
+  let viewH = imgHeight;
+  if (Math.abs(stillRatio / guide.aspectRatio - 1) >= 0.02) {
+    if (stillRatio > guide.aspectRatio) {
+      viewW = Math.round(imgHeight * guide.aspectRatio);
+      viewX = Math.round((imgWidth - viewW) / 2);
+    } else {
+      viewH = Math.round(imgWidth / guide.aspectRatio);
+      viewY = Math.round((imgHeight - viewH) / 2);
+    }
+  }
+  const [gx, gy, gw, gh] = labelFrame(viewW, viewH, guide.insets);
+  return [viewX + gx, viewY + gy, gw, gh];
 }
 
 export async function captureNativeStill(
@@ -68,26 +222,32 @@ export async function captureNativeStill(
     ImageCapture?: new (videoTrack: MediaStreamTrack) => PhotoCapture;
   };
   if (!ImageCapture || !track) return null;
+  // When the live video stream already delivers >= 960px (standard 1080p phone camera),
+  // direct <video> canvas capture is instant (15ms), preserves the exact guide framing,
+  // and avoids Android ImageCapture.takePhoto() driver hangs.
+  const settings = track.getSettings?.();
+  if ((settings?.width ?? 0) >= 960 || (settings?.height ?? 0) >= 960) {
+    return null;
+  }
   try {
     const capture = new ImageCapture(track);
-    const capabilities = await capture.getPhotoCapabilities?.().catch(() => undefined);
-    const width = capabilities?.imageWidth?.max;
-    const height = capabilities?.imageHeight?.max;
-    const scale = width && height ? Math.min(1, Math.sqrt(16_000_000 / (width * height))) : 1;
-    const blob = await capture.takePhoto({
-      imageWidth: width ? Math.floor(width * scale) : undefined,
-      imageHeight: height ? Math.floor(height * scale) : undefined,
-    });
+    const blob = await Promise.race([
+      capture.takePhoto(),
+      new Promise<never>((_, reject) => {
+        window.setTimeout(() => reject(new Error('takePhoto timeout')), 1500);
+      }),
+    ]);
     const image = await createImageBitmap(blob);
     try {
-      // A native still can show a different field of view from the preview.
-      // Preserve the whole shot for manual cropping if their proportions differ.
-      if (guide && Math.abs(image.width / image.height / guide.aspectRatio - 1) < 0.02) {
-        return await makeLabelPhoto(image, ...labelFrame(image.width, image.height, guide.insets));
+      if (guide) {
+        return await makeLabelPhoto(image, ...cropStillToGuide(image.width, image.height, guide));
       }
-      if (blob.type === 'image/jpeg' && blob.size <= TARGET_OCR_UPLOAD_BYTES
+      if (
+        blob.type === 'image/jpeg'
+        && blob.size <= TARGET_OCR_UPLOAD_BYTES
         && Math.max(image.width, image.height) <= MAX_OCR_EDGE_PX
-        && blob.size <= MAX_OCR_UPLOAD_BYTES) {
+        && blob.size <= MAX_OCR_UPLOAD_BYTES
+      ) {
         return new File([blob], 'camera-still.jpg', { type: blob.type });
       }
       return await makeLabelPhoto(image, 0, 0, image.width, image.height);

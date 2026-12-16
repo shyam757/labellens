@@ -1,9 +1,16 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
-import { Camera, Upload } from 'lucide-react';
+import { Camera, Smartphone, Upload } from 'lucide-react';
 import { ApiClientError, readProductPhoto } from '../api/client';
-import { captureNativeStill, makeLabelPhoto, prepareUploadPhoto } from '../utils/labelPhoto';
+import {
+  attachStreamToVideo,
+  captureNativeStill,
+  isSupportedPhotoFile,
+  makeLabelPhoto,
+  openRearCameraStream,
+  prepareUploadPhoto,
+  safePlayVideo,
+} from '../utils/labelPhoto';
 
-const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
 const MAX_BYTES = 5 * 1024 * 1024;
 type CameraPhase = 'closed' | 'opening' | 'preview' | 'capturing';
 
@@ -12,6 +19,7 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
   onScanIngredients: () => void;
 }) {
   const fileInput = useRef<HTMLInputElement>(null);
+  const nativeCameraInput = useRef<HTMLInputElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const cameraSession = useRef<AbortController | null>(null);
@@ -19,6 +27,7 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
   const [cameraPhase, setCameraPhase] = useState<CameraPhase>('closed');
   const [frameReady, setFrameReady] = useState(false);
   const [reading, setReading] = useState(false);
+  const [slowRead, setSlowRead] = useState(false);
   const [error, setError] = useState('');
 
   useEffect(() => () => {
@@ -27,10 +36,13 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
   }, []);
 
   useEffect(() => {
-    if (cameraPhase === 'preview' && videoRef.current && videoRef.current.srcObject !== streamRef.current) {
-      videoRef.current.srcObject = streamRef.current;
+    if (!reading) {
+      setSlowRead(false);
+      return;
     }
-  }, [cameraPhase]);
+    const timer = window.setTimeout(() => setSlowRead(true), 4000);
+    return () => window.clearTimeout(timer);
+  }, [reading]);
 
   const closeCamera = () => {
     cameraSession.current?.abort();
@@ -40,10 +52,37 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
     setFrameReady(false);
   };
 
+  useEffect(() => {
+    if (cameraPhase === 'preview' && videoRef.current) {
+      attachStreamToVideo(videoRef.current, streamRef.current);
+      if (videoRef.current.videoWidth > 0 && videoRef.current.videoHeight > 0) {
+        setFrameReady(true);
+      }
+    }
+  }, [cameraPhase]);
+
+  useEffect(() => {
+    if (cameraPhase !== 'preview') return;
+    const poll = window.setInterval(() => {
+      const video = videoRef.current;
+      if (video && video.videoWidth > 0 && video.videoHeight > 0) {
+        setFrameReady(true);
+      }
+    }, 250);
+    const onVisibility = () => {
+      if (document.hidden) closeCamera();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearInterval(poll);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [cameraPhase]);
+
   const openCamera = async () => {
     setError('');
     if (!navigator.mediaDevices?.getUserMedia) {
-      setError('Live camera needs a supported browser on HTTPS or localhost. You can upload a product photo here.');
+      nativeCameraInput.current?.click();
       return;
     }
 
@@ -51,10 +90,7 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
     cameraSession.current = session;
     setCameraPhase('opening');
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        video: { facingMode: { ideal: 'environment' }, width: { ideal: 1920 }, height: { ideal: 1080 } },
-        audio: false,
-      });
+      const stream = await openRearCameraStream();
       const stopTracks = () => stream.getTracks().forEach((track) => track.stop());
       if (session.signal.aborted) {
         stopTracks();
@@ -67,20 +103,15 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
       if (session.signal.aborted) return;
       closeCamera();
       setError(err instanceof DOMException && err.name === 'NotAllowedError'
-        ? 'Camera permission was denied. Allow camera access in your browser and try again, or upload a photo.'
-        : 'The camera could not open. Check that it is connected and available, or upload a photo.');
+        ? 'Camera permission was denied. Allow camera access in your browser, use Phone camera app, or upload a photo.'
+        : 'The live camera could not open on this browser. Use Phone camera app or upload a photo.');
     }
   };
 
   const readPhoto = async (file: File) => {
     setError('');
-    if (!IMAGE_TYPES.includes(file.type)) {
-      setError('Choose a JPEG, PNG or WebP photo of the front of the product.');
-      return;
-    }
-    const prepared = await prepareUploadPhoto(file);
-    if (prepared.size > MAX_BYTES) {
-      setError('Crop the photo around the front label or save a copy under 5 MB, then upload it again.');
+    if (!isSupportedPhotoFile(file)) {
+      setError('Choose a photo (JPEG, PNG, WebP, or phone camera image) of the front of the product.');
       return;
     }
 
@@ -89,11 +120,21 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
     activeRead.current = controller;
     setReading(true);
     try {
+      const prepared = await prepareUploadPhoto(file);
+      if (controller.signal.aborted) return;
+      if (prepared.size > MAX_BYTES) {
+        setError('Crop the photo around the front label or save a copy under 5 MB, then upload it again.');
+        return;
+      }
       const text = await readProductPhoto(prepared, controller.signal);
       if (!controller.signal.aborted) onRead(text);
     } catch (err) {
       if (!controller.signal.aborted) {
-        setError(err instanceof ApiClientError ? err.message : 'The photo could not be read. Try again.');
+        setError(
+          err instanceof ApiClientError || err instanceof Error
+            ? err.message
+            : 'The photo could not be read. Try again.',
+        );
       }
     } finally {
       if (!controller.signal.aborted) {
@@ -125,13 +166,14 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
     } catch {
       if (session.signal.aborted) return;
       setCameraPhase('preview');
-      setError('Could not capture the photo. Try again or upload a photo.');
+      setError('Could not capture the photo. Try Phone camera app or upload a photo.');
     }
   };
 
   const markFrameReady = (event: React.SyntheticEvent<HTMLVideoElement>) => {
-    const { videoWidth, videoHeight } = event.currentTarget;
-    setFrameReady(videoWidth > 0 && videoHeight > 0);
+    const el = event.currentTarget;
+    safePlayVideo(el);
+    setFrameReady(el.videoWidth > 0 && el.videoHeight > 0);
   };
 
   return (
@@ -144,7 +186,9 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
         Include the brand, product name and SPF if shown. LabelLens discards the photo after reading it.
       </p>
       <input ref={fileInput} type="file" hidden aria-label="Product front photo"
-        accept={IMAGE_TYPES.join(',')} disabled={reading} onChange={readSelectedPhoto} />
+        accept="image/*" disabled={reading} onChange={readSelectedPhoto} />
+      <input ref={nativeCameraInput} type="file" hidden aria-label="Capture product front photo with device camera"
+        accept="image/*" capture="environment" disabled={reading} onChange={readSelectedPhoto} />
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <button type="button" className="editorial-primary disabled:opacity-70"
           disabled={reading} onClick={() => {
@@ -161,12 +205,20 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
         ) : (
           <button type="button" className="editorial-secondary" onClick={closeCamera}>Close camera</button>
         )}
+        <button type="button" className="editorial-secondary disabled:opacity-70"
+          disabled={reading} onClick={() => {
+            closeCamera();
+            nativeCameraInput.current?.click();
+          }}>
+          <Smartphone size={16} aria-hidden="true" /> Phone camera app
+        </button>
       </div>
       {cameraPhase === 'opening' && <p role="status" className="mt-2 text-sm">Opening camera…</p>}
       {(cameraPhase === 'preview' || cameraPhase === 'capturing') && (
         <div className="mt-3 space-y-2">
           <video ref={videoRef} autoPlay muted playsInline aria-label="Product camera preview"
-            onLoadedData={markFrameReady} onPlaying={markFrameReady}
+            onLoadedMetadata={markFrameReady} onLoadedData={markFrameReady}
+            onCanPlay={markFrameReady} onPlaying={markFrameReady}
             className="aspect-video w-full rounded-lg bg-slate-900 object-contain" />
           <button type="button" className="editorial-primary disabled:opacity-70"
             disabled={!frameReady || cameraPhase === 'capturing'} onClick={() => void capturePhoto()}>
@@ -177,7 +229,11 @@ export function ProductPhotoInput({ onRead, onScanIngredients }: {
       )}
       {reading && (
         <div className="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-700">
-          <p role="status">Reading the front label…</p>
+          <p role="status">
+            {slowRead
+              ? 'Waking up the free label scanner (first scan after idle can take ~30–45s) — reading the front label…'
+              : 'Reading the front label…'}
+          </p>
           <button type="button" className="font-semibold text-brand-700 underline" onClick={() => {
             activeRead.current?.abort();
             activeRead.current = null;

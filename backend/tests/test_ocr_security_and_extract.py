@@ -553,3 +553,44 @@ def test_rapid_ocr_engine_maps_onnx_memory_exhaustion_to_503(
     assert response.status_code == 503
     assert response.json()["error"]["code"] == "SERVICE_UNAVAILABLE"
     assert "memory limits" in response.json()["error"]["message"]
+
+
+def test_ocr_recognizes_prefixed_or_garbled_headings_and_skips_redundant_second_pass() -> None:
+    class ClearMultiIngredientEngine:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def extract_lines(self, _image: np.ndarray) -> list[tuple[str, float]]:
+            self.calls += 1
+            return [
+                (
+                    "• Full lngredients: Aqua, Glycerin, Niacinamide, Zinc Oxide, "
+                    "Titanium Dioxide, Cetearyl Alcohol, Stearic Acid, Polysorbate 80, "
+                    "Phenoxyethano1, Parfum",
+                    0.95,
+                ),
+            ]
+
+    engine = ClearMultiIngredientEngine()
+    result = LabelOcrService(
+        engine, known_ingredient_names=frozenset({"phenoxyethanol", "aqua", "glycerin"})
+    ).extract_from_bytes(_make_png_bytes())
+
+    assert engine.calls == 1
+    assert result.extracted_ingredients_text.startswith("Aqua, Glycerin, Niacinamide")
+
+
+def test_ocr_extracts_curved_bottle_inci_lines_without_heading_or_commas() -> None:
+    class CurvedCloseUpEngine:
+        def extract_lines(self, _image: np.ndarray) -> list[tuple[str, float]]:
+            return [
+                ("SUNBLOCK 50 ml", 0.92),
+                ("Ethylhexyl Methoxycinnamate", 0.94),
+                ("Butyrospermum Parkii Butter", 0.93),
+                ("Sodium Hyaluronate", 0.95),
+            ]
+
+    result = LabelOcrService(CurvedCloseUpEngine()).extract_from_bytes(_make_png_bytes())
+    assert result.extracted_ingredients_text == (
+        "Ethylhexyl Methoxycinnamate\nButyrospermum Parkii Butter\nSodium Hyaluronate"
+    )

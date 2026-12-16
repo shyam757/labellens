@@ -110,22 +110,51 @@ async function postAnalysisRequest<T>(
   return (await response.json()) as T;
 }
 
+async function fetchOcrWithColdStartRetry(
+  url: string,
+  file: File,
+  signal?: AbortSignal,
+): Promise<Response> {
+  const send = () => {
+    const formData = new FormData();
+    formData.append('file', file);
+    return fetch(url, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: formData,
+      signal,
+    });
+  };
+
+  const remoteHost = Boolean(getApiBaseUrl());
+  try {
+    const first = await send();
+    if (remoteHost && (first.status === 502 || first.status === 503 || first.status === 504) && !signal?.aborted) {
+      await fetch(`${getApiBaseUrl()}/health`, { method: 'GET', signal }).catch(() => undefined);
+      await new Promise((resolve) => window.setTimeout(resolve, 1500));
+      return await send();
+    }
+    return first;
+  } catch (err) {
+    if (!remoteHost || signal?.aborted || (err instanceof DOMException && err.name === 'AbortError')) {
+      throw err;
+    }
+    await fetch(`${getApiBaseUrl()}/health`, { method: 'GET', signal }).catch(() => undefined);
+    await new Promise((resolve) => window.setTimeout(resolve, 1500));
+    return await send();
+  }
+}
+
 async function readOcrImage<T>(
   endpoint: 'extract' | 'product',
   file: File,
   signal?: AbortSignal,
 ): Promise<T> {
-  const formData = new FormData();
-  formData.append('file', file);
-
-  const response = await fetch(`${getApiBaseUrl()}/api/ocr/${endpoint}`, {
-    method: 'POST',
-    headers: {
-      Accept: 'application/json',
-    },
-    body: formData,
+  const response = await fetchOcrWithColdStartRetry(
+    `${getApiBaseUrl()}/api/ocr/${endpoint}`,
+    file,
     signal,
-  });
+  );
 
   if (!response.ok) {
     let parsedEnvelope: ApiErrorEnvelope | null = null;
