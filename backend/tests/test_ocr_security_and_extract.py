@@ -594,3 +594,49 @@ def test_ocr_extracts_curved_bottle_inci_lines_without_heading_or_commas() -> No
     assert result.extracted_ingredients_text == (
         "Ethylhexyl Methoxycinnamate\nButyrospermum Parkii Butter\nSodium Hyaluronate"
     )
+
+
+def test_ocr_excludes_method_of_use_company_address_and_packaging_noise() -> None:
+    class BackLabelWithUsageAndCompanyEngine:
+        def extract_lines(self, _image: np.ndarray) -> list[tuple[str, float]]:
+            return [
+                ("HIMALAYA WELLNESS COMPANY", 0.98),
+                ("Ingredients: Aqua, Glycerin, Zinc Oxide,", 0.96),
+                ("Niacinamide, Phenoxyethanol, Parfum Method of Use:", 0.95),
+                (
+                    "Apply evenly on face, neck, and exposed areas 15 mins before sun exposure.",
+                    0.97,
+                ),
+                ("Reapply every 2 hours for best results.", 0.96),
+                (
+                    "Manufactured & Marketed by: Himalaya Wellness Company, Makali, Bengaluru",
+                    0.95,
+                ),
+                ("Customer Care: 1800-208-1930 | care@himalayawellness.com", 0.96),
+                ("MRP Rs. 299 (Incl. of all taxes) Best before 36 months", 0.95),
+            ]
+
+    result = LabelOcrService(BackLabelWithUsageAndCompanyEngine()).extract_from_bytes(
+        _make_png_bytes()
+    )
+    assert result.extracted_ingredients_text == (
+        "Aqua, Glycerin, Zinc Oxide, Niacinamide, Phenoxyethanol, Parfum"
+    )
+    assert "Apply" not in result.extracted_ingredients_text
+    assert "Himalaya" not in result.extracted_ingredients_text
+    assert "1800" not in result.extracted_ingredients_text
+
+
+def test_ocr_unheaded_crop_ignores_comma_separated_company_address_and_usage() -> None:
+    class UnheadedCropWithCompanyEngine:
+        def extract_lines(self, _image: np.ndarray) -> list[tuple[str, float]]:
+            return [
+                ("Apply evenly on face, neck, and arms before going outdoors.", 0.96),
+                ("Aqua, Glycerin, Niacinamide, Phenoxyethanol", 0.95),
+                ("Example Skincare Pvt. Ltd., Plot No. 12, Sector 4, Mumbai 400001", 0.97),
+            ]
+
+    result = LabelOcrService(UnheadedCropWithCompanyEngine()).extract_from_bytes(
+        _make_png_bytes()
+    )
+    assert result.extracted_ingredients_text == "Aqua, Glycerin, Niacinamide, Phenoxyethanol"

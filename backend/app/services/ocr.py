@@ -73,16 +73,42 @@ _LIKELY_INCI_TERM_RE = re.compile(
     re.IGNORECASE,
 )
 _NON_INGREDIENT_SECTION_RE = re.compile(
-    r"(?:^|(?<=[.;•·])\s+)(?:drug facts|purposes?|uses?|warnings?|cautions?|"
-    r"directions|how to use|other information|storage|sun protection measures|"
-    r"questions(?: or comments)?|for external use|keep out of reach|avoid contact)\b",
+    r"(?:^|(?<=[\s.;•·]))(?:"
+    r"drug facts|purposes?|uses?|usage|warnings?|cautions?|precautions?|"
+    r"directions?(?:\s+(?:for|to)\s+use)?|how to (?:use|apply)|"
+    r"methods?\s+of\s+use|mode\s+of\s+use|way\s+to\s+use|instructions?(?:\s+for\s+use)?|"
+    r"recommended\s+use|to\s+use\s*:|application\s*:|"
+    r"other information|storage(?:\s+instructions?)?|store\s+in\b|"
+    r"sun protection measures|questions(?: or comments)?|"
+    r"for external use|keep out of reach|avoid contact|"
+    r"patch\s+test|discontinue\s+use|if\s+irritation|in\s+case\s+of|"
+    r"(?:key\s+)?benefits\s*:|features\s*:|"
+    r"consumer\s+care|customer\s+care|helpline|toll[\s\-]*free|feedback|"
+    r"country\s+of\s+origin|best\s+before|use\s+before|shelf\s+life|"
+    r"(?:manufactured|marketed|distributed|imported|packed|packaged|formulated|developed)"
+    r"(?:\s*(?:&|and)\s*(?:marketed|packed|distributed))?\s+(?:by|for|in)\b|"
+    r"(?:mktd|mfd|mfg)\.?\s*(?:&|and)?\s*(?:mktd|mfd|mfg)?\.?\s*(?:by|lic\.?\s*no)"
+    r")\b",
     re.IGNORECASE,
 )
 _PACKAGING_LINE_RE = re.compile(
-    r"^(?:(?:manufactured|distributed|marketed|imported)\s+(?:by|for)|made in|"
-    r"net\s+(?:wt|weight|contents|vol)|(?:lot|batch)\s+(?:no|number)|"
-    r"(?:exp|expiry|expiration|mfg)(?=\s*[:.])|spf\s*\d+|"
+    r"^(?:(?:manufactured|distributed|marketed|imported|packed|packaged)\s+(?:by|for|in)|"
+    r"(?:mktd|mfd|mfg)\.?\s*(?:by|date|lic)|made in|country\s+of\s+origin|"
+    r"net\s+(?:wt|weight|contents|vol)|(?:lot|batch|lic|license|mfg\.?\s*lic)\.?\s*(?:no|number)|"
+    r"(?:exp|expiry|expiration|mfg|m\.?r\.?p\.?)(?=\s*[:.\d₹])|mrp\b|rs\.?\s*\d|₹\s*\d|"
+    r"incl\.?\s+of\s+all\s+taxes|best\s+before|use\s+before|spf\s*\d+|"
+    r"suitable\s+for\b|clinically\s+(?:proven|tested)\b|dermatologically\s+tested\b|"
     r"\d+(?:[.,]\d+)?\s*(?:ml|fl\.?\s*oz|oz|g))\b",
+    re.IGNORECASE,
+)
+_PROSE_OR_COMPANY_LINE_RE = re.compile(
+    r"^(?:apply|reapply|massage|gently|shake|wash|rinse|rub|spread|smooth|"
+    r"store|keep|avoid|discontinue|consult|do\s+not|for\s+best|suitable\s+for|"
+    r"clinically|dermatologically)\s+\w+"
+    r"|\b(?:pvt\.?\s*ltd\.?|private\s+limited|limited|ltd\.|inc\.|llc|corp\.|"
+    r"wellness\s+company|company|laboratories|industries|industrial\s+(?:area|estate)|"
+    r"plot\s+no\.?|sector\s+\d+|pin\s*[:\-]?\s*\d{6}|regd\.?\s*(?:office|trademark))\b"
+    r"|(?:https?://|www\.|\b\S+@\S+\.\S+\b|\b1800[\s\-]?\d{3,}\b)",
     re.IGNORECASE,
 )
 _ACTIVE_PURPOSE_RE = re.compile(r"^(?:purposes?|sunscreen)\s*[:.]?$", re.IGNORECASE)
@@ -257,11 +283,15 @@ def _find_unheaded_list(
     for line in lines:
         stop = _NON_INGREDIENT_SECTION_RE.search(line.text)
         value = line.text[: stop.start()].rstrip() if stop else line.text
+        if _PACKAGING_LINE_RE.match(value) or _PROSE_OR_COMPANY_LINE_RE.search(value):
+            current = []
+            if stop:
+                break
+            continue
         tokens = parse_ingredient_list(value)
         value_line = OcrLineItem(text=value, confidence=line.confidence)
         if (
             len(tokens) == 1
-            and not _PACKAGING_LINE_RE.match(value)
             and (
                 tokens[0].normalized_text in known_ingredient_names
                 or (
@@ -274,7 +304,7 @@ def _find_unheaded_list(
             known_rows.append(value_line)
         starts_list = value.endswith(_LIST_SEPARATORS) or len(tokens) > 1
         continues_list = current and current[-1].text.endswith(_LIST_SEPARATORS)
-        if value and not _PACKAGING_LINE_RE.match(value) and (starts_list or continues_list):
+        if value and (starts_list or continues_list):
             if not current:
                 groups.append(current)
             current.append(value_line)
@@ -319,7 +349,7 @@ def _isolate_ingredient_sections(
         stop = _NON_INGREDIENT_SECTION_RE.search(value)
         if stop:
             value = value[: stop.start()].rstrip()
-        if _PACKAGING_LINE_RE.match(value):
+        if _PACKAGING_LINE_RE.match(value) or _PROSE_OR_COMPANY_LINE_RE.search(value):
             current = None
             continue
         if active_ingredients:
