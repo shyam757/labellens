@@ -18,6 +18,7 @@ def add_security_headers(response: Response, *, production: bool) -> Response:
     response.headers.setdefault(
         "Permissions-Policy", "camera=(self), microphone=(self), geolocation=()",
     )
+    response.headers.setdefault("Content-Language", "en")
     response.headers.setdefault("Cache-Control", "no-store")
     if production:
         response.headers.setdefault(

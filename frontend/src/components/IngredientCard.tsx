@@ -206,14 +206,15 @@ export function IngredientCard({
       <div className="flex flex-wrap items-start justify-between gap-3 p-4 sm:p-5">
         <div className="min-w-0 flex-1 space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-600">
+            <span translate="no" className="notranslate rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-600">
               #{entry.position}
             </span>
-            <h3 className="text-base font-semibold text-slate-900">{entry.original_text}</h3>
+            <h3 translate="no" className="notranslate text-base font-semibold text-slate-900">{entry.original_text}</h3>
             {resolved &&
               resolved.canonical_inci.toLowerCase() !== entry.original_text.toLowerCase() && (
                 <span className="text-xs font-medium text-slate-600">
-                  → Canonical INCI: <strong className="text-slate-800">{resolved.canonical_inci}</strong>
+                  → Canonical INCI:{' '}
+                  <strong translate="no" className="notranslate text-slate-800">{resolved.canonical_inci}</strong>
                 </span>
               )}
             <span
@@ -295,14 +296,14 @@ export function IngredientCard({
                       className="inline-flex items-center gap-1.5 rounded-lg bg-brand-600 px-3 py-1.5 text-xs font-semibold text-white shadow-sm hover:bg-brand-700 disabled:opacity-60"
                     >
                       <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                      Confirm as {cand.canonical_inci}
+                      <span>Confirm as <span translate="no" className="notranslate">{cand.canonical_inci}</span></span>
                     </button>
                   ) : (
                     <span
                       key={cand.canonical_inci}
                       className="rounded-lg border border-amber-200 bg-white px-2.5 py-1 text-xs text-slate-700"
                     >
-                      Other distinct INCI: <strong>{cand.canonical_inci}</strong>
+                      Other distinct INCI: <strong translate="no" className="notranslate">{cand.canonical_inci}</strong>
                     </span>
                   ),
                 )}
@@ -332,19 +333,19 @@ export function IngredientCard({
             {resolved.identifiers.cas_number && (
               <span>
                 <strong className="font-medium text-slate-700">CAS:</strong>{' '}
-                {resolved.identifiers.cas_number}
+                <span translate="no" className="notranslate">{resolved.identifiers.cas_number}</span>
               </span>
             )}
             {resolved.identifiers.pubchem_cid && (
               <span>
                 <strong className="font-medium text-slate-700">PubChem CID:</strong>{' '}
-                {resolved.identifiers.pubchem_cid}
+                <span translate="no" className="notranslate">{resolved.identifiers.pubchem_cid}</span>
               </span>
             )}
             {resolved.synonyms.length > 0 && (
               <span>
                 <strong className="font-medium text-slate-700">Common synonyms:</strong>{' '}
-                {resolved.synonyms.join(', ')}
+                <span translate="no" className="notranslate">{resolved.synonyms.join(', ')}</span>
               </span>
             )}
           </div>

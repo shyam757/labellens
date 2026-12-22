@@ -129,7 +129,7 @@ export function RegulatoryStatus({ request, knowledgeBaseVersion }: {
           <ul className="mt-3 divide-y divide-slate-200 text-sm text-slate-700">
             {state.report.entries.map((entry) => (
               <li className="break-words py-3" key={entry.position}>
-                <h3 className="font-semibold text-slate-900">{entry.ingredient_name}</h3>
+                <h3 translate="no" className="notranslate font-semibold text-slate-900">{entry.ingredient_name}</h3>
                 {entry.state === 'unverified' ? (
                   <>
                     <p className="mt-1 font-medium">Unverified / Not Checked</p>

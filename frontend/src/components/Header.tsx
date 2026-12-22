@@ -17,7 +17,7 @@ export function Header({ apiState, onRetryHealth }: HeaderProps) {
       <div className="site-shell masthead-inner">
         <a href="#top" className="wordmark" aria-label="LabelLens home">
           <img className="wordmark-icon" src={mark} alt="" width={40} height={40} />
-          <span>LabelLens<span className="wordmark-dot">.</span></span>
+          <span translate="no" className="notranslate">LabelLens<span className="wordmark-dot">.</span></span>
         </a>
 
         <nav aria-label="Main navigation" className="masthead-nav">

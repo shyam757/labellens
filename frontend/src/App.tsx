@@ -15,6 +15,7 @@ import { RegulatoryStatus } from './components/RegulatoryStatus';
 import { ResultsFilterBar, type StatusFilter } from './components/ResultsFilterBar';
 import { ScientificPrinciplesStrip } from './components/ScientificPrinciplesStrip';
 import type { AnalyzeRequest, AnalyzeResponse, ProductContextDraft } from './types/api';
+import { negotiateLocale, syncDocumentLanguage } from './utils/locale';
 
 export default function App() {
   const [apiState, setApiState] = useState<ApiConnectionState>({ status: 'checking' });
@@ -39,6 +40,15 @@ export default function App() {
   const resultsRef = useRef<HTMLElement>(null);
   const revealResults = useRef(false);
   const analysisAbortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const activeLocale = negotiateLocale({
+      urlLang: params.get('lang'),
+      acceptLanguage: navigator.languages?.join(', ') || navigator.language,
+    });
+    syncDocumentLanguage(activeLocale, "LabelLens — Know what's inside.");
+  }, []);
 
   useEffect(() => () => analysisAbortRef.current?.abort(), []);
 

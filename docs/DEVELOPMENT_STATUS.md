@@ -1,8 +1,8 @@
 # Development Status
 
-**Last Verified:** 2026-12-16
+**Last Verified:** 2026-12-22
 
-**Current phase:** Mobile camera, photo OCR, cold-start resilience, and front-label product lookup hardened on 2026-12-16 (`43 passed` backend OCR/security tests, `34 passed` frontend Vitest tests, clean production build). Pending Render manual redeploy of both `labellens-api` and `labellens-web` (`autoDeployTrigger: "off"`) and physical-phone re-test.
+**Current phase:** Physical-phone camera/OCR verified live, OCR packaging/usage stripping deployed (`52a339b`), and browser-translation protection + RFC 9110 locale DOM sync + `v0.2.0` release tagging completed on 2026-12-22 (`38 passed` frontend Vitest tests, clean Ruff/Pytest/Vite build).
 
 **Next work:** Perform physical Android/iPhone HTTPS camera & microphone verification on the live Render URL, and optionally enable the Supabase Free Tier Personal Workspace or re-verify historical citations. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
 
@@ -25,6 +25,17 @@
 | **Phase 9** | Mobile UI and Accessibility | Implemented | Real-browser keyboard, reflow, and automated accessibility checks | Mobile layout and touch targets, native evidence dialog, analysis feedback, and same-origin phone preview. Physical media permissions and assistive technology testing remain open. |
 | **Phase 10** | Scientific, Security & Reliability Audit | Completed locally | Full repo audit & dependency scans passed; selected full-text re-reviews open | Line-by-line Phase 0–11 code/data/CI audit on 2026-12-07 fixed OCR OOM, CI curl syntax, PostgREST grants flow, JWT padding, and UI race conditions |
 | **Phase 11** | Deployment & Portfolio Release | **Completed (Core Guest App Live)** | Yes (`d3d0b56`, CI `47981995030`, Render Free) | GitHub Actions CI passed; Render Docker API + Static Web live on free tiers with verified `/health`, `/api/analyze`, CORS, and security headers |
+
+---
+
+## Browser-translation hardening, OCR section filtering, and v0.2.0 release on 2026-12-22
+
+1. **Physical-Phone Camera Verification & OCR Section Isolation (`52a339b`):** Confirmed live phone camera/photo scanning works on `https://labellens-web-fwiw.onrender.com`, then tightened `_NON_INGREDIENT_SECTION_RE`, `_PACKAGING_LINE_RE`, and `_PROSE_OR_COMPANY_LINE_RE` in `backend/app/services/ocr.py` to strip `Method of Use`, prose application instructions, manufacturer/company addresses (`Pvt. Ltd.`, `Company`, `PIN`), customer care phones/emails/URLs, and `MRP` / `Best before` lines from `extracted_ingredients_text` (verified live on `https://labellens-api-278f.onrender.com/api/ocr/extract`: 8-line label extracted strictly `'Aqua, Glycerin, Zinc Oxide, Niacinamide, Phenoxyethanol, Parfum.'`).
+2. **Browser Auto-Translation Protection & RFC 9110 Locale Sync (`frontend/src/utils/locale.ts`, `index.html`, UI components, `security.py`, `nginx.conf`, `render.yaml`):**
+   - Preserved scientific integrity by keeping primary claims and regulatory text in verified English (`SUPPORTED_LOCALES = ['en']`) while adding `Content-Language: en` HTTP headers, `<meta http-equiv="content-language" content="en">`, and `hreflang="en"` / `hreflang="x-default"` links so browsers do not misdetect Latin botanical INCI lists as Latin/Italian.
+   - Added an RFC 9110 `Accept-Language` parser (`parseAcceptLanguage`, `negotiateLocale`) supporting `q=` weights, `q=0` exclusions, and primary language subtags without naive substring matching, paired with `syncDocumentLanguage` (`document.documentElement.lang`, `content-language` meta, and `document.title`).
+   - Protected brand wordmark, INCI names, candidate disambiguation targets, CAS/PubChem identifiers, synonyms, regulatory ingredient headings, and OCR review chips/textarea with `translate="no"` and `className="notranslate"` so browser page translation translates UI prose without corrupting chemical names.
+3. **Version Alignment & Verification (`v0.2.0`):** Bumped `frontend/package.json` & `package-lock.json` to `0.2.0` (matching `APP_VERSION=0.2.0`), added `"lint": "tsc -b --noEmit"`, verified `npm.cmd run lint` (`0 errors`), `vitest run --maxWorkers=1` (`7 files, 38 passed`), `npm.cmd run build` (`✓ built in 15.41s`), `ruff check --no-cache .` (`All checks passed!`), `pytest tests/test_health_and_security.py` (`11 passed`), and tagged release `v0.2.0`.
 
 ---
 

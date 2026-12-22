@@ -1,8 +1,8 @@
 # HANDOVER.md — Cross-Session & Cross-Model Continuity
 
-**Last Updated:** 2026-12-16
+**Last Updated:** 2026-12-22
 
-**Current phase:** Mobile camera, photo OCR, cold-start resilience, and front-label product lookup hardened and verified locally on 2026-12-16 (`43/43` backend OCR & security tests, `34/34` frontend Vitest tests, clean Vite build). Ready for manual redeploy of **both** `labellens-api` and `labellens-web` on Render and physical-phone re-verification.
+**Current phase:** Physical-phone camera/OCR verified live + OCR section isolation (`52a339b`) + browser-translation hardening, RFC 9110 locale DOM sync, and `v0.2.0` release alignment completed on 2026-12-22 (`38/38` frontend Vitest tests, `11/11` security & `34/34` OCR backend tests, clean Vite build).
 
 **Next work:** Test the live HTTPS app (`https://labellens-web-fwiw.onrender.com`) on a physical Android/iPhone device for camera/photo & mobile UX checks; optionally enable Supabase Free Tier for Personal Workspace or re-verify selected historical citations / India BIS tables.
 
@@ -13,6 +13,8 @@
 ---
 
 ## 1. Verified Workspace State
+
+- **Browser-translation hardening, OCR section filtering & `v0.2.0` release (2026-12-22).** Verified physical-phone camera/OCR on the live Render deployment and stripped non-ingredient packaging sections (`Method of Use`, company addresses, `Pvt. Ltd.`, customer care, `MRP`, `Best before`) from the OCR ingredient box (`52a339b`, verified live on `labellens-api-278f.onrender.com`). Added `Content-Language: en` response headers (FastAPI, Nginx, Render), `<meta http-equiv="content-language" content="en">`, `hreflang` links, RFC 9110 `Accept-Language` `q=` weight parser + DOM `<html lang>` sync (`frontend/src/utils/locale.ts`), and `translate="no"` / `notranslate` protection on brand wordmark, INCI headings, CAS/CID numbers, and OCR review chips/textarea so browser auto-translation never mangles chemical identifiers while keeping verified English scientific evidence untouched. Aligned frontend package version to `0.2.0`, added `npm.cmd run lint`, verified `7` Vitest files (`38 passed`) + Ruff + security pytest, and tagged `v0.2.0`. [Verification](docs/DEVELOPMENT_STATUS.md#browser-translation-hardening-ocr-section-filtering-and-v020-release-on-2026-12-22)
 
 - **Mobile camera, photo OCR & cold-start hardening (2026-12-16).** Live inspection of `labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com` plus cross-browser mobile camera research revealed 6 mobile failure modes: (1) `labellens-web` was still serving an older frontend bundle while `labellens-api` had ~53.5s cold starts after idle sleep; (2) mobile Safari/WebViews require explicit `webkit-playsinline` + `safePlayVideo()` + metadata/polling readiness and `visibilitychange` cleanup to prevent black/frozen `<video>` previews and permanently disabled capture buttons; (3) Android `ImageCapture.takePhoto()` hangs or returns 4:3 sensor stills that mismatched 16:9 preview aspect ratios, discarding the Close-up Camera guide crop (and triple-lens phones often need the OS macro camera via `<input capture="environment">`); (4) iPhone `HEIC`/`HEIF` and empty-MIME Android gallery uploads were rejected before canvas JPEG transcoding; (5) `findProductsFromPhoto` rejected real front-of-pack photos when curved tubes clipped a `+` off `PA++++`, showed a different pack size, included `"non-stick"` copy, or had minor logo OCR typos; and (6) backend label extraction needed startup ONNX pre-warming, single-pass fast return on clear ≥8-token headed lists, flexible/garbled heading matching (`• Full lngredients:`), and unpunctuated INCI chemical-stem extraction for curved bottles. All 6 were fixed and verified (`ruff`, `43 passed` OCR/security pytest, `tsc`, `34 passed` Vitest, `vite build`). [Verification](docs/DEVELOPMENT_STATUS.md#mobile-camera-photo-ocr-and-cold-start-hardening-on-2026-12-16)
 

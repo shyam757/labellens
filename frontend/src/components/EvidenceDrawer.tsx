@@ -73,7 +73,7 @@ export function EvidenceDrawer({ selection, opener, onClose }: EvidenceDrawerPro
               <FileCheck2 className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
-              <p className="text-xs font-medium text-brand-700">
+              <p translate="no" className="notranslate text-xs font-medium text-brand-700">
                 {ingredientName}
               </p>
               <h2 id="evidence-drawer-title" className="evidence-title">

@@ -762,7 +762,8 @@ export function PhotoLabelScanner({
                 {tokensToCheck.map((tok, index) => (
                   <span
                     key={`${tok.original_text}-${index}`}
-                    className="max-w-full break-words rounded-md bg-white px-2 py-0.5 font-mono text-[11px] font-medium text-amber-900 ring-1 ring-inset ring-amber-300"
+                    translate="no"
+                    className="notranslate max-w-full break-words rounded-md bg-white px-2 py-0.5 font-mono text-[11px] font-medium text-amber-900 ring-1 ring-inset ring-amber-300"
                   >
                     {tok.original_text} ({Math.round(tok.confidence * 100)}%)
                     {tok.known_name === false && !tok.suggestion && ' · Check spelling'}
@@ -794,9 +795,10 @@ export function PhotoLabelScanner({
             <textarea
               id="ocr-confirmation-textarea"
               rows={4}
+              translate="no"
               value={editableText}
               onChange={(e) => setEditableText(e.target.value)}
-              className="mt-1.5 block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-sm focus:border-brand-600"
+              className="notranslate mt-1.5 block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-sm focus:border-brand-600"
             />
           </div>
 

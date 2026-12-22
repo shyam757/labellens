@@ -151,7 +151,9 @@ export function ProductComparison({ current, avoidance }: {
         <div className="space-y-4" aria-live="polite">
           <div className="space-y-2 rounded-xl bg-brand-50 p-4 text-sm">
             <h3 className="font-semibold text-brand-900">Shared reviewed ingredients</h3>
-            <p>{shared.map(ingredient => ingredient.canonical_inci).join(', ') || 'No shared reviewed ingredients found.'}</p>
+            <p translate={shared.length > 0 ? 'no' : undefined} className={shared.length > 0 ? 'notranslate' : undefined}>
+              {shared.map(ingredient => ingredient.canonical_inci).join(', ') || 'No shared reviewed ingredients found.'}
+            </p>
             <h3 className="font-semibold text-brand-900">Shared ingredient functions</h3>
             <p>{commonFunctions.join(', ') || 'No shared reviewed functions found.'}</p>
           </div>
