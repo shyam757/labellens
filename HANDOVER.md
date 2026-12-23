@@ -1,10 +1,10 @@
 # HANDOVER.md — Cross-Session & Cross-Model Continuity
 
-**Last Updated:** 2026-12-22
+**Last Updated:** 2026-12-23
 
-**Current phase:** Physical-phone camera/OCR verified live + OCR section isolation (`52a339b`) + browser-translation hardening, RFC 9110 locale DOM sync, and `v0.2.0` release alignment completed on 2026-12-22 (`38/38` frontend Vitest tests, `11/11` security & `34/34` OCR backend tests, clean Vite build).
+**Current phase:** LabelLens `v0.2.0` + Supabase Free Tier Personal Workspace (`labellens`, `ap-south-1`) are **live and verified** on 2026-12-23. Both Render services (`labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com`) serve `v0.2.0` with `Content-Language: en`, browser-translation protection, mobile camera/OCR hardening, and RLS-enforced Supabase wiring (`0` security advisor lints).
 
-**Next work:** Test the live HTTPS app (`https://labellens-web-fwiw.onrender.com`) on a physical Android/iPhone device for camera/photo & mobile UX checks; optionally enable Supabase Free Tier for Personal Workspace or re-verify selected historical citations / India BIS tables.
+**Next work:** Create a test account inside **Your workspace** on `https://labellens-web-fwiw.onrender.com` to verify live email sign-in, saving a report, bookmarks, JSON export, and permanent deletion. Optional next milestone: **KB 0.5.4** scientific citation / India BIS table verification.
 
 **Recommended models for next phase (Physical-Device Verification / Optional Supabase or KB Expansion):**
 - **Codex:** `GPT-5.4` *(or `GPT-6.2 Sol` in your Codex picker)* — **Medium** reasoning, **Standard** speed.
@@ -13,6 +13,8 @@
 ---
 
 ## 1. Verified Workspace State
+
+- **Live `v0.2.0` + Supabase Free Tier Personal Workspace (2026-12-23).** Provisioned free Supabase project `labellens` (`buormtahdgdwnekpencx`, `ap-south-1`, `ACTIVE_HEALTHY`, `$0`), applied `backend/migrations/002_personal_workspace.sql` (`0` security advisor lints), and deployed `v0.2.0` to Render (`labellens-web` bundle `/assets/index-WaGnys-I.js` and `labellens-api`). Live checks confirmed `200 OK` on both services, `Content-Language: en` + all 4 security headers, `<html lang="en">` / `content-language` meta / `hreflang`, live API URL + Supabase URL + publishable key baked into the frontend (zero `service_role` exposure), `notranslate` protection, and `401` (`42501`) anonymous denial on `saved_analyses`. [Verification](docs/DEVELOPMENT_STATUS.md#live-v020-and-supabase-personal-workspace-activation-on-2026-12-23)
 
 - **Browser-translation hardening, OCR section filtering & `v0.2.0` release (2026-12-22).** Verified physical-phone camera/OCR on the live Render deployment and stripped non-ingredient packaging sections (`Method of Use`, company addresses, `Pvt. Ltd.`, customer care, `MRP`, `Best before`) from the OCR ingredient box (`52a339b`, verified live on `labellens-api-278f.onrender.com`). Added `Content-Language: en` response headers (FastAPI, Nginx, Render), `<meta http-equiv="content-language" content="en">`, `hreflang` links, RFC 9110 `Accept-Language` `q=` weight parser + DOM `<html lang>` sync (`frontend/src/utils/locale.ts`), and `translate="no"` / `notranslate` protection on brand wordmark, INCI headings, CAS/CID numbers, and OCR review chips/textarea so browser auto-translation never mangles chemical identifiers while keeping verified English scientific evidence untouched. Aligned frontend package version to `0.2.0`, added `npm.cmd run lint`, verified `7` Vitest files (`38 passed`) + Ruff + security pytest, and tagged `v0.2.0`. [Verification](docs/DEVELOPMENT_STATUS.md#browser-translation-hardening-ocr-section-filtering-and-v020-release-on-2026-12-22)
 

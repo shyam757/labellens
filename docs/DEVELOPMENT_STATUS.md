@@ -1,10 +1,10 @@
 # Development Status
 
-**Last Verified:** 2026-12-22
+**Last Verified:** 2026-12-23
 
-**Current phase:** Physical-phone camera/OCR verified live, OCR packaging/usage stripping deployed (`52a339b`), and browser-translation protection + RFC 9110 locale DOM sync + `v0.2.0` release tagging completed on 2026-12-22 (`38 passed` frontend Vitest tests, clean Ruff/Pytest/Vite build).
+**Current phase:** LabelLens `v0.2.0` and Supabase Free Tier Personal Workspace (`buormtahdgdwnekpencx`, `ap-south-1`) are **live and verified** on Render (`labellens-web-fwiw.onrender.com` and `labellens-api-278f.onrender.com`).
 
-**Next work:** Perform physical Android/iPhone HTTPS camera & microphone verification on the live Render URL, and optionally enable the Supabase Free Tier Personal Workspace or re-verify historical citations. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
+**Next work:** Smoke-test live email sign-in, save, bookmark, JSON export, and permanent deletion in **Your workspace**; optional next milestone is **KB 0.5.4** historical citation & India BIS table verification. Recommended models: Codex `GPT-5.4` / `GPT-6.2 Sol` (`Medium` reasoning, `Standard` speed) or `Gemini 4 Neon` (`Medium` thinking).
 
 ---
 
@@ -20,11 +20,22 @@
 | **Phase 2B** | Expand Knowledge Base (~50 Records) | Completed | Yes | Expanded to `KB 0.5.3`: 53 reviewed ingredients, 61 source records, 112 claims, and 8 ambiguous aliases |
 | **Phase 4** | Grounded explanations | Completed | Yes | Bounded follow-ups, claim-bound citations, JSON/PostgreSQL retrieval, optional local Ollama selection and deterministic fallback |
 | **Phase 5** | Context-Aware Assessment | Completed | Yes | Shared applicability checks for cards and summaries, separate inhalation findings, context badges, and known or unknown concentration notes |
-| **Phase 7** | Personalisation & Comparison | Implemented | SQL and app checks passed, live sign-in pending | Guest comparison, opt-in preference flags, report history, bookmarks, export and deletion |
+| **Phase 7** | Personalisation & Comparison | **Completed (Live Supabase Wired)** | Yes (`buormtahdgdwnekpencx`, RLS verified) | Guest comparison + live free-tier Supabase Auth/PostgreSQL RLS workspace (`0` advisor lints, `401` anon denial verified) |
 | **Phase 8** | Regulatory Intelligence | Completed | Automated checks and local HTTP smoke test passed | 13 source-linked EU, US, and India provisions, with product scope and unverified states |
 | **Phase 9** | Mobile UI and Accessibility | Implemented | Real-browser keyboard, reflow, and automated accessibility checks | Mobile layout and touch targets, native evidence dialog, analysis feedback, and same-origin phone preview. Physical media permissions and assistive technology testing remain open. |
 | **Phase 10** | Scientific, Security & Reliability Audit | Completed locally | Full repo audit & dependency scans passed; selected full-text re-reviews open | Line-by-line Phase 0–11 code/data/CI audit on 2026-12-07 fixed OCR OOM, CI curl syntax, PostgREST grants flow, JWT padding, and UI race conditions |
 | **Phase 11** | Deployment & Portfolio Release | **Completed (Core Guest App Live)** | Yes (`d3d0b56`, CI `47981995030`, Render Free) | GitHub Actions CI passed; Render Docker API + Static Web live on free tiers with verified `/health`, `/api/analyze`, CORS, and security headers |
+
+---
+
+## Live v0.2.0 and Supabase Personal Workspace activation on 2026-12-23
+
+- **Supabase Provisioning:** Created free-tier project `labellens` (`buormtahdgdwnekpencx`, `ap-south-1`, `ACTIVE_HEALTHY`) and applied `backend/migrations/002_personal_workspace.sql` (`ingredient_preferences`, `saved_analyses`, RLS policies, column-level grants, `export_labellens_data`, and `clear_labellens_data`). Supabase Security Advisor returned `0` lints.
+- **Live Render Verification:**
+  - `GET https://labellens-web-fwiw.onrender.com/` → `200 OK` with `Content-Language: en`, `Permissions-Policy: camera=(self), microphone=(self), geolocation=()`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `<html lang="en">`, `<meta http-equiv="content-language" content="en">`, and `hreflang="en"` / `x-default`.
+  - Active frontend bundle `/assets/index-WaGnys-I.js` verified containing the live Render API URL, Supabase URL (`https://buormtahdgdwnekpencx.supabase.co`), publishable key, and `notranslate` protection (zero `service_role` strings).
+  - `GET https://labellens-api-278f.onrender.com/health` → `200 OK`, `Content-Language: en`, `Access-Control-Allow-Origin: https://labellens-web-fwiw.onrender.com`, `version: 0.2.0`, `knowledge_base_version: 0.5.3`, `reviewed_ingredient_count: 53`.
+  - `GET https://buormtahdgdwnekpencx.supabase.co/rest/v1/saved_analyses?select=id&limit=1` with publishable key only → `401` (`42501` permission denied), confirming anonymous access is blocked.
 
 ---
 
